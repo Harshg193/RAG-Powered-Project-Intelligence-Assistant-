@@ -1,6 +1,20 @@
 const chatForm = document.getElementById('chat-form');
 const queryInput = document.getElementById('query-input');
 const chatHistory = document.getElementById('chat-history');
+const clearChatBtn = document.getElementById('clear-chat-btn');
+
+if (clearChatBtn) {
+    clearChatBtn.addEventListener('click', () => {
+        chatHistory.innerHTML = `
+            <div class="message system-msg slide-up">
+                <div class="msg-avatar"><i class="ph-fill ph-robot"></i></div>
+                <div class="msg-bubble">
+                    <p>Hello! I'm your RAG-powered Project Intelligence Assistant. Ask me anything about our historical projects, architectures, domains, or team structures.</p>
+                </div>
+            </div>
+        `;
+    });
+}
 
 // Expose to global scope for the quick filter buttons
 window.triggerQuery = function(text) {
@@ -347,7 +361,7 @@ function showProjectModal(p) {
     content.innerHTML = `
         <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px; gap: 20px; flex-wrap: wrap;">
             <div>
-                <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.6rem; color: #FFF; margin-bottom: 6px;">${p.id}: ${p.name}</h2>
+                <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.6rem; color: var(--text-primary); margin-bottom: 6px;">${p.id}: ${p.name}</h2>
                 <div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 10px;">
                     <span class="repo-card-badge ${badgeClass}">${p.project_type || 'Project'}</span>
                     <span style="color: var(--text-secondary); font-size: 0.85rem;"><i class="ph ph-globe" style="color: var(--neon-cyan);"></i> ${p.domain || 'N/A'}</span>
@@ -442,7 +456,7 @@ function renderAnalytics() {
             }]
         },
         options: {
-            plugins: { legend: { position: 'right', labels: { color: '#cbd5e1' } } }
+            plugins: { legend: { position: 'right', labels: { color: '#3B3654' } } }
         }
     });
     
@@ -461,8 +475,8 @@ function renderAnalytics() {
         },
         options: {
             scales: {
-                y: { ticks: { color: '#cbd5e1' }, grid: { color: 'rgba(255,255,255,0.1)' } },
-                x: { ticks: { color: '#cbd5e1' }, grid: { display: false } }
+                y: { ticks: { color: '#3B3654' }, grid: { color: 'rgba(139, 92, 246, 0.1)' } },
+                x: { ticks: { color: '#3B3654' }, grid: { display: false } }
             },
             plugins: { legend: { display: false } }
         }

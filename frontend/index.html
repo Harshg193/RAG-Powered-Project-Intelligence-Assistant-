@@ -61,9 +61,14 @@
                     <h1>Project Intelligence</h1>
                     <p>Query 100+ projects across GenAI, ML, and Data Engineering</p>
                 </div>
-                <div class="header-status">
-                    <div class="pulse-dot"></div>
-                    <span>System Online</span>
+                <div style="display: flex; align-items: center; gap: 14px;">
+                    <button id="clear-chat-btn" class="chat-refresh-btn" title="Clear Chat History">
+                        <i class="ph ph-arrows-counter-clockwise"></i> Clear Chat
+                    </button>
+                    <div class="header-status">
+                        <div class="pulse-dot"></div>
+                        <span>System Online</span>
+                    </div>
                 </div>
             </header>
 
@@ -89,50 +94,56 @@
         </main>
         
         <!-- Mind Map View -->
-        <main class="chat-area" id="view-mindmap" style="display: none; padding: 20px; overflow-y: auto;">
+        <main class="chat-area" id="view-mindmap" style="display: none;">
             <header class="chat-header glass-panel">
                 <div>
                     <h1>Navigational Intelligence</h1>
                     <p>Explore projects through an interactive, hierarchical mind map</p>
                 </div>
             </header>
-            <div class="mindmap-container glass-panel" id="mindmap-container" style="padding: 20px; margin-top: 20px; overflow-x: auto;">
-                <div style="color: #94a3b8;">Building Mind Map...</div>
+            <div class="view-content" style="flex: 1; overflow-y: auto; padding: 2rem 2.5rem;">
+                <div class="mindmap-container glass-panel" id="mindmap-container" style="padding: 20px; overflow-x: auto;">
+                    <div style="color: #94a3b8;">Building Mind Map...</div>
+                </div>
             </div>
         </main>
         
         <!-- Repository View -->
-        <main class="chat-area" id="view-repository" style="display: none; padding: 20px; overflow-y: auto;">
+        <main class="chat-area" id="view-repository" style="display: none;">
             <header class="chat-header glass-panel" style="display: flex; justify-content: space-between; align-items: center;">
                 <div>
                     <h1>Project Repository</h1>
                     <p>Browse all projects loaded into the system</p>
                 </div>
                 <div style="flex: 1; max-width: 400px; margin-left: 20px;">
-                    <input type="text" id="repo-search" placeholder="Search by Project ID or Name..." style="width: 100%; padding: 10px 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1); background: rgba(255,255,255,0.05); color: #fff; font-family: 'Inter', sans-serif;">
+                    <input type="text" id="repo-search" placeholder="Search by Project ID or Name..." style="width: 100%; padding: 10px 15px; border-radius: 8px; border: 1px solid rgba(139, 92, 246, 0.15); background: rgba(139, 92, 246, 0.05); color: var(--text-primary); font-family: 'Inter', sans-serif;">
                 </div>
             </header>
-            <div class="repository-grid" id="repository-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; padding: 20px 0;">
-                <div style="color: #94a3b8;">Loading projects...</div>
+            <div class="view-content" style="flex: 1; overflow-y: auto; padding: 2rem 2.5rem;">
+                <div class="repository-grid" id="repository-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px;">
+                    <div style="color: #94a3b8;">Loading projects...</div>
+                </div>
             </div>
         </main>
         
         <!-- Analytics View -->
-        <main class="chat-area" id="view-analytics" style="display: none; padding: 20px; overflow-y: auto;">
+        <main class="chat-area" id="view-analytics" style="display: none;">
             <header class="chat-header glass-panel">
                 <div>
                     <h1>Analytics Dashboard</h1>
                     <p>Overview of project domains, sizes, and technologies</p>
                 </div>
             </header>
-            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding: 20px 0;">
-                <div class="glass-panel" style="padding: 20px;">
-                    <h3>Projects by Domain</h3>
-                    <canvas id="domainChart" height="200"></canvas>
-                </div>
-                <div class="glass-panel" style="padding: 20px;">
-                    <h3>Average Team Size by Domain</h3>
-                    <canvas id="teamChart" height="200"></canvas>
+            <div class="view-content" style="flex: 1; overflow-y: auto; padding: 2rem 2.5rem;">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <div class="glass-panel" style="padding: 20px;">
+                        <h3>Projects by Domain</h3>
+                        <canvas id="domainChart" height="200"></canvas>
+                    </div>
+                    <div class="glass-panel" style="padding: 20px;">
+                        <h3>Average Team Size by Domain</h3>
+                        <canvas id="teamChart" height="200"></canvas>
+                    </div>
                 </div>
             </div>
         </main>
