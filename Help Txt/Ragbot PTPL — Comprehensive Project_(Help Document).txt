@@ -1,0 +1,68 @@
+Ragbot PTPL — Comprehensive Project & System Architecture Report
+1. Executive Summary & Query Workflow Overview
+Ragbot PTPL is an advanced, production-grade document intelligence and conversational AI product assistant developed for Pyrotech Workspace Solutions / PTPL. It unifies legacy spreadsheet pricing files, compliance certificates, engineering drawings, photometric reports, corporate policies, and technical product literature into an intuitive search and chat interface.
+
+The system is designed to operate completely offline or over an enterprise LAN network, providing rapid answers and intelligent document retrieval for 14+ specialized product categories (ranging from Well Glass to CCTV).
+
+How the Chat Answers Queries from Uploaded Files: The system uses a deterministic NLP (Natural Language Processing) pipeline rather than relying on generative AI. When a user asks a question (e.g., "What is the IP rating of the 45W Flameproof Well Glass?"):
+
+Intent Recognition: The backend categorizes the user's input, standardizes technical terms, and identifies the exact product variant and the requested specification (e.g., extracting "IP rating").
+Document Indexing: Instead of a traditional database, the backend continuously scans local folders, mapping PDF/Word file paths into a structured JSON index. It automatically tags files with metadata like "wattage range", "voltage", and "material" based on folder structures and filenames.
+Targeted Extraction: Once the exact technical document (TDS or Brochure) is found, the NLP Document Extractor reads the file (using PyMuPDF or python-docx), splits the text into logical sections (Features, Specs, Application), and pulls out the exact micro-answer.
+Response Delivery: The chat interface then immediately presents the isolated answer directly in the chat bubble alongside a quick-action button to download the source document.
+2. Project File Structure & Storage
+The system follows a cleanly decoupled frontend-backend architecture. All code and documents are stored locally.
+
+Key Directories
+backend/: Contains the core FastAPI engine and intelligence layers (main.py, core/, rag/).
+frontend/: Contains the vanilla HTML5/JS/CSS user interface (index.html, app.js, styles.css).
+Price Sheet/: Stores standard ODS/Excel pricing sheets.
+Knowledge Base Directories: Specialized folders for product lines such as Well Glass/, LED/, Hand Lamp/, Down Light/, CCTV/, Traffic Light/, Bulk Head/, etc.
+Certificates: Libraries for statutory documents (BIS Certificate/, PESO Certificate/, CIMFR Certificate/, Drawings/, LM79 Reports/).
+Storage Mechanism
+Data is purely local and file-based. Instead of using a traditional SQL or vector database, the application dynamically scans the designated product directories on startup (using the Document Engine) to build a structured JSON index. Pricing data is ingested on-the-fly via Pandas parsing Excel and ODS spreadsheets.
+
+3. Core System Components
+A. The Chat Bot Assistant (frontend/index.html & backend/main.py)
+The AI Chatbot provides an interface with granular intent routing:
+
+Modes: Features a Light Chat mode for lighting products and a dedicated CCTV Chat mode for surveillance products.
+Context Awareness: Maintains session context so users can ask follow-up questions without repeating the product name.
+Smart Autocomplete: Real-time frontend suggestions (over 70+ context models) trigger quick action badges.
+Quick Action Pills: Fast switches for 14+ categories directly in the chat header (e.g., Well Glass, Flood Light, Street Light).
+B. The Document File Portal (frontend/app.js & backend/core/document_engine.py)
+Alongside the chat, a robust File Portal provides direct access to all tracked documents.
+
+Dynamic Filtering: Users can filter through thousands of files by Category, Mounting type, Voltage, and Brand.
+Live Search: Enables high-speed search across file names.
+Multi-dimensional tagging: Files are dynamically tagged at startup using their path and name (e.g., extracting wattage ranges, material, and supply limits).
+C. NLP Document Extractor (backend/rag/extractor.py)
+This engine reads raw PDF/Word documents to extract specific macro and micro answers without needing generative black-box AI.
+
+Deterministic Spec Lookup maps user requests (like "IP Rating") directly to exact specs within a technical document.
+Parses HR Policies by unbundling lists and rules for highly readable conversational output.
+D. Intent Recognition Engine (backend/core/intent.py)
+Replaces uncertain generative LLMs with high-accuracy deterministic routing.
+
+Normalization: Standardizes user queries (lowercasing, formatting hyphenations, translating numeric words).
+Product Line Mapping: Accurately recognizes sub-products across domains (e.g., mapping "flp tube" to Flameproof Tubelight).
+E. Pricing Engine (backend/core/price_engine.py)
+Responsible for parsing Price Sheet/ files.
+Nearest-Neighbor Interpolation: If a user asks for a 40W light, and only 35-45W exists in the pricing sheets, the engine automatically calculates the distance and provides the safest nearest upper-bound alternative.
+4. Advanced Functionalities
+Strict Variant Validation
+To prevent misleading results, the system enforces Strict Variant Rejection. If a user requests a specific variant that doesn't exist (e.g., "Street Light DC"), instead of showing a generic Street Light, the system accurately rejects the request and displays the precise variants that Pyrotech does offer.
+
+Voltage Normalization
+Intelligent space-insensitive string parsing unifies "110V DC", "110vdc", and "110-220 V DC" into unified canonical keys to improve match rates.
+
+Specialized Integrations
+ZED & Statutory Certificates: Quickly summons manufacturing certifications tied to product lines.
+LM79 Reports & Engineering Drawings: Fetches CAD files and Photometric tests directly inside the chat loop.
+CCTV Integration: A comprehensive brand-focused query system to support 22+ CCTV brands (Alpine, Cisco, CP-Plus, Dahua, etc.).
+5. Deployment & Execution
+Ragbot PTPL is engineered to run seamlessly over enterprise LANs with zero-installation on client endpoints:
+
+Built with Python FastAPI (start_ragbot.bat & setup_autostart.bat).
+Automatically configures Windows Defender Firewall inbound rules for Port 8080 (TCP).
+Multiple LAN clients can access the platform simultaneously without state collision since all user context is securely passed in JSON payloads.

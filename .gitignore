@@ -1,0 +1,19 @@
+# Environment variables (secrets)
+.env
+
+# Python caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Vector database storage
+chroma_db/
+
+# Local cache/logs
+*.log
+.gemini/
+antigravity-ide/
+
+# Temporary Office files
+~$*

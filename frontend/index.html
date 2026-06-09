@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Intelligence Assistant</title>
+    <!-- Modern Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons for elegant UI icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar glass-panel">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="ph-fill ph-brain"></i>
+                </div>
+                <h2>Ragbot <span>GenAI</span></h2>
+            </div>
+            
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active" id="nav-assistant">
+                    <i class="ph ph-chat-circle-dots"></i>
+                    Assistant
+                </a>
+                <a href="#" class="nav-item" id="nav-mindmap">
+                    <i class="ph ph-tree-structure"></i>
+                    Mind Map
+                </a>
+                <a href="#" class="nav-item" id="nav-repository">
+                    <i class="ph ph-files"></i>
+                    Repository
+                </a>
+                <a href="#" class="nav-item" id="nav-analytics">
+                    <i class="ph ph-chart-bar"></i>
+                    Analytics
+                </a>
+            </nav>
+
+            <div class="quick-filters">
+                <h3>Quick Scenarios</h3>
+                <button class="pill pill-healthcare" onclick="triggerQuery('Explore our Healthcare & Pharma portfolio')">
+                    <i class="ph ph-heartbeat"></i> Healthcare AI
+                </button>
+                <button class="pill pill-supply" onclick="triggerQuery('See all Supply Chain optimization solutions')">
+                    <i class="ph ph-truck"></i> Supply Chain
+                </button>
+                <button class="pill pill-teams" onclick="triggerQuery('View Small & Fast projects (Team < 5, Duration < 3 months)')">
+                    <i class="ph ph-users"></i> Small Teams
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-area" id="view-assistant">
+            <header class="chat-header glass-panel">
+                <div>
+                    <h1>Project Intelligence</h1>
+                    <p>Query 100+ projects across GenAI, ML, and Data Engineering</p>
+                </div>
+                <div class="header-status">
+                    <div class="pulse-dot"></div>
+                    <span>System Online</span>
+                </div>
+            </header>
+
+            <div class="chat-history" id="chat-history">
+                <div class="message system-msg slide-up">
+                    <div class="msg-avatar"><i class="ph-fill ph-robot"></i></div>
+                    <div class="msg-bubble">
+                        <p>Hello! I'm your RAG-powered Project Intelligence Assistant. Ask me anything about our historical projects, architectures, domains, or team structures.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="chat-input-wrapper glass-panel">
+                <form id="chat-form">
+                    <div class="autocomplete-container" style="flex: 1; display: flex;">
+                        <textarea id="query-input" rows="1" placeholder="e.g., 'Show me all projects involving NLP...'" autocomplete="off"></textarea>
+                        <div id="autocomplete-list" class="autocomplete-items"></div>
+                    </div>
+                    <button type="submit" id="send-btn" title="Send Query">
+                        <i class="ph-bold ph-paper-plane-right"></i>
+                    </button>
+                </form>
+            </div>
+        </main>
+        
+        <!-- Mind Map View -->
+        <main class="chat-area" id="view-mindmap" style="display: none; padding: 20px; overflow-y: auto;">
+            <header class="chat-header glass-panel">
+                <div>
+                    <h1>Navigational Intelligence</h1>
+                    <p>Explore projects through an interactive, hierarchical mind map</p>
+                </div>
+            </header>
+            <div class="mindmap-container glass-panel" id="mindmap-container" style="padding: 20px; margin-top: 20px; overflow-x: auto;">
+                <div style="color: #94a3b8;">Building Mind Map...</div>
+            </div>
+        </main>
+        
+        <!-- Repository View -->
+        <main class="chat-area" id="view-repository" style="display: none; padding: 20px; overflow-y: auto;">
+            <header class="chat-header glass-panel" style="display: flex; justify-content: space-between; align-items: center;">
+                <div>
+                    <h1>Project Repository</h1>
+                    <p>Browse all projects loaded into the system</p>
+                </div>
+                <div style="flex: 1; max-width: 400px; margin-left: 20px;">
+                    <input type="text" id="repo-search" placeholder="Search by Project ID or Name..." style="width: 100%; padding: 10px 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1); background: rgba(255,255,255,0.05); color: #fff; font-family: 'Inter', sans-serif;">
+                </div>
+            </header>
+            <div class="repository-grid" id="repository-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; padding: 20px 0;">
+                <div style="color: #94a3b8;">Loading projects...</div>
+            </div>
+        </main>
+        
+        <!-- Analytics View -->
+        <main class="chat-area" id="view-analytics" style="display: none; padding: 20px; overflow-y: auto;">
+            <header class="chat-header glass-panel">
+                <div>
+                    <h1>Analytics Dashboard</h1>
+                    <p>Overview of project domains, sizes, and technologies</p>
+                </div>
+            </header>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding: 20px 0;">
+                <div class="glass-panel" style="padding: 20px;">
+                    <h3>Projects by Domain</h3>
+                    <canvas id="domainChart" height="200"></canvas>
+                </div>
+                <div class="glass-panel" style="padding: 20px;">
+                    <h3>Average Team Size by Domain</h3>
+                    <canvas id="teamChart" height="200"></canvas>
+                </div>
+            </div>
+        </main>
+        <!-- Modal -->
+        <div id="project-modal" class="modal-overlay">
+            <div class="glass-panel modal-container">
+                <button id="close-modal" class="modal-close-btn"><i class="ph ph-x"></i></button>
+                <div id="modal-content"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="/static/app.js"></script>
+</body>
+</html>

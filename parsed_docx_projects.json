@@ -1,0 +1,2211 @@
+[
+  {
+    "id": "P001",
+    "name": "Customer Churn Prediction Engine",
+    "problem": "High customer attrition (18% annually) and the lack of an early-warning system cost the client $12M in annual revenue.",
+    "solution": "The team implemented an  Ensemble Machine Learning  approach using XGBoost and LightGBM models trained on three years of historical usage data. The architecture facilitates real-time scoring via a REST API and is deployed on AWS SageMaker with an automated retraining pipeline.",
+    "outcomes": "Reduced churn by 23%, saving approximately $2.8M annually.\nAchieved 87% recall on identifying at-risk customers.",
+    "technologies": [
+      "Python",
+      "XGBoost",
+      "LightGBM",
+      "AWS SageMaker",
+      "Apache Kafka",
+      "PostgreSQL"
+    ],
+    "domain": "Telecom",
+    "team_size": 4,
+    "duration": 3,
+    "slides": [
+      1
+    ],
+    "raw_text": "P001: Customer Churn Prediction Engine\nTechnical Metadata Table\nAttribute,Value\nDomain,Telecom\nProject Type,ML/AI\nTeam Size,4 people\nDuration,3 months\nProblem Statement & Context\nHigh customer attrition (18% annually) and the lack of an early-warning system cost the client $12M in annual revenue.\nSolution Architecture & Approach\nThe team implemented an  Ensemble Machine Learning  approach using XGBoost and LightGBM models trained on three years of historical usage data. The architecture facilitates real-time scoring via a REST API and is deployed on AWS SageMaker with an automated retraining pipeline.\nTechnology Stack Breakdown\nLanguages:  Python |  Models:  XGBoost, LightGBM |  Infrastructure:  AWS SageMaker |  Data Streaming:  Apache Kafka |  Database:  PostgreSQL\nExpected Outcomes & Key Metrics\nReduced churn by 23%, saving approximately $2.8M annually.\nAchieved 87% recall on identifying at-risk customers."
+  },
+  {
+    "id": "P002",
+    "name": "NLP-Powered Contract Review System",
+    "problem": "Manual review of vendor contracts for compliance and risk flags consumed over 2,000 hours per month, creating significant operational bottlenecks.",
+    "solution": "The solution utilized a  Fine-tuned BERT  model for clause classification and risk scoring. The system integrated with SharePoint via Power Automate and featured a custom React-based dashboard for streamlined review workflows.",
+    "outcomes": "90% reduction in manual review time.\nCapability to process 500+ contracts per day.\n94% clause classification accuracy.",
+    "technologies": [
+      "Python",
+      "BERT",
+      "HuggingFace Transformers",
+      "FastAPI",
+      "React",
+      "SharePoint",
+      "Power Automate"
+    ],
+    "domain": "Legal / FinTech",
+    "team_size": 3,
+    "duration": 2,
+    "slides": [
+      1
+    ],
+    "raw_text": "P002: NLP-Powered Contract Review System\nTechnical Metadata Table\nAttribute,Value\nDomain,Legal / FinTech\nProject Type,NLP / GenAI\nTeam Size,3 people\nDuration,2 months\nProblem Statement & Context\nManual review of vendor contracts for compliance and risk flags consumed over 2,000 hours per month, creating significant operational bottlenecks.\nSolution Architecture & Approach\nThe solution utilized a  Fine-tuned BERT  model for clause classification and risk scoring. The system integrated with SharePoint via Power Automate and featured a custom React-based dashboard for streamlined review workflows.\nTechnology Stack Breakdown\nLanguages:  Python |  Models:  BERT, HuggingFace Transformers |  Frameworks:  FastAPI |  Frontend:  React |  Integration:  SharePoint, Power Automate\nExpected Outcomes & Key Metrics\n90% reduction in manual review time.\nCapability to process 500+ contracts per day.\n94% clause classification accuracy."
+  },
+  {
+    "id": "P003",
+    "name": "Real-Time Supply Chain Visibility Platform",
+    "problem": "Lack of end-to-end visibility across 40+ suppliers caused $8M in annual inventory write-offs and a 15% failure rate in on-time deliveries.",
+    "solution": "The team architected an  Event-Driven Data Pipeline  using Apache Kafka for real-time ingestion of supplier feeds. A unified dashboard was established on Databricks utilizing anomaly detection for predictive delivery risk scoring.",
+    "outcomes": "Reduced inventory write-offs by 60%.\nImproved on-time delivery to 96%.\nAchieved an ROI of 4x in the first year.",
+    "technologies": [
+      "Data Processing:  Apache Kafka",
+      "Databricks",
+      "Delta Lake",
+      "Python",
+      "Azure",
+      "Visualization:  Power BI"
+    ],
+    "domain": "Manufacturing / Supply Chain",
+    "team_size": 6,
+    "duration": 5,
+    "slides": [
+      1
+    ],
+    "raw_text": "P003: Real-Time Supply Chain Visibility Platform\nTechnical Metadata Table\nAttribute,Value\nDomain,Manufacturing / Supply Chain\nProject Type,Data Engineering\nTeam Size,6 people\nDuration,5 months\nProblem Statement & Context\nLack of end-to-end visibility across 40+ suppliers caused $8M in annual inventory write-offs and a 15% failure rate in on-time deliveries.\nSolution Architecture & Approach\nThe team architected an  Event-Driven Data Pipeline  using Apache Kafka for real-time ingestion of supplier feeds. A unified dashboard was established on Databricks utilizing anomaly detection for predictive delivery risk scoring.\nTechnology Stack Breakdown\nData Processing:  Apache Kafka, Databricks, Delta Lake |  Languages:  Python |  Infrastructure:  Azure |  Visualization:  Power BI\nExpected Outcomes & Key Metrics\nReduced inventory write-offs by 60%.\nImproved on-time delivery to 96%.\nAchieved an ROI of 4x in the first year."
+  },
+  {
+    "id": "P004",
+    "name": "Healthcare Claims Fraud Detection",
+    "problem": "Traditional rules-based systems caught only 30% of fraud, leading to $40M in annual losses from fraudulent healthcare claims.",
+    "solution": "The solution employed a  Graph Neural Network (GNN)  to analyze complex relationships between claims and provider networks. This was integrated with a rule engine to provide explainability, with real-time scoring served via Azure ML endpoints.",
+    "outcomes": "Fraud detection rate improved from 30% to 78%.\nEstimated $18M in annual savings.\nMaintained a false positive rate of less than 2%.",
+    "technologies": [
+      "Python",
+      "PyTorch",
+      "Graph Neural Networks",
+      "Azure ML",
+      "Databases:  Neo4j",
+      "SQL Server"
+    ],
+    "domain": "Healthcare / Insurance",
+    "team_size": 5,
+    "duration": 4,
+    "slides": [
+      1
+    ],
+    "raw_text": "P004: Healthcare Claims Fraud Detection\nTechnical Metadata Table\nAttribute,Value\nDomain,Healthcare / Insurance\nProject Type,ML/AI\nTeam Size,5 people\nDuration,4 months\nProblem Statement & Context\nTraditional rules-based systems caught only 30% of fraud, leading to $40M in annual losses from fraudulent healthcare claims.\nSolution Architecture & Approach\nThe solution employed a  Graph Neural Network (GNN)  to analyze complex relationships between claims and provider networks. This was integrated with a rule engine to provide explainability, with real-time scoring served via Azure ML endpoints.\nTechnology Stack Breakdown\nLanguages:  Python |  Frameworks:  PyTorch, Graph Neural Networks |  Infrastructure:  Azure ML |  Databases:  Neo4j, SQL Server\nExpected Outcomes & Key Metrics\nFraud detection rate improved from 30% to 78%.\nEstimated $18M in annual savings.\nMaintained a false positive rate of less than 2%."
+  },
+  {
+    "id": "P005",
+    "name": "GenAI Document Intelligence for Pharma",
+    "problem": "Fragmented drug trial documentation (10,000+ PDFs) made regulatory submission preparation manual, error-prone, and inefficient.",
+    "solution": "The team built a  Retrieval-Augmented Generation (RAG)  pipeline using GPT-4 and custom embeddings. The system enabled semantic search over clinical trial documents with precise source attribution for regulatory queries.",
+    "outcomes": "75% reduction in regulatory document preparation time.\nPassed FDA audit with zero documentation gaps.",
+    "technologies": [
+      "OpenAI GPT-4",
+      "Orchestration:  LangChain",
+      "Vector Store:  FAISS",
+      "Python",
+      "Azure Blob Storage",
+      "Streamlit"
+    ],
+    "domain": "Pharma / Life Sciences",
+    "team_size": 4,
+    "duration": 3,
+    "slides": [
+      1
+    ],
+    "raw_text": "P005: GenAI Document Intelligence for Pharma\nTechnical Metadata Table\nAttribute,Value\nDomain,Pharma / Life Sciences\nProject Type,NLP / GenAI\nTeam Size,4 people\nDuration,3 months\nProblem Statement & Context\nFragmented drug trial documentation (10,000+ PDFs) made regulatory submission preparation manual, error-prone, and inefficient.\nSolution Architecture & Approach\nThe team built a  Retrieval-Augmented Generation (RAG)  pipeline using GPT-4 and custom embeddings. The system enabled semantic search over clinical trial documents with precise source attribution for regulatory queries.\nTechnology Stack Breakdown\nModels:  OpenAI GPT-4 |  Orchestration:  LangChain |  Vector Store:  FAISS |  Languages:  Python |  Infrastructure:  Azure Blob Storage, Streamlit\nExpected Outcomes & Key Metrics\n75% reduction in regulatory document preparation time.\nPassed FDA audit with zero documentation gaps."
+  },
+  {
+    "id": "P006",
+    "name": "E-Commerce Recommendation Engine",
+    "problem": "Low product discovery (2.1% click-through rate) on the homepage and search resulted in significant missed upsell revenue.",
+    "solution": "The solution featured a  Hybrid Collaborative + Content-Based Filtering  model. The architecture utilized user behavior, purchase history, and product embeddings, with deployment verified through A/B testing via feature flags.",
+    "outcomes": "Click-Through Rate (CTR) improved to 6.8% (3.2x baseline).\nGenerated $4.2M in incremental revenue in the first quarter post-launch.",
+    "technologies": [
+      "Python",
+      "TensorFlow",
+      "Apache Spark",
+      "AWS",
+      "Data:  Redis",
+      "Elasticsearch"
+    ],
+    "domain": "Retail / E-Commerce",
+    "team_size": 5,
+    "duration": 3,
+    "slides": [
+      1
+    ],
+    "raw_text": "P006: E-Commerce Recommendation Engine\nTechnical Metadata Table\nAttribute,Value\nDomain,Retail / E-Commerce\nProject Type,ML/AI\nTeam Size,5 people\nDuration,3 months\nProblem Statement & Context\nLow product discovery (2.1% click-through rate) on the homepage and search resulted in significant missed upsell revenue.\nSolution Architecture & Approach\nThe solution featured a  Hybrid Collaborative + Content-Based Filtering  model. The architecture utilized user behavior, purchase history, and product embeddings, with deployment verified through A/B testing via feature flags.\nTechnology Stack Breakdown\nLanguages:  Python |  Frameworks:  TensorFlow, Apache Spark |  Infrastructure:  AWS |  Data:  Redis, Elasticsearch\nExpected Outcomes & Key Metrics\nClick-Through Rate (CTR) improved to 6.8% (3.2x baseline).\nGenerated $4.2M in incremental revenue in the first quarter post-launch."
+  },
+  {
+    "id": "P007",
+    "name": "Predictive Maintenance for Industrial IoT",
+    "problem": "Unplanned equipment downtime across 200 manufacturing assets cost $500K per incident due to a lack of predictive monitoring.",
+    "solution": "The team developed a  Time-Series Anomaly Detection  system using LSTM models on sensor data streams. The architecture featured edge deployment on Raspberry Pi devices with cloud aggregation on AWS IoT.",
+    "outcomes": "Reduced unplanned downtime by 67%.\nSaved $3.2M in the first year.\n94% failure prediction accuracy with a 7-day horizon.",
+    "technologies": [
+      "Python",
+      "LSTM",
+      "TensorFlow Lite",
+      "AWS IoT",
+      "Data:  InfluxDB",
+      "Grafana"
+    ],
+    "domain": "Manufacturing / Energy",
+    "team_size": 4,
+    "duration": 4,
+    "slides": [
+      1
+    ],
+    "raw_text": "P007: Predictive Maintenance for Industrial IoT\nTechnical Metadata Table\nAttribute,Value\nDomain,Manufacturing / Energy\nProject Type,ML/AI\nTeam Size,4 people\nDuration,4 months\nProblem Statement & Context\nUnplanned equipment downtime across 200 manufacturing assets cost $500K per incident due to a lack of predictive monitoring.\nSolution Architecture & Approach\nThe team developed a  Time-Series Anomaly Detection  system using LSTM models on sensor data streams. The architecture featured edge deployment on Raspberry Pi devices with cloud aggregation on AWS IoT.\nTechnology Stack Breakdown\nLanguages:  Python |  Models:  LSTM, TensorFlow Lite |  Infrastructure:  AWS IoT |  Data:  InfluxDB, Grafana\nExpected Outcomes & Key Metrics\nReduced unplanned downtime by 67%.\nSaved $3.2M in the first year.\n94% failure prediction accuracy with a 7-day horizon."
+  },
+  {
+    "id": "P008",
+    "name": "Automated Data Quality Framework",
+    "problem": "Data quality issues across 12 source systems resulted in $1.5M in fines and required 400 hours per month of manual validation.",
+    "solution": "The team built an  Automated Data Quality Framework  based on Great Expectations, featuring 500+ automated tests. It was integrated into Airflow DAGs with Slack alerting and lineage tracking via dbt.",
+    "outcomes": "Zero data quality-related fines for 8 months post-launch.\n95% reduction in manual validation effort.",
+    "technologies": [
+      "Great Expectations",
+      "dbt",
+      "Orchestration:  Apache Airflow",
+      "Python",
+      "Data Warehouse:  Snowflake",
+      "APIs:  Slack API"
+    ],
+    "domain": "Financial Services",
+    "team_size": 3,
+    "duration": 2,
+    "slides": [
+      1
+    ],
+    "raw_text": "P008: Automated Data Quality Framework\nTechnical Metadata Table\nAttribute,Value\nDomain,Financial Services\nProject Type,Data Engineering\nTeam Size,3 people\nDuration,2 months\nProblem Statement & Context\nData quality issues across 12 source systems resulted in $1.5M in fines and required 400 hours per month of manual validation.\nSolution Architecture & Approach\nThe team built an  Automated Data Quality Framework  based on Great Expectations, featuring 500+ automated tests. It was integrated into Airflow DAGs with Slack alerting and lineage tracking via dbt.\nTechnology Stack Breakdown\nFrameworks:  Great Expectations, dbt |  Orchestration:  Apache Airflow |  Languages:  Python |  Data Warehouse:  Snowflake |  APIs:  Slack API\nExpected Outcomes & Key Metrics\nZero data quality-related fines for 8 months post-launch.\n95% reduction in manual validation effort."
+  },
+  {
+    "id": "P009",
+    "name": "Multi-Language Sentiment Analysis Platform",
+    "problem": "Inability to process 500K daily social mentions across 12 languages caused the brand monitoring team to miss reputation crises in real time.",
+    "solution": "The team deployed a  Fine-tuned Multilingual BERT (mBERT)  model. The real-time pipeline was built on Kafka and Elasticsearch, feeding an executive dashboard with crisis alerting.",
+    "outcomes": "Real-time monitoring across 12 languages with 89% sentiment accuracy.\nDetected 3 major brand crises within hours of occurrence.",
+    "technologies": [
+      "mBERT",
+      "HuggingFace",
+      "Python",
+      "Data Pipeline:  Apache Kafka",
+      "Search/Viz:  Elasticsearch",
+      "Kibana"
+    ],
+    "domain": "Consumer Goods / Marketing",
+    "team_size": 3,
+    "duration": 2,
+    "slides": [
+      1
+    ],
+    "raw_text": "P009: Multi-Language Sentiment Analysis Platform\nTechnical Metadata Table\nAttribute,Value\nDomain,Consumer Goods / Marketing\nProject Type,NLP / GenAI\nTeam Size,3 people\nDuration,2 months\nProblem Statement & Context\nInability to process 500K daily social mentions across 12 languages caused the brand monitoring team to miss reputation crises in real time.\nSolution Architecture & Approach\nThe team deployed a  Fine-tuned Multilingual BERT (mBERT)  model. The real-time pipeline was built on Kafka and Elasticsearch, feeding an executive dashboard with crisis alerting.\nTechnology Stack Breakdown\nModels:  mBERT, HuggingFace |  Languages:  Python |  Data Pipeline:  Apache Kafka |  Search/Viz:  Elasticsearch, Kibana\nExpected Outcomes & Key Metrics\nReal-time monitoring across 12 languages with 89% sentiment accuracy.\nDetected 3 major brand crises within hours of occurrence."
+  },
+  {
+    "id": "P010",
+    "name": "Cloud Cost Optimization Intelligence",
+    "problem": "Unmonitored cloud spend grew 40% year-over-year, leading to $2.8M in annual overspend identified by an external audit.",
+    "solution": "The architecture included a  Cost Attribution Pipeline  ingesting data from AWS and Azure. An ML model predicts spend anomalies, supporting a FinOps dashboard with rightsizing recommendations.",
+    "outcomes": "Identified $1.9M in potential annual savings.\nAchieved a 34% reduction in cloud spend within 3 months.",
+    "technologies": [
+      "Python",
+      "APIs:  AWS Cost Explorer",
+      "Azure Cost Management",
+      "Data Warehouse:  Snowflake",
+      "dbt",
+      "Visualization:  Tableau"
+    ],
+    "domain": "Technology / SaaS",
+    "team_size": 2,
+    "duration": 3,
+    "slides": [
+      1
+    ],
+    "raw_text": "P010: Cloud Cost Optimization Intelligence\nTechnical Metadata Table\nAttribute,Value\nDomain,Technology / SaaS\nProject Type,Data Engineering\nTeam Size,2 people\nDuration,6 weeks\nProblem Statement & Context\nUnmonitored cloud spend grew 40% year-over-year, leading to $2.8M in annual overspend identified by an external audit.\nSolution Architecture & Approach\nThe architecture included a  Cost Attribution Pipeline  ingesting data from AWS and Azure. An ML model predicts spend anomalies, supporting a FinOps dashboard with rightsizing recommendations.\nTechnology Stack Breakdown\nLanguages:  Python |  APIs:  AWS Cost Explorer, Azure Cost Management |  Data Warehouse:  Snowflake, dbt |  Visualization:  Tableau\nExpected Outcomes & Key Metrics\nIdentified $1.9M in potential annual savings.\nAchieved a 34% reduction in cloud spend within 3 months."
+  },
+  {
+    "id": "P011",
+    "name": "LLM-Powered HR Policy Chatbot",
+    "problem": "Over 3,000 repetitive HR questions per month overwhelmed the team, with a 48-hour response time causing employee frustration.",
+    "solution": "The team implemented a  RAG-based Chatbot  using GPT-3.5-turbo over internal HR policy documents. It integrated with Slack and MS Teams, featuring escalation routing for complex queries.",
+    "outcomes": "Deflected 78% of HR queries.\nResponse time reduced from 48 hours to under 30 seconds.\nEmployee satisfaction rating of 4.6/5.",
+    "technologies": [
+      "OpenAI GPT-3.5",
+      "Orchestration:  LangChain",
+      "Vector Store:  Pinecone",
+      "Python",
+      "APIs:  Slack SDK",
+      "MS Teams API"
+    ],
+    "domain": "HR / Enterprise",
+    "team_size": 2,
+    "duration": 0,
+    "slides": [
+      1
+    ],
+    "raw_text": "P011: LLM-Powered HR Policy Chatbot\nTechnical Metadata Table\nAttribute,Value\nDomain,HR / Enterprise\nProject Type,NLP / GenAI\nTeam Size,2 people\nDuration,6 weeks\nProblem Statement & Context\nOver 3,000 repetitive HR questions per month overwhelmed the team, with a 48-hour response time causing employee frustration.\nSolution Architecture & Approach\nThe team implemented a  RAG-based Chatbot  using GPT-3.5-turbo over internal HR policy documents. It integrated with Slack and MS Teams, featuring escalation routing for complex queries.\nTechnology Stack Breakdown\nModels:  OpenAI GPT-3.5 |  Orchestration:  LangChain |  Vector Store:  Pinecone |  Languages:  Python |  APIs:  Slack SDK, MS Teams API\nExpected Outcomes & Key Metrics\nDeflected 78% of HR queries.\nResponse time reduced from 48 hours to under 30 seconds.\nEmployee satisfaction rating of 4.6/5."
+  },
+  {
+    "id": "P012",
+    "name": "Real-Time Fraud Detection for Payments",
+    "problem": "A 0.3% fraud rate ($9M annual loss) was driven by a legacy rule engine (800ms) that was too slow for modern transaction volumes.",
+    "solution": "The team built a  Streaming Machine Learning Pipeline  on Apache Flink with a feature store on Redis. The gradient boosting model achieved 50ms inference latency and was rolled out via shadow mode deployment.",
+    "outcomes": "Fraud rate reduced to 0.07%.\n$7.4M in annual loss prevention.\nP99 latency of 45ms at 50,000 transactions per second (TPS).",
+    "technologies": [
+      "Streaming:  Apache Flink",
+      "Apache Kafka",
+      "XGBoost",
+      "Python",
+      "Storage:  Redis",
+      "Kubernetes"
+    ],
+    "domain": "FinTech / Banking",
+    "team_size": 7,
+    "duration": 6,
+    "slides": [
+      1
+    ],
+    "raw_text": "P012: Real-Time Fraud Detection for Payments\nTechnical Metadata Table\nAttribute,Value\nDomain,FinTech / Banking\nProject Type,ML/AI\nTeam Size,7 people\nDuration,6 months\nProblem Statement & Context\nA 0.3% fraud rate ($9M annual loss) was driven by a legacy rule engine (800ms) that was too slow for modern transaction volumes.\nSolution Architecture & Approach\nThe team built a  Streaming Machine Learning Pipeline  on Apache Flink with a feature store on Redis. The gradient boosting model achieved 50ms inference latency and was rolled out via shadow mode deployment.\nTechnology Stack Breakdown\nStreaming:  Apache Flink, Apache Kafka |  Models:  XGBoost |  Languages:  Python |  Storage:  Redis |  Infrastructure:  Kubernetes\nExpected Outcomes & Key Metrics\nFraud rate reduced to 0.07%.\n$7.4M in annual loss prevention.\nP99 latency of 45ms at 50,000 transactions per second (TPS)."
+  },
+  {
+    "id": "P013",
+    "name": "Drug Discovery Target Identification",
+    "problem": "Traditional target identification took 3\u20135 years, creating a $200M+ opportunity cost by blocking the early-stage drug pipeline.",
+    "solution": "The solution applied a  Graph Machine Learning  model to protein interaction networks, combined with literature mining via BioBERT. The system generated prioritization scores for 10,000+ gene candidates.",
+    "outcomes": "Identified 3 novel targets that were subsequently validated in the lab.\nReduced initial screening time from 18 months to 6 weeks.",
+    "technologies": [
+      "BioBERT",
+      "PyTorch Geometric",
+      "Libraries:  RDKit",
+      "Neo4j",
+      "AWS"
+    ],
+    "domain": "Pharma / Life Sciences",
+    "team_size": 6,
+    "duration": 8,
+    "slides": [
+      1
+    ],
+    "raw_text": "P013: Drug Discovery Target Identification\nTechnical Metadata Table\nAttribute,Value\nDomain,Pharma / Life Sciences\nProject Type,ML/AI\nTeam Size,6 people\nDuration,8 months\nProblem Statement & Context\nTraditional target identification took 3\u20135 years, creating a $200M+ opportunity cost by blocking the early-stage drug pipeline.\nSolution Architecture & Approach\nThe solution applied a  Graph Machine Learning  model to protein interaction networks, combined with literature mining via BioBERT. The system generated prioritization scores for 10,000+ gene candidates.\nTechnology Stack Breakdown\nModels:  BioBERT |  Frameworks:  PyTorch Geometric |  Libraries:  RDKit |  Database:  Neo4j |  Infrastructure:  AWS\nExpected Outcomes & Key Metrics\nIdentified 3 novel targets that were subsequently validated in the lab.\nReduced initial screening time from 18 months to 6 weeks."
+  },
+  {
+    "id": "P014",
+    "name": "Automated Code Review Assistant",
+    "problem": "A code review backlog resulted in a 3-day average Pull Request (PR) merge time, slowing release velocity and developer productivity.",
+    "solution": "The team deployed an  LLM-based Code Review Bot  integrated with GitHub PRs. A fine-tuned CodeLlama model was utilized for security vulnerability detection and style compliance.",
+    "outcomes": "75% reduction in PR review time.\nSecurity vulnerability detection at 82% recall.\n40% improvement in code quality scores.",
+    "technologies": [
+      "CodeLlama",
+      "Python",
+      "FastAPI",
+      "Tools:  GitHub Actions",
+      "Docker",
+      "PostgreSQL"
+    ],
+    "domain": "Technology / DevOps",
+    "team_size": 3,
+    "duration": 2,
+    "slides": [
+      1
+    ],
+    "raw_text": "P014: Automated Code Review Assistant\nTechnical Metadata Table\nAttribute,Value\nDomain,Technology / DevOps\nProject Type,NLP / GenAI\nTeam Size,3 people\nDuration,2 months\nProblem Statement & Context\nA code review backlog resulted in a 3-day average Pull Request (PR) merge time, slowing release velocity and developer productivity.\nSolution Architecture & Approach\nThe team deployed an  LLM-based Code Review Bot  integrated with GitHub PRs. A fine-tuned CodeLlama model was utilized for security vulnerability detection and style compliance.\nTechnology Stack Breakdown\nModels:  CodeLlama |  Languages:  Python |  Frameworks:  FastAPI |  Tools:  GitHub Actions, Docker |  Database:  PostgreSQL\nExpected Outcomes & Key Metrics\n75% reduction in PR review time.\nSecurity vulnerability detection at 82% recall.\n40% improvement in code quality scores."
+  },
+  {
+    "id": "P015",
+    "name": "Customer 360 Data Platform",
+    "problem": "Customer data was siloed across 8 systems (CRM, billing, support, etc.), preventing the business from delivering personalized experiences.",
+    "solution": "The team built an  Identity Resolution Pipeline  using probabilistic matching. This created unified customer profiles in Snowflake, with a dbt transformation layer and a real-time API for downstream access.",
+    "outcomes": "Unified profiles for 12M customers.\n18% uplift in cross-sell conversion due to improved personalization.",
+    "technologies": [
+      "Data Warehouse:  Snowflake",
+      "dbt",
+      "Processing:  Apache Spark",
+      "Python",
+      "Orchestration:  Airflow",
+      "Access:  REST API"
+    ],
+    "domain": "Retail / Banking",
+    "team_size": 5,
+    "duration": 4,
+    "slides": [
+      1
+    ],
+    "raw_text": "P015: Customer 360 Data Platform\nTechnical Metadata Table\nAttribute,Value\nDomain,Retail / Banking\nProject Type,Data Engineering\nTeam Size,5 people\nDuration,4 months\nProblem Statement & Context\nCustomer data was siloed across 8 systems (CRM, billing, support, etc.), preventing the business from delivering personalized experiences.\nSolution Architecture & Approach\nThe team built an  Identity Resolution Pipeline  using probabilistic matching. This created unified customer profiles in Snowflake, with a dbt transformation layer and a real-time API for downstream access.\nTechnology Stack Breakdown\nData Warehouse:  Snowflake, dbt |  Processing:  Apache Spark |  Languages:  Python |  Orchestration:  Airflow |  Access:  REST API\nExpected Outcomes & Key Metrics\nUnified profiles for 12M customers.\n18% uplift in cross-sell conversion due to improved personalization."
+  },
+  {
+    "id": "P016",
+    "name": "NLP-Based Resume Screening System",
+    "problem": "Recruiters manually screened 10,000+ resumes per month, with a 72-hour time-to-shortlist frustrating hiring managers.",
+    "solution": "The team used  Sentence-BERT Embeddings  for semantic matching between Job Descriptions and resumes. The pipeline integrated with ATS and included a bias audit module for fairness.",
+    "outcomes": "Time-to-shortlist reduced from 72 hours to 4 hours.\n91% hiring manager satisfaction with shortlist quality.",
+    "technologies": [
+      "Sentence-BERT",
+      "HuggingFace",
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "APIs:  Workday API"
+    ],
+    "domain": "HR / Recruitment",
+    "team_size": 3,
+    "duration": 0,
+    "slides": [
+      1
+    ],
+    "raw_text": "P016: NLP-Based Resume Screening System\nTechnical Metadata Table\nAttribute,Value\nDomain,HR / Recruitment\nProject Type,NLP / GenAI\nTeam Size,3 people\nDuration,10 weeks\nProblem Statement & Context\nRecruiters manually screened 10,000+ resumes per month, with a 72-hour time-to-shortlist frustrating hiring managers.\nSolution Architecture & Approach\nThe team used  Sentence-BERT Embeddings  for semantic matching between Job Descriptions and resumes. The pipeline integrated with ATS and included a bias audit module for fairness.\nTechnology Stack Breakdown\nModels:  Sentence-BERT, HuggingFace |  Languages:  Python |  Frameworks:  FastAPI |  Database:  PostgreSQL |  APIs:  Workday API\nExpected Outcomes & Key Metrics\nTime-to-shortlist reduced from 72 hours to 4 hours.\n91% hiring manager satisfaction with shortlist quality."
+  },
+  {
+    "id": "P017",
+    "name": "Energy Demand Forecasting System",
+    "problem": "Inaccurate demand forecasts led a utility company to over-procure energy by 12%, costing $15M in unnecessary contracts.",
+    "solution": "The team built an  Ensemble Forecasting System  using Prophet for trends and LSTM for short-term patterns. The system, which included weather regressors, was deployed on Azure ML with automated daily retraining.",
+    "outcomes": "Forecast accuracy improved from 83% to 96%.\nAnnual savings of $11M in energy procurement costs.",
+    "technologies": [
+      "Python",
+      "Prophet",
+      "LSTM",
+      "Azure ML",
+      "SQL Server",
+      "Visualization:  Power BI"
+    ],
+    "domain": "Energy / Utilities",
+    "team_size": 4,
+    "duration": 3,
+    "slides": [
+      1
+    ],
+    "raw_text": "P017: Energy Demand Forecasting System\nTechnical Metadata Table\nAttribute,Value\nDomain,Energy / Utilities\nProject Type,ML/AI\nTeam Size,4 people\nDuration,3 months\nProblem Statement & Context\nInaccurate demand forecasts led a utility company to over-procure energy by 12%, costing $15M in unnecessary contracts.\nSolution Architecture & Approach\nThe team built an  Ensemble Forecasting System  using Prophet for trends and LSTM for short-term patterns. The system, which included weather regressors, was deployed on Azure ML with automated daily retraining.\nTechnology Stack Breakdown\nLanguages:  Python |  Models:  Prophet, LSTM |  Infrastructure:  Azure ML |  Database:  SQL Server |  Visualization:  Power BI\nExpected Outcomes & Key Metrics\nForecast accuracy improved from 83% to 96%.\nAnnual savings of $11M in energy procurement costs."
+  },
+  {
+    "id": "P018",
+    "name": "Logistics Route Optimization Engine",
+    "problem": "Static route plans for 500 vehicles caused 22% excess mileage and $6M in annual fuel waste.",
+    "solution": "The team implemented  Dynamic Vehicle Routing  using Google OR-Tools. The solution integrated real-time traffic via HERE API and managed constraints for time windows and vehicle capacity.",
+    "outcomes": "18% reduction in total mileage.\n$4.8M in annual fuel savings.\nOn-time delivery improved from 84% to 97%.",
+    "technologies": [
+      "Optimization:  Google OR-Tools",
+      "Python",
+      "FastAPI",
+      "APIs:  HERE API",
+      "PostgreSQL",
+      "React"
+    ],
+    "domain": "Logistics / Supply Chain",
+    "team_size": 5,
+    "duration": 4,
+    "slides": [
+      1
+    ],
+    "raw_text": "P018: Logistics Route Optimization Engine\nTechnical Metadata Table\nAttribute,Value\nDomain,Logistics / Supply Chain\nProject Type,ML/AI\nTeam Size,5 people\nDuration,4 months\nProblem Statement & Context\nStatic route plans for 500 vehicles caused 22% excess mileage and $6M in annual fuel waste.\nSolution Architecture & Approach\nThe team implemented  Dynamic Vehicle Routing  using Google OR-Tools. The solution integrated real-time traffic via HERE API and managed constraints for time windows and vehicle capacity.\nTechnology Stack Breakdown\nOptimization:  Google OR-Tools |  Languages:  Python |  Frameworks:  FastAPI |  APIs:  HERE API |  Database:  PostgreSQL |  Frontend:  React\nExpected Outcomes & Key Metrics\n18% reduction in total mileage.\n$4.8M in annual fuel savings.\nOn-time delivery improved from 84% to 97%."
+  },
+  {
+    "id": "P019",
+    "name": "Social Media Analytics Pipeline",
+    "problem": "Weekly batch analytics on social data caused the marketing team to miss real-time campaign performance signals.",
+    "solution": "The team built a  Streaming Ingestion Pipeline  from Twitter and Instagram APIs via Kafka. Spark Streaming handled aggregations, feeding a near-real-time Power BI dashboard refreshing every 5 minutes.",
+    "outcomes": "Campaign optimization latency reduced from 7 days to 15 minutes.\n28% improvement in campaign ROI.",
+    "technologies": [
+      "Data Pipeline:  Apache Kafka",
+      "Spark Streaming",
+      "Python",
+      "Azure",
+      "Visualization:  Power BI",
+      "APIs:  Twitter API"
+    ],
+    "domain": "Marketing / Media",
+    "team_size": 3,
+    "duration": 2,
+    "slides": [
+      1
+    ],
+    "raw_text": "P019: Social Media Analytics Pipeline\nTechnical Metadata Table\nAttribute,Value\nDomain,Marketing / Media\nProject Type,Data Engineering\nTeam Size,3 people\nDuration,2 months\nProblem Statement & Context\nWeekly batch analytics on social data caused the marketing team to miss real-time campaign performance signals.\nSolution Architecture & Approach\nThe team built a  Streaming Ingestion Pipeline  from Twitter and Instagram APIs via Kafka. Spark Streaming handled aggregations, feeding a near-real-time Power BI dashboard refreshing every 5 minutes.\nTechnology Stack Breakdown\nData Pipeline:  Apache Kafka, Spark Streaming |  Languages:  Python |  Infrastructure:  Azure |  Visualization:  Power BI |  APIs:  Twitter API\nExpected Outcomes & Key Metrics\nCampaign optimization latency reduced from 7 days to 15 minutes.\n28% improvement in campaign ROI."
+  },
+  {
+    "id": "P020",
+    "name": "Medical Image Classification for Radiology",
+    "problem": "Radiologists reviewed 400+ X-rays daily with a 48-hour report turnaround and a 12% missed finding rate.",
+    "solution": "An  EfficientNet-based CNN  was fine-tuned on 120K labeled images for 14 pathology classes. The system integrated with PACS via the DICOM standard and used uncertainty quantification for triage.",
+    "outcomes": "Report turnaround reduced to 8 hours.\nSensitivity improved to 94% (from 88% baseline).\nObtained FDA 510(k) clearance.",
+    "technologies": [
+      "EfficientNet",
+      "PyTorch",
+      "Python",
+      "AWS",
+      "Standards:  DICOM",
+      "APIs:  FastAPI"
+    ],
+    "domain": "Healthcare",
+    "team_size": 6,
+    "duration": 6,
+    "slides": [
+      1
+    ],
+    "raw_text": "P020: Medical Image Classification for Radiology\nTechnical Metadata Table\nAttribute,Value\nDomain,Healthcare\nProject Type,ML/AI\nTeam Size,6 people\nDuration,6 months\nProblem Statement & Context\nRadiologists reviewed 400+ X-rays daily with a 48-hour report turnaround and a 12% missed finding rate.\nSolution Architecture & Approach\nAn  EfficientNet-based CNN  was fine-tuned on 120K labeled images for 14 pathology classes. The system integrated with PACS via the DICOM standard and used uncertainty quantification for triage.\nTechnology Stack Breakdown\nModels:  EfficientNet |  Frameworks:  PyTorch |  Languages:  Python |  Infrastructure:  AWS |  Standards:  DICOM |  APIs:  FastAPI\nExpected Outcomes & Key Metrics\nReport turnaround reduced to 8 hours.\nSensitivity improved to 94% (from 88% baseline).\nObtained FDA 510(k) clearance."
+  },
+  {
+    "id": "P021",
+    "name": "Automated Financial Reporting Pipeline",
+    "problem": "Month-end close took 12 days, with 60% of that time spent on manual data consolidation across 30 disparate Excel files.",
+    "solution": "The team implemented  Automated ETL  from ERP systems into Snowflake. Financial consolidation logic was managed through dbt models, with pre-built Power BI templates using row-level security.",
+    "outcomes": "Month-end close reduced from 12 days to 3 days.\n95% reduction in manual effort.\nZero financial restatements in the first 12 months.",
+    "technologies": [
+      "Data Warehouse:  Snowflake",
+      "dbt",
+      "Orchestration:  Airflow",
+      "Python",
+      "Visualization:  Power BI",
+      "APIs:  SAP ERP API"
+    ],
+    "domain": "Financial Services",
+    "team_size": 3,
+    "duration": 3,
+    "slides": [
+      1
+    ],
+    "raw_text": "P021: Automated Financial Reporting Pipeline\nTechnical Metadata Table\nAttribute,Value\nDomain,Financial Services\nProject Type,Data Engineering\nTeam Size,3 people\nDuration,3 months\nProblem Statement & Context\nMonth-end close took 12 days, with 60% of that time spent on manual data consolidation across 30 disparate Excel files.\nSolution Architecture & Approach\nThe team implemented  Automated ETL  from ERP systems into Snowflake. Financial consolidation logic was managed through dbt models, with pre-built Power BI templates using row-level security.\nTechnology Stack Breakdown\nData Warehouse:  Snowflake, dbt |  Orchestration:  Airflow |  Languages:  Python |  Visualization:  Power BI |  APIs:  SAP ERP API\nExpected Outcomes & Key Metrics\nMonth-end close reduced from 12 days to 3 days.\n95% reduction in manual effort.\nZero financial restatements in the first 12 months."
+  },
+  {
+    "id": "P022",
+    "name": "Conversational AI for Banking Support",
+    "problem": "A call center handled 50,000 monthly inquiries at $8 per call, with 70% of volume coming from repetitive balance/transaction queries.",
+    "solution": "The team built a  Rasa-based Conversational AI  integrated with the core banking system. The architecture supported multi-turn dialogue and context-aware handoffs to live agents.",
+    "outcomes": "Automated 65% of call volume.\nAnnual savings of $2.8M.\nMaintained a Customer Satisfaction (CSAT) rating of 4.2/5.",
+    "technologies": [
+      "Rasa",
+      "Python",
+      "Docker",
+      "Kubernetes",
+      "Data:  Redis",
+      "APIs:  Core Banking API"
+    ],
+    "domain": "Banking / FinTech",
+    "team_size": 5,
+    "duration": 5,
+    "slides": [
+      1
+    ],
+    "raw_text": "P022: Conversational AI for Banking Support\nTechnical Metadata Table\nAttribute,Value\nDomain,Banking / FinTech\nProject Type,NLP / GenAI\nTeam Size,5 people\nDuration,5 months\nProblem Statement & Context\nA call center handled 50,000 monthly inquiries at $8 per call, with 70% of volume coming from repetitive balance/transaction queries.\nSolution Architecture & Approach\nThe team built a  Rasa-based Conversational AI  integrated with the core banking system. The architecture supported multi-turn dialogue and context-aware handoffs to live agents.\nTechnology Stack Breakdown\nFrameworks:  Rasa |  Languages:  Python |  Infrastructure:  Docker, Kubernetes |  Data:  Redis |  APIs:  Core Banking API\nExpected Outcomes & Key Metrics\nAutomated 65% of call volume.\nAnnual savings of $2.8M.\nMaintained a Customer Satisfaction (CSAT) rating of 4.2/5."
+  },
+  {
+    "id": "P023",
+    "name": "Product Catalog Embedding & Search",
+    "problem": "Keyword-based search returned irrelevant results for 35% of queries, leading to $1.2M in monthly revenue loss from abandoned searches.",
+    "solution": "The solution utilized  Multimodal Product Embeddings  via a fine-tuned CLIP model. A semantic search index was built in Elasticsearch with a KNN plugin, supported by an A/B testing framework.",
+    "outcomes": "Search relevance improved by 47%.\nAbandoned search rate reduced to 11%.\n$680K in monthly revenue recovery.",
+    "technologies": [
+      "CLIP",
+      "Python",
+      "Search:  Elasticsearch",
+      "FastAPI",
+      "React",
+      "AWS S3"
+    ],
+    "domain": "E-Commerce / Retail",
+    "team_size": 4,
+    "duration": 3,
+    "slides": [
+      1
+    ],
+    "raw_text": "P023: Product Catalog Embedding & Search\nTechnical Metadata Table\nAttribute,Value\nDomain,E-Commerce / Retail\nProject Type,NLP / GenAI\nTeam Size,4 people\nDuration,3 months\nProblem Statement & Context\nKeyword-based search returned irrelevant results for 35% of queries, leading to $1.2M in monthly revenue loss from abandoned searches.\nSolution Architecture & Approach\nThe solution utilized  Multimodal Product Embeddings  via a fine-tuned CLIP model. A semantic search index was built in Elasticsearch with a KNN plugin, supported by an A/B testing framework.\nTechnology Stack Breakdown\nModels:  CLIP |  Languages:  Python |  Search:  Elasticsearch |  Frameworks:  FastAPI |  Frontend:  React |  Infrastructure:  AWS S3\nExpected Outcomes & Key Metrics\nSearch relevance improved by 47%.\nAbandoned search rate reduced to 11%.\n$680K in monthly revenue recovery."
+  },
+  {
+    "id": "P024",
+    "name": "Real-Time Patient Deterioration Alerts",
+    "problem": "ICU teams missed early signs of patient deterioration; 22% of preventable codes occurred 6+ hours after the first warning signs appeared in vitals.",
+    "solution": "The team developed an  LSTM Model  to analyze continuous vitals streams and predict deterioration 6 hours in advance. The alert system was integrated with nurse station monitors via the HL7 FHIR standard.",
+    "outcomes": "Early warning rate improved by 41%.\nPreventable deterioration events reduced by 35%.\nIRB-approved clinical trial initiated.",
+    "technologies": [
+      "LSTM",
+      "TensorFlow",
+      "Data Pipeline:  Apache Kafka",
+      "Python",
+      "Standards:  HL7 FHIR",
+      "PostgreSQL"
+    ],
+    "domain": "Healthcare",
+    "team_size": 5,
+    "duration": 5,
+    "slides": [
+      1
+    ],
+    "raw_text": "P024: Real-Time Patient Deterioration Alerts\nTechnical Metadata Table\nAttribute,Value\nDomain,Healthcare\nProject Type,ML/AI\nTeam Size,5 people\nDuration,5 months\nProblem Statement & Context\nICU teams missed early signs of patient deterioration; 22% of preventable codes occurred 6+ hours after the first warning signs appeared in vitals.\nSolution Architecture & Approach\nThe team developed an  LSTM Model  to analyze continuous vitals streams and predict deterioration 6 hours in advance. The alert system was integrated with nurse station monitors via the HL7 FHIR standard.\nTechnology Stack Breakdown\nModels:  LSTM |  Frameworks:  TensorFlow |  Data Pipeline:  Apache Kafka |  Languages:  Python |  Standards:  HL7 FHIR |  Database:  PostgreSQL\nExpected Outcomes & Key Metrics\nEarly warning rate improved by 41%.\nPreventable deterioration events reduced by 35%.\nIRB-approved clinical trial initiated."
+  },
+  {
+    "id": "P025",
+    "name": "Data Lakehouse Migration (On-Prem to Cloud)",
+    "problem": "A legacy 500TB on-prem Hadoop cluster cost $1.2M/year to maintain and failed to meet 8-hour SLAs for critical reporting.",
+    "solution": "The team executed a  Lift-and-Shift Migration  to Azure Data Lake Gen2 and Databricks. Delta Lake provided ACID transactions, and Spark job optimization was implemented to reduce compute costs by 45%.",
+    "outcomes": "Infrastructure costs reduced by 55%.\nReport SLA improved from 8 hours to 90 minutes.\nZero data loss during the migration process.",
+    "technologies": [
+      "Azure Data Lake Gen2",
+      "Terraform",
+      "Platform:  Databricks",
+      "Delta Lake",
+      "Data Engineering:  Apache Spark",
+      "dbt"
+    ],
+    "domain": "Retail",
+    "team_size": 8,
+    "duration": 7,
+    "slides": [
+      1
+    ],
+    "raw_text": "P025: Data Lakehouse Migration (On-Prem to Cloud)\nTechnical Metadata Table\nAttribute,Value\nDomain,Retail\nProject Type,Data Engineering\nTeam Size,8 people\nDuration,7 months\nProblem Statement & Context\nA legacy 500TB on-prem Hadoop cluster cost $1.2M/year to maintain and failed to meet 8-hour SLAs for critical reporting.\nSolution Architecture & Approach\nThe team executed a  Lift-and-Shift Migration  to Azure Data Lake Gen2 and Databricks. Delta Lake provided ACID transactions, and Spark job optimization was implemented to reduce compute costs by 45%.\nTechnology Stack Breakdown\nInfrastructure:  Azure Data Lake Gen2, Terraform |  Platform:  Databricks, Delta Lake |  Data Engineering:  Apache Spark, dbt\nExpected Outcomes & Key Metrics\nInfrastructure costs reduced by 55%.\nReport SLA improved from 8 hours to 90 minutes.\nZero data loss during the migration process."
+  },
+  {
+    "id": "P026",
+    "name": "LLM-Assisted Sales Proposal Generator",
+    "problem": "Sales teams spent 6\u20138 hours per proposal, with inconsistent messaging contributing to a 40% loss rate on qualified deals.",
+    "solution": "The team built a  RAG-based Proposal Generator  utilizing past winning proposals. GPT-4 was used to generate first-draft proposals customized to the prospect's industry and deal size.",
+    "outcomes": "Proposal creation time reduced from 8 hours to 45 minutes.\nWin rate improved by 18% within two quarters.",
+    "technologies": [
+      "OpenAI GPT-4",
+      "Orchestration:  LangChain",
+      "Vector Store:  Pinecone",
+      "Python",
+      "React",
+      "APIs:  Salesforce API"
+    ],
+    "domain": "B2B SaaS / Sales",
+    "team_size": 2,
+    "duration": 0,
+    "slides": [
+      1
+    ],
+    "raw_text": "P026: LLM-Assisted Sales Proposal Generator\nTechnical Metadata Table\nAttribute,Value\nDomain,B2B SaaS / Sales\nProject Type,NLP / GenAI\nTeam Size,2 people\nDuration,6 weeks\nProblem Statement & Context\nSales teams spent 6\u20138 hours per proposal, with inconsistent messaging contributing to a 40% loss rate on qualified deals.\nSolution Architecture & Approach\nThe team built a  RAG-based Proposal Generator  utilizing past winning proposals. GPT-4 was used to generate first-draft proposals customized to the prospect's industry and deal size.\nTechnology Stack Breakdown\nModels:  OpenAI GPT-4 |  Orchestration:  LangChain |  Vector Store:  Pinecone |  Languages:  Python |  Frontend:  React |  APIs:  Salesforce API\nExpected Outcomes & Key Metrics\nProposal creation time reduced from 8 hours to 45 minutes.\nWin rate improved by 18% within two quarters."
+  },
+  {
+    "id": "P027",
+    "name": "Inventory Demand Forecasting at SKU Level",
+    "problem": "A 28% stockout rate and 19% overstock across 50,000 SKUs caused $22M in lost sales and $8M in annual write-offs.",
+    "solution": "The team applied  Hierarchical Time-Series Forecasting  using the M5 winning approach (LightGBM + reconciliation). The system was integrated with SAP for automated replenishment triggers.",
+    "outcomes": "Stockout rate reduced to 9%.\nOverstock write-offs reduced by 62%.\n$18M combined financial improvement in the first year.",
+    "technologies": [
+      "Python",
+      "LightGBM",
+      "Libraries:  Statsmodels",
+      "Azure",
+      "Snowflake",
+      "APIs:  SAP API"
+    ],
+    "domain": "Retail / FMCG",
+    "team_size": 4,
+    "duration": 4,
+    "slides": [
+      1
+    ],
+    "raw_text": "P027: Inventory Demand Forecasting at SKU Level\nTechnical Metadata Table\nAttribute,Value\nDomain,Retail / FMCG\nProject Type,ML/AI\nTeam Size,4 people\nDuration,4 months\nProblem Statement & Context\nA 28% stockout rate and 19% overstock across 50,000 SKUs caused $22M in lost sales and $8M in annual write-offs.\nSolution Architecture & Approach\nThe team applied  Hierarchical Time-Series Forecasting  using the M5 winning approach (LightGBM + reconciliation). The system was integrated with SAP for automated replenishment triggers.\nTechnology Stack Breakdown\nLanguages:  Python |  Models:  LightGBM |  Libraries:  Statsmodels |  Infrastructure:  Azure, Snowflake |  APIs:  SAP API\nExpected Outcomes & Key Metrics\nStockout rate reduced to 9%.\nOverstock write-offs reduced by 62%.\n$18M combined financial improvement in the first year."
+  },
+  {
+    "id": "P028",
+    "name": "Automated Compliance Document Extraction",
+    "problem": "A compliance team manually extracted data from 2,000+ regulatory filings per month, with a 5% error rate causing frequent audit findings.",
+    "solution": "The team built a  Document AI Pipeline  using Google Document AI and a custom NER model for entity extraction. The system featured a human-in-the-loop workflow for low-confidence extractions.",
+    "outcomes": "Manual effort reduced by 85%.\nError rate reduced to 0.3%.\nCompliance audit findings eliminated for 2 consecutive years.",
+    "technologies": [
+      "custom NER",
+      "Python",
+      "Libraries:  spaCy",
+      "FastAPI",
+      "Google Cloud",
+      "PostgreSQL",
+      "APIs:  Google Document AI"
+    ],
+    "domain": "Financial Services / Compliance",
+    "team_size": 3,
+    "duration": 0,
+    "slides": [
+      1
+    ],
+    "raw_text": "P028: Automated Compliance Document Extraction\nTechnical Metadata Table\nAttribute,Value\nDomain,Financial Services / Compliance\nProject Type,NLP / GenAI\nTeam Size,3 people\nDuration,10 weeks\nProblem Statement & Context\nA compliance team manually extracted data from 2,000+ regulatory filings per month, with a 5% error rate causing frequent audit findings.\nSolution Architecture & Approach\nThe team built a  Document AI Pipeline  using Google Document AI and a custom NER model for entity extraction. The system featured a human-in-the-loop workflow for low-confidence extractions.\nTechnology Stack Breakdown\nModels:  custom NER |  Languages:  Python |  Libraries:  spaCy |  Frameworks:  FastAPI |  Infrastructure:  Google Cloud |  Database:  PostgreSQL |  APIs:  Google Document AI\nExpected Outcomes & Key Metrics\nManual effort reduced by 85%.\nError rate reduced to 0.3%.\nCompliance audit findings eliminated for 2 consecutive years."
+  },
+  {
+    "id": "P029",
+    "name": "Cybersecurity Threat Intelligence Platform",
+    "problem": "A 98% false positive rate across 5M+ daily events caused significant alert fatigue and a 4-hour mean detection time.",
+    "solution": "The team implemented  ML-based Alert Triage  using Isolation Forest and UEBA behavioral models. A knowledge graph correlated threats, and SOAR integration automated response playbooks.",
+    "outcomes": "False positive rate reduced to 12%.\nMean detection time improved from 4 hours to 18 minutes.\nSOC capacity freed by 60%.",
+    "technologies": [
+      "Python",
+      "Libraries:  Scikit-learn",
+      "Data:  Splunk",
+      "Elasticsearch",
+      "Graph:  Neo4j",
+      "Docker"
+    ],
+    "domain": "Cybersecurity",
+    "team_size": 5,
+    "duration": 5,
+    "slides": [
+      1
+    ],
+    "raw_text": "P029: Cybersecurity Threat Intelligence Platform\nTechnical Metadata Table\nAttribute,Value\nDomain,Cybersecurity\nProject Type,ML/AI\nTeam Size,5 people\nDuration,5 months\nProblem Statement & Context\nA 98% false positive rate across 5M+ daily events caused significant alert fatigue and a 4-hour mean detection time.\nSolution Architecture & Approach\nThe team implemented  ML-based Alert Triage  using Isolation Forest and UEBA behavioral models. A knowledge graph correlated threats, and SOAR integration automated response playbooks.\nTechnology Stack Breakdown\nLanguages:  Python |  Libraries:  Scikit-learn |  Data:  Splunk, Elasticsearch |  Graph:  Neo4j |  Infrastructure:  Docker\nExpected Outcomes & Key Metrics\nFalse positive rate reduced to 12%.\nMean detection time improved from 4 hours to 18 minutes.\nSOC capacity freed by 60%."
+  },
+  {
+    "id": "P030",
+    "name": "Warehouse Slotting Optimization",
+    "problem": "Poor product placement strategies limited warehouse picking efficiency to 65 lines/hour, significantly below the industry benchmark of 120.",
+    "solution": "The team developed an  ML-based Slotting Engine  using order co-occurrence mining and velocity analysis. A genetic algorithm optimized bin assignments to minimize travel time.",
+    "outcomes": "Picking rate improved to 108 lines/hour (66% improvement).\nAnnual labor savings of $1.4M.",
+    "technologies": [
+      "Python",
+      "Libraries:  Scikit-learn",
+      "DEAP (genetic algo)",
+      "FastAPI",
+      "PostgreSQL",
+      "Visualization:  Power BI"
+    ],
+    "domain": "Logistics / Warehouse",
+    "team_size": 3,
+    "duration": 2,
+    "slides": [
+      1
+    ],
+    "raw_text": "P030: Warehouse Slotting Optimization\nTechnical Metadata Table\nAttribute,Value\nDomain,Logistics / Warehouse\nProject Type,ML/AI\nTeam Size,3 people\nDuration,2 months\nProblem Statement & Context\nPoor product placement strategies limited warehouse picking efficiency to 65 lines/hour, significantly below the industry benchmark of 120.\nSolution Architecture & Approach\nThe team developed an  ML-based Slotting Engine  using order co-occurrence mining and velocity analysis. A genetic algorithm optimized bin assignments to minimize travel time.\nTechnology Stack Breakdown\nLanguages:  Python |  Libraries:  Scikit-learn, DEAP (genetic algo) |  Frameworks:  FastAPI |  Database:  PostgreSQL |  Visualization:  Power BI\nExpected Outcomes & Key Metrics\nPicking rate improved to 108 lines/hour (66% improvement).\nAnnual labor savings of $1.4M."
+  },
+  {
+    "id": "P031",
+    "name": "Streaming CDC Data Pipeline",
+    "problem": "Batch ETL processes caused a 4-hour data lag, making it impossible for the client to utilize real-time risk dashboards.",
+    "solution": "The team implemented a  Streaming Change Data Capture (CDC)  architecture using Debezium from PostgreSQL to Kafka. Kafka Streams handled transformations, and Apache Iceberg on S3 provided a sub-minute latency Lakehouse.",
+    "outcomes": "Data latency reduced from 4 hours to <2 minutes.\nEnabled real-time risk monitoring across 8 downstream dashboards.",
+    "technologies": [
+      "CDC:  Debezium",
+      "Streaming:  Apache Kafka",
+      "Kafka Streams",
+      "Table Format:  Apache Iceberg",
+      "AWS S3",
+      "Query Engine:  Trino"
+    ],
+    "domain": "FinTech / Data Platform",
+    "team_size": 4,
+    "duration": 3,
+    "slides": [
+      1
+    ],
+    "raw_text": "P031: Streaming CDC Data Pipeline\nTechnical Metadata Table\nAttribute,Value\nDomain,FinTech / Data Platform\nProject Type,Data Engineering\nTeam Size,4 people\nDuration,3 months\nProblem Statement & Context\nBatch ETL processes caused a 4-hour data lag, making it impossible for the client to utilize real-time risk dashboards.\nSolution Architecture & Approach\nThe team implemented a  Streaming Change Data Capture (CDC)  architecture using Debezium from PostgreSQL to Kafka. Kafka Streams handled transformations, and Apache Iceberg on S3 provided a sub-minute latency Lakehouse.\nTechnology Stack Breakdown\nCDC:  Debezium |  Streaming:  Apache Kafka, Kafka Streams |  Table Format:  Apache Iceberg |  Infrastructure:  AWS S3 |  Query Engine:  Trino\nExpected Outcomes & Key Metrics\nData latency reduced from 4 hours to <2 minutes.\nEnabled real-time risk monitoring across 8 downstream dashboards."
+  },
+  {
+    "id": "P032",
+    "name": "AI-Powered Quality Control for Manufacturing",
+    "problem": "Manual visual inspection caught only 72% of defects, resulting in $3.5M in annual costs from defective products reaching customers.",
+    "solution": "The team built a  Computer Vision Inspection System  using YOLOv8 trained on 50K labeled images. The solution was deployed on NVIDIA Jetson for real-time line inspection at 200ms latency.",
+    "outcomes": "Defect detection rate improved from 72% to 97.3%.\nCustomer complaints reduced by 89%.\nAnnual savings of $2.9M.",
+    "technologies": [
+      "YOLOv8",
+      "Hardware:  NVIDIA Jetson",
+      "Python",
+      "Libraries:  OpenCV",
+      "FastAPI",
+      "Data:  InfluxDB"
+    ],
+    "domain": "Manufacturing",
+    "team_size": 4,
+    "duration": 4,
+    "slides": [
+      1
+    ],
+    "raw_text": "P032: AI-Powered Quality Control for Manufacturing\nTechnical Metadata Table\nAttribute,Value\nDomain,Manufacturing\nProject Type,ML/AI\nTeam Size,4 people\nDuration,4 months\nProblem Statement & Context\nManual visual inspection caught only 72% of defects, resulting in $3.5M in annual costs from defective products reaching customers.\nSolution Architecture & Approach\nThe team built a  Computer Vision Inspection System  using YOLOv8 trained on 50K labeled images. The solution was deployed on NVIDIA Jetson for real-time line inspection at 200ms latency.\nTechnology Stack Breakdown\nModels:  YOLOv8 |  Hardware:  NVIDIA Jetson |  Languages:  Python |  Libraries:  OpenCV |  Frameworks:  FastAPI |  Data:  InfluxDB\nExpected Outcomes & Key Metrics\nDefect detection rate improved from 72% to 97.3%.\nCustomer complaints reduced by 89%.\nAnnual savings of $2.9M."
+  },
+  {
+    "id": "P033",
+    "name": "Student Performance Prediction System",
+    "problem": "A university lost 15% of students annually to dropouts, with interventions typically happening too late (after grades were posted).",
+    "solution": "The team built an  Early Warning System  using LMS engagement data, attendance, and assessment scores. A Random Forest model was used to predict at-risk students 6 weeks before exams.",
+    "outcomes": "At-risk students identified 6 weeks earlier.\nDropout rate reduced by 28% after the launch of the intervention program.",
+    "technologies": [
+      "Python",
+      "Random Forest",
+      "Libraries:  Scikit-learn",
+      "React",
+      "PostgreSQL",
+      "APIs:  Canvas LMS API"
+    ],
+    "domain": "EdTech",
+    "team_size": 2,
+    "duration": 0,
+    "slides": [
+      1
+    ],
+    "raw_text": "P033: Student Performance Prediction System\nTechnical Metadata Table\nAttribute,Value\nDomain,EdTech\nProject Type,ML/AI\nTeam Size,2 people\nDuration,6 weeks\nProblem Statement & Context\nA university lost 15% of students annually to dropouts, with interventions typically happening too late (after grades were posted).\nSolution Architecture & Approach\nThe team built an  Early Warning System  using LMS engagement data, attendance, and assessment scores. A Random Forest model was used to predict at-risk students 6 weeks before exams.\nTechnology Stack Breakdown\nLanguages:  Python |  Models:  Random Forest |  Libraries:  Scikit-learn |  Frontend:  React |  Database:  PostgreSQL |  APIs:  Canvas LMS API\nExpected Outcomes & Key Metrics\nAt-risk students identified 6 weeks earlier.\nDropout rate reduced by 28% after the launch of the intervention program."
+  },
+  {
+    "id": "P034",
+    "name": "Knowledge Graph for Enterprise Search",
+    "problem": "Enterprise search returned irrelevant results due to a lack of understanding of entity relationships across 500TB of internal documents.",
+    "solution": "The team implemented an  Entity Extraction Pipeline  using spaCy to populate a Neo4j knowledge graph. This linked people, projects, and technologies, with search enabled via a GraphQL API.",
+    "outcomes": "Search relevance score improved by 58%.\nInformation retrieval time reduced from 2.5 hours/day to 45 minutes/day per employee.",
+    "technologies": [
+      "NLP:  spaCy",
+      "Python",
+      "Graph:  Neo4j",
+      "Search:  Elasticsearch",
+      "Azure",
+      "APIs:  GraphQL"
+    ],
+    "domain": "Technology / Enterprise",
+    "team_size": 5,
+    "duration": 4,
+    "slides": [
+      1
+    ],
+    "raw_text": "P034: Knowledge Graph for Enterprise Search\nTechnical Metadata Table\nAttribute,Value\nDomain,Technology / Enterprise\nProject Type,NLP / GenAI\nTeam Size,5 people\nDuration,4 months\nProblem Statement & Context\nEnterprise search returned irrelevant results due to a lack of understanding of entity relationships across 500TB of internal documents.\nSolution Architecture & Approach\nThe team implemented an  Entity Extraction Pipeline  using spaCy to populate a Neo4j knowledge graph. This linked people, projects, and technologies, with search enabled via a GraphQL API.\nTechnology Stack Breakdown\nNLP:  spaCy |  Languages:  Python |  Graph:  Neo4j |  Search:  Elasticsearch |  Infrastructure:  Azure |  APIs:  GraphQL\nExpected Outcomes & Key Metrics\nSearch relevance score improved by 58%.\nInformation retrieval time reduced from 2.5 hours/day to 45 minutes/day per employee."
+  },
+  {
+    "id": "P035",
+    "name": "Loan Default Risk Scoring Engine",
+    "problem": "A credit risk model from 2018 showed 15% performance degradation, causing the NPL ratio to rise to 4.2% (industry average: 2.1%).",
+    "solution": "The engine was rebuilt with  XGBoost and Enriched Features  including alternative data. Fairness constraints were applied via Fairlearn, and deployment followed a champion/challenger strategy.",
+    "outcomes": "NPL ratio reduced to 1.8%.\nModel AUC improved from 0.71 to 0.88.\nPassed RBI model governance audit.",
+    "technologies": [
+      "XGBoost",
+      "Python",
+      "MLOps:  Fairlearn",
+      "MLflow",
+      "Azure ML",
+      "SQL Server"
+    ],
+    "domain": "Banking / FinTech",
+    "team_size": 4,
+    "duration": 3,
+    "slides": [
+      1
+    ],
+    "raw_text": "P035: Loan Default Risk Scoring Engine\nTechnical Metadata Table\nAttribute,Value\nDomain,Banking / FinTech\nProject Type,ML/AI\nTeam Size,4 people\nDuration,3 months\nProblem Statement & Context\nA credit risk model from 2018 showed 15% performance degradation, causing the NPL ratio to rise to 4.2% (industry average: 2.1%).\nSolution Architecture & Approach\nThe engine was rebuilt with  XGBoost and Enriched Features  including alternative data. Fairness constraints were applied via Fairlearn, and deployment followed a champion/challenger strategy.\nTechnology Stack Breakdown\nModels:  XGBoost |  Languages:  Python |  MLOps:  Fairlearn, MLflow |  Infrastructure:  Azure ML |  Database:  SQL Server\nExpected Outcomes & Key Metrics\nNPL ratio reduced to 1.8%.\nModel AUC improved from 0.71 to 0.88.\nPassed RBI model governance audit."
+  },
+  {
+    "id": "P036",
+    "name": "Real-Time Pricing Engine for E-Commerce",
+    "problem": "Static weekly pricing left $8M in annual margin on the table compared to competitors utilizing dynamic pricing strategies.",
+    "solution": "The solution utilized a  Reinforcement Learning (RL) Agent  trained in simulation. It was deployed with margin-floor guardrails and a 15-minute price update cadence, tested via Optimizely.",
+    "outcomes": "Gross margin improved by 3.2 percentage points.\n$6.4M in annual incremental margin.\n99.9% uptime for 10M daily pricing decisions.",
+    "technologies": [
+      "Python",
+      "Libraries:  Stable Baselines3",
+      "FastAPI",
+      "Data Warehouse:  Snowflake",
+      "Caching:  Redis",
+      "Testing:  Optimizely"
+    ],
+    "domain": "E-Commerce / Retail",
+    "team_size": 4,
+    "duration": 5,
+    "slides": [
+      1
+    ],
+    "raw_text": "P036: Real-Time Pricing Engine for E-Commerce\nTechnical Metadata Table\nAttribute,Value\nDomain,E-Commerce / Retail\nProject Type,ML/AI\nTeam Size,4 people\nDuration,5 months\nProblem Statement & Context\nStatic weekly pricing left $8M in annual margin on the table compared to competitors utilizing dynamic pricing strategies.\nSolution Architecture & Approach\nThe solution utilized a  Reinforcement Learning (RL) Agent  trained in simulation. It was deployed with margin-floor guardrails and a 15-minute price update cadence, tested via Optimizely.\nTechnology Stack Breakdown\nLanguages:  Python |  Libraries:  Stable Baselines3 |  Frameworks:  FastAPI |  Data Warehouse:  Snowflake |  Caching:  Redis |  Testing:  Optimizely\nExpected Outcomes & Key Metrics\nGross margin improved by 3.2 percentage points.\n$6.4M in annual incremental margin.\n99.9% uptime for 10M daily pricing decisions."
+  },
+  {
+    "id": "P037",
+    "name": "Multi-Modal Product Content Generation",
+    "problem": "A content team spent 8 minutes and $3 per product description for a 100K+ item catalog, creating a massive cost and time bottleneck.",
+    "solution": "The team implemented a  Fine-tuned GPT-4 Pipeline  to generate descriptions from images and specifications. The system integrated with a PIM system and included a workflow for brand voice compliance.",
+    "outcomes": "Cost per description reduced from $3 to $0.08.\nProcessing time reduced from 8 minutes to 12 seconds.\n96% brand compliance rate.",
+    "technologies": [
+      "OpenAI GPT-4V",
+      "Python",
+      "FastAPI",
+      "AWS Lambda",
+      "PostgreSQL",
+      "APIs:  Akeneo PIM API"
+    ],
+    "domain": "E-Commerce / Marketing",
+    "team_size": 2,
+    "duration": 0,
+    "slides": [
+      1
+    ],
+    "raw_text": "P037: Multi-Modal Product Content Generation\nTechnical Metadata Table\nAttribute,Value\nDomain,E-Commerce / Marketing\nProject Type,NLP / GenAI\nTeam Size,2 people\nDuration,5 weeks\nProblem Statement & Context\nA content team spent 8 minutes and $3 per product description for a 100K+ item catalog, creating a massive cost and time bottleneck.\nSolution Architecture & Approach\nThe team implemented a  Fine-tuned GPT-4 Pipeline  to generate descriptions from images and specifications. The system integrated with a PIM system and included a workflow for brand voice compliance.\nTechnology Stack Breakdown\nModels:  OpenAI GPT-4V |  Languages:  Python |  Frameworks:  FastAPI |  Infrastructure:  AWS Lambda |  Database:  PostgreSQL |  APIs:  Akeneo PIM API\nExpected Outcomes & Key Metrics\nCost per description reduced from $3 to $0.08.\nProcessing time reduced from 8 minutes to 12 seconds.\n96% brand compliance rate."
+  },
+  {
+    "id": "P038",
+    "name": "Data Mesh Implementation for Telco",
+    "problem": "Centralized data team bottlenecks caused a 3-week average SLA for new data products, blocking 8 different business domains.",
+    "solution": "The team architected a  Data Mesh  on GCP with domain-owned data products. GCP Dataplex was used for governance, with data product contracts managed via OpenAPI on a self-serve platform.",
+    "outcomes": "New data product SLA reduced from 3 weeks to 3 days.\n40+ data products launched by domain teams in the first 6 months.",
+    "technologies": [
+      "Cloud/Governance:  GCP Dataplex",
+      "BigQuery",
+      "Data Engineering:  dbt",
+      "Streaming:  Apache Kafka",
+      "Python",
+      "Terraform"
+    ],
+    "domain": "Telecom / Data Platform",
+    "team_size": 10,
+    "duration": 9,
+    "slides": [
+      1
+    ],
+    "raw_text": "P038: Data Mesh Implementation for Telco\nTechnical Metadata Table\nAttribute,Value\nDomain,Telecom / Data Platform\nProject Type,Data Engineering\nTeam Size,10 people\nDuration,9 months\nProblem Statement & Context\nCentralized data team bottlenecks caused a 3-week average SLA for new data products, blocking 8 different business domains.\nSolution Architecture & Approach\nThe team architected a  Data Mesh  on GCP with domain-owned data products. GCP Dataplex was used for governance, with data product contracts managed via OpenAPI on a self-serve platform.\nTechnology Stack Breakdown\nCloud/Governance:  GCP Dataplex, BigQuery |  Data Engineering:  dbt |  Streaming:  Apache Kafka |  Languages:  Python |  Infrastructure:  Terraform\nExpected Outcomes & Key Metrics\nNew data product SLA reduced from 3 weeks to 3 days.\n40+ data products launched by domain teams in the first 6 months."
+  },
+  {
+    "id": "P039",
+    "name": "Satellite Imagery Analysis for Agriculture",
+    "problem": "Manual assessment of crop damage claims resulted in a 45-day settlement time and an 8% fraudulent claim rate for an agricultural insurer.",
+    "solution": "The solution featured a  CNN Model  analyzing Sentinel-2 imagery for crop stress detection. Change detection logic was applied pre/post-event for automated loss quantification and claim pre-assessment.",
+    "outcomes": "Claim settlement time reduced from 45 days to 5 days.\nFraud detection achieved 76% accuracy.\n$12M in fraudulent claims prevented.",
+    "technologies": [
+      "CNN",
+      "PyTorch",
+      "Python",
+      "Geospatial:  GDAL",
+      "Google Earth Engine",
+      "PostgreSQL",
+      "APIs:  Sentinel-2 API"
+    ],
+    "domain": "Agriculture / GeoSpatial",
+    "team_size": 5,
+    "duration": 6,
+    "slides": [
+      1
+    ],
+    "raw_text": "P039: Satellite Imagery Analysis for Agriculture\nTechnical Metadata Table\nAttribute,Value\nDomain,Agriculture / GeoSpatial\nProject Type,ML/AI\nTeam Size,5 people\nDuration,6 months\nProblem Statement & Context\nManual assessment of crop damage claims resulted in a 45-day settlement time and an 8% fraudulent claim rate for an agricultural insurer.\nSolution Architecture & Approach\nThe solution featured a  CNN Model  analyzing Sentinel-2 imagery for crop stress detection. Change detection logic was applied pre/post-event for automated loss quantification and claim pre-assessment.\nTechnology Stack Breakdown\nModels:  CNN |  Frameworks:  PyTorch |  Languages:  Python |  Geospatial:  GDAL, Google Earth Engine |  Database:  PostgreSQL |  APIs:  Sentinel-2 API\nExpected Outcomes & Key Metrics\nClaim settlement time reduced from 45 days to 5 days.\nFraud detection achieved 76% accuracy.\n$12M in fraudulent claims prevented."
+  },
+  {
+    "id": "P040",
+    "name": "Voice-of-Customer Analytics Platform",
+    "problem": "Feedback fragmented across 6 channels (email, social, NPS, etc.) prevented the client from performing unified analysis or identifying top issues.",
+    "solution": "The team deployed a  Unified NLP Pipeline  featuring topic modeling (BERTopic), sentiment analysis, and complaint classification. An executive dashboard provided drill-down capabilities to verbatim feedback.",
+    "outcomes": "Achieved a 360\u00b0 customer view across all 6 channels.\nIdentified top 3 product issues driving 40% of negative NPS.\nNPS improved by 12 points in 6 months.",
+    "technologies": [
+      "NLP:  BERTopic",
+      "HuggingFace",
+      "Python",
+      "Data:  Apache Kafka",
+      "Elasticsearch",
+      "Visualization:  Tableau"
+    ],
+    "domain": "Consumer Goods / CX",
+    "team_size": 3,
+    "duration": 6,
+    "slides": [
+      1
+    ],
+    "raw_text": "P040: Voice-of-Customer Analytics Platform\nTechnical Metadata Table\nAttribute,Value\nDomain,Consumer Goods / CX\nProject Type,NLP / GenAI\nTeam Size,3 people\nDuration,10 weeks\nProblem Statement & Context\nFeedback fragmented across 6 channels (email, social, NPS, etc.) prevented the client from performing unified analysis or identifying top issues.\nSolution Architecture & Approach\nThe team deployed a  Unified NLP Pipeline  featuring topic modeling (BERTopic), sentiment analysis, and complaint classification. An executive dashboard provided drill-down capabilities to verbatim feedback.\nTechnology Stack Breakdown\nNLP:  BERTopic, HuggingFace |  Languages:  Python |  Data:  Apache Kafka, Elasticsearch |  Visualization:  Tableau\nExpected Outcomes & Key Metrics\nAchieved a 360\u00b0 customer view across all 6 channels.\nIdentified top 3 product issues driving 40% of negative NPS.\nNPS improved by 12 points in 6 months."
+  },
+  {
+    "id": "P041",
+    "name": "Blockchain-Backed Supply Chain Traceability",
+    "problem": "A brand faced regulatory scrutiny on sourcing claims but lacked an immutable audit trail for its 200+ global suppliers.",
+    "solution": "The team implemented a  Private Blockchain  using Hyperledger Fabric. IoT sensors were deployed at checkpoints, and a consumer-facing transparency portal was launched via QR codes.",
+    "outcomes": "Full farm-to-shelf traceability for 85% of SKUs.\nPassed  two  FDA and EU regulatory audits.\nConsumer trust score improved by 22 points.",
+    "technologies": [
+      "Blockchain:  Hyperledger Fabric",
+      "Python",
+      "Node.js",
+      "React",
+      "AWS",
+      "Hardware:  IoT Sensors"
+    ],
+    "domain": "Food & Beverage / Supply Chain",
+    "team_size": 6,
+    "duration": 7,
+    "slides": [
+      1
+    ],
+    "raw_text": "P041: Blockchain-Backed Supply Chain Traceability\nTechnical Metadata Table\nAttribute,Value\nDomain,Food & Beverage / Supply Chain\nProject Type,Data Engineering\nTeam Size,6 people\nDuration,7 months\nProblem Statement & Context\nA brand faced regulatory scrutiny on sourcing claims but lacked an immutable audit trail for its 200+ global suppliers.\nSolution Architecture & Approach\nThe team implemented a  Private Blockchain  using Hyperledger Fabric. IoT sensors were deployed at checkpoints, and a consumer-facing transparency portal was launched via QR codes.\nTechnology Stack Breakdown\nBlockchain:  Hyperledger Fabric |  Languages:  Python, Node.js |  Frontend:  React |  Infrastructure:  AWS |  Hardware:  IoT Sensors\nExpected Outcomes & Key Metrics\nFull farm-to-shelf traceability for 85% of SKUs.\nPassed  two  FDA and EU regulatory audits.\nConsumer trust score improved by 22 points."
+  },
+  {
+    "id": "P042",
+    "name": "Automated Algorithmic Trading Backtester",
+    "problem": "Quant teams spent 3 weeks per strategy backtest due to fragmented tools and the lack of a vectorized computation layer.",
+    "solution": "The team built a  High-Performance Backtesting Engine  using Numba-accelerated vectorized operations. It featured walk-forward validation and a comprehensive risk metrics library.",
+    "outcomes": "Backtest time reduced from 3 weeks to 4 hours.\nEnabled 10x more strategy iterations per quarter.\n3 live strategies successfully launched.",
+    "technologies": [
+      "Python",
+      "Libraries:  Numba",
+      "Pandas",
+      "FastAPI",
+      "Data:  InfluxDB",
+      "Caching:  Redis"
+    ],
+    "domain": "FinTech / Capital Markets",
+    "team_size": 3,
+    "duration": 2,
+    "slides": [
+      1
+    ],
+    "raw_text": "P042: Automated Algorithmic Trading Backtester\nTechnical Metadata Table\nAttribute,Value\nDomain,FinTech / Capital Markets\nProject Type,Data Engineering\nTeam Size,3 people\nDuration,2 months\nProblem Statement & Context\nQuant teams spent 3 weeks per strategy backtest due to fragmented tools and the lack of a vectorized computation layer.\nSolution Architecture & Approach\nThe team built a  High-Performance Backtesting Engine  using Numba-accelerated vectorized operations. It featured walk-forward validation and a comprehensive risk metrics library.\nTechnology Stack Breakdown\nLanguages:  Python |  Libraries:  Numba, Pandas |  Frameworks:  FastAPI |  Data:  InfluxDB |  Caching:  Redis\nExpected Outcomes & Key Metrics\nBacktest time reduced from 3 weeks to 4 hours.\nEnabled 10x more strategy iterations per quarter.\n3 live strategies successfully launched."
+  },
+  {
+    "id": "P043",
+    "name": "AI Tutor for Adaptive Learning",
+    "problem": "A 20% course completion rate was driven by one-size-fits-all content delivery and a lack of personalized student feedback.",
+    "solution": "The team used  Deep Knowledge Tracing (DKT)  to model student mastery. An LLM provided personalized hint generation, and an adaptive engine sequenced content based on performance.",
+    "outcomes": "Course completion rate improved from 20% to 51%.\nAverage assessment scores increased by 23%.\nAchieved an NPS score of 72.",
+    "technologies": [
+      "Python",
+      "PyTorch",
+      "FastAPI",
+      "React",
+      "PostgreSQL",
+      "APIs:  OpenAI API"
+    ],
+    "domain": "EdTech",
+    "team_size": 4,
+    "duration": 4,
+    "slides": [
+      1
+    ],
+    "raw_text": "P043: AI Tutor for Adaptive Learning\nTechnical Metadata Table\nAttribute,Value\nDomain,EdTech\nProject Type,NLP / GenAI\nTeam Size,4 people\nDuration,4 months\nProblem Statement & Context\nA 20% course completion rate was driven by one-size-fits-all content delivery and a lack of personalized student feedback.\nSolution Architecture & Approach\nThe team used  Deep Knowledge Tracing (DKT)  to model student mastery. An LLM provided personalized hint generation, and an adaptive engine sequenced content based on performance.\nTechnology Stack Breakdown\nLanguages:  Python |  Frameworks:  PyTorch, FastAPI |  Frontend:  React |  Database:  PostgreSQL |  APIs:  OpenAI API\nExpected Outcomes & Key Metrics\nCourse completion rate improved from 20% to 51%.\nAverage assessment scores increased by 23%.\nAchieved an NPS score of 72."
+  },
+  {
+    "id": "P044",
+    "name": "Real-Time Sports Analytics Platform",
+    "problem": "Broadcasters were limited by match statistics with a 48-hour delay, preventing real-time data-driven insights during live telecasts.",
+    "solution": "A  Computer Vision Tracking System  was developed using YOLOv8 for player and ball tracking. The architecture featured a low-latency event detection pipeline for live graphics integration.",
+    "outcomes": "Live statistics delivered with <500ms latency.\nAchieved 94% player tracking accuracy.\nSuccessful integration with 3 major broadcast networks.",
+    "technologies": [
+      "YOLOv8",
+      "Libraries:  OpenCV",
+      "Python",
+      "Streaming:  Apache Kafka",
+      "FastAPI",
+      "Communication:  WebSocket"
+    ],
+    "domain": "Sports / Media",
+    "team_size": 6,
+    "duration": 6,
+    "slides": [
+      1
+    ],
+    "raw_text": "P044: Real-Time Sports Analytics Platform\nTechnical Metadata Table\nAttribute,Value\nDomain,Sports / Media\nProject Type,ML/AI\nTeam Size,6 people\nDuration,6 months\nProblem Statement & Context\nBroadcasters were limited by match statistics with a 48-hour delay, preventing real-time data-driven insights during live telecasts.\nSolution Architecture & Approach\nA  Computer Vision Tracking System  was developed using YOLOv8 for player and ball tracking. The architecture featured a low-latency event detection pipeline for live graphics integration.\nTechnology Stack Breakdown\nModels:  YOLOv8 |  Libraries:  OpenCV |  Languages:  Python |  Streaming:  Apache Kafka |  Frameworks:  FastAPI |  Communication:  WebSocket\nExpected Outcomes & Key Metrics\nLive statistics delivered with <500ms latency.\nAchieved 94% player tracking accuracy.\nSuccessful integration with 3 major broadcast networks."
+  },
+  {
+    "id": "P045",
+    "name": "Enterprise Knowledge Base with RAG",
+    "problem": "Support teams answered the same 500 questions repeatedly, and new engineer onboarding took 3 months due to fragmented knowledge.",
+    "solution": "The team implemented a  RAG-based Knowledge System  indexing 10K+ documents. It used semantic chunking with parent-child retrieval and confidence-based human escalation.",
+    "outcomes": "Support ticket deflection rate of 71%.\nNew engineer ramp-up time reduced from 3 months to 5 weeks.\n$890K in annual support cost savings.",
+    "technologies": [
+      "OpenAI GPT-4",
+      "Orchestration:  LlamaIndex",
+      "Vector Store:  Weaviate",
+      "Python",
+      "React",
+      "APIs:  Confluence API"
+    ],
+    "domain": "Technology / Enterprise",
+    "team_size": 3,
+    "duration": 2,
+    "slides": [
+      1
+    ],
+    "raw_text": "P045: Enterprise Knowledge Base with RAG\nTechnical Metadata Table\nAttribute,Value\nDomain,Technology / Enterprise\nProject Type,NLP / GenAI\nTeam Size,3 people\nDuration,2 months\nProblem Statement & Context\nSupport teams answered the same 500 questions repeatedly, and new engineer onboarding took 3 months due to fragmented knowledge.\nSolution Architecture & Approach\nThe team implemented a  RAG-based Knowledge System  indexing 10K+ documents. It used semantic chunking with parent-child retrieval and confidence-based human escalation.\nTechnology Stack Breakdown\nModels:  OpenAI GPT-4 |  Orchestration:  LlamaIndex |  Vector Store:  Weaviate |  Languages:  Python |  Frontend:  React |  APIs:  Confluence API\nExpected Outcomes & Key Metrics\nSupport ticket deflection rate of 71%.\nNew engineer ramp-up time reduced from 3 months to 5 weeks.\n$890K in annual support cost savings."
+  },
+  {
+    "id": "P046",
+    "name": "Patient Readmission Risk Prediction",
+    "problem": "A hospital risked $4.2M in CMS penalties due to readmission rates being 1.8% above the national benchmark.",
+    "solution": "The team built an  Ensemble Model  (LightGBM + Logistic Regression) using EHR data. SHAP explanations were provided for clinician trust, with risk scores integrated into daily discharge workflows.",
+    "outcomes": "Readmission rate reduced by 22%.\nAvoided $3.1M in CMS penalties.\nAdopted across 4 hospital campuses.",
+    "technologies": [
+      "LightGBM",
+      "Python",
+      "Explainability:  SHAP",
+      "PostgreSQL",
+      "Visualization:  Tableau",
+      "APIs:  FHIR API"
+    ],
+    "domain": "Healthcare",
+    "team_size": 4,
+    "duration": 3,
+    "slides": [
+      1
+    ],
+    "raw_text": "P046: Patient Readmission Risk Prediction\nTechnical Metadata Table\nAttribute,Value\nDomain,Healthcare\nProject Type,ML/AI\nTeam Size,4 people\nDuration,3 months\nProblem Statement & Context\nA hospital risked $4.2M in CMS penalties due to readmission rates being 1.8% above the national benchmark.\nSolution Architecture & Approach\nThe team built an  Ensemble Model  (LightGBM + Logistic Regression) using EHR data. SHAP explanations were provided for clinician trust, with risk scores integrated into daily discharge workflows.\nTechnology Stack Breakdown\nModels:  LightGBM |  Languages:  Python |  Explainability:  SHAP |  Database:  PostgreSQL |  Visualization:  Tableau |  APIs:  FHIR API\nExpected Outcomes & Key Metrics\nReadmission rate reduced by 22%.\nAvoided $3.1M in CMS penalties.\nAdopted across 4 hospital campuses."
+  },
+  {
+    "id": "P047",
+    "name": "Geospatial Crime Prediction Platform",
+    "problem": "Reactive policing and lack of data-driven patrol allocation resulted in a 20% under-patrolling of high-risk areas.",
+    "solution": "A  Spatio-Temporal ML Model  utilized historical crime, socioeconomic, and weather data. Risk heatmaps were updated every 4 hours, and the design was reviewed for privacy and ethics.",
+    "outcomes": "Patrol coverage in high-risk areas improved by 35%.\nProperty crime reduced by 14% in pilot zones.\nReceived ethics board approval for deployment.",
+    "technologies": [
+      "XGBoost",
+      "Python",
+      "Geospatial:  GeoPandas",
+      "PostGIS",
+      "Folium",
+      "FastAPI"
+    ],
+    "domain": "Public Safety / Government",
+    "team_size": 4,
+    "duration": 4,
+    "slides": [
+      1
+    ],
+    "raw_text": "P047: Geospatial Crime Prediction Platform\nTechnical Metadata Table\nAttribute,Value\nDomain,Public Safety / Government\nProject Type,ML/AI\nTeam Size,4 people\nDuration,4 months\nProblem Statement & Context\nReactive policing and lack of data-driven patrol allocation resulted in a 20% under-patrolling of high-risk areas.\nSolution Architecture & Approach\nA  Spatio-Temporal ML Model  utilized historical crime, socioeconomic, and weather data. Risk heatmaps were updated every 4 hours, and the design was reviewed for privacy and ethics.\nTechnology Stack Breakdown\nModels:  XGBoost |  Languages:  Python |  Geospatial:  GeoPandas, PostGIS, Folium |  Frameworks:  FastAPI\nExpected Outcomes & Key Metrics\nPatrol coverage in high-risk areas improved by 35%.\nProperty crime reduced by 14% in pilot zones.\nReceived ethics board approval for deployment."
+  },
+  {
+    "id": "P048",
+    "name": "Automated Invoice Processing",
+    "problem": "Manual AP processing (15,000 invoices/month at $8/invoice) resulted in a 6-day turnaround and a 3% error rate.",
+    "solution": "The team built a  Document AI Pipeline  using LayoutLM for extraction from PDFs and scans. It included automated PO matching and exception routing for human review.",
+    "outcomes": "Cost per invoice reduced from $8 to $0.80.\nProcessing time reduced from 6 days to 4 hours.\nError rate reduced to 0.4%.",
+    "technologies": [
+      "LayoutLM",
+      "HuggingFace",
+      "Python",
+      "Azure Form Recognizer",
+      "PostgreSQL",
+      "APIs:  SAP AP API"
+    ],
+    "domain": "Finance / Operations",
+    "team_size": 3,
+    "duration": 0,
+    "slides": [
+      1
+    ],
+    "raw_text": "P048: Automated Invoice Processing\nTechnical Metadata Table\nAttribute,Value\nDomain,Finance / Operations\nProject Type,NLP / GenAI\nTeam Size,3 people\nDuration,10 weeks\nProblem Statement & Context\nManual AP processing (15,000 invoices/month at $8/invoice) resulted in a 6-day turnaround and a 3% error rate.\nSolution Architecture & Approach\nThe team built a  Document AI Pipeline  using LayoutLM for extraction from PDFs and scans. It included automated PO matching and exception routing for human review.\nTechnology Stack Breakdown\nModels:  LayoutLM, HuggingFace |  Languages:  Python |  Infrastructure:  Azure Form Recognizer |  Database:  PostgreSQL |  APIs:  SAP AP API\nExpected Outcomes & Key Metrics\nCost per invoice reduced from $8 to $0.80.\nProcessing time reduced from 6 days to 4 hours.\nError rate reduced to 0.4%."
+  },
+  {
+    "id": "P049",
+    "name": "Data Governance & Catalog Platform",
+    "problem": "Lack of lineage documentation for 2,000+ data assets caused 6-week onboarding delays and recurring compliance issues.",
+    "solution": "The team implemented  Apache Atlas  for a data catalog, featuring automated metadata harvesting from Snowflake, Databricks, and Airflow.",
+    "outcomes": "Achieved 100% metadata coverage for critical data assets.\nOnboarding time reduced from 6 weeks to 3 days.\nZero compliance findings related to lineage.",
+    "technologies": [
+      "Catalog:  Apache Atlas",
+      "Python",
+      "Data Warehouse:  Snowflake",
+      "Databricks",
+      "Orchestration:  Apache Airflow",
+      "React"
+    ],
+    "domain": "Financial Services / Data Platform",
+    "team_size": 4,
+    "duration": 4,
+    "slides": [
+      1
+    ],
+    "raw_text": "P049: Data Governance & Catalog Platform\nTechnical Metadata Table\nAttribute,Value\nDomain,Financial Services / Data Platform\nProject Type,Data Engineering\nTeam Size,4 people\nDuration,4 months\nProblem Statement & Context\nLack of lineage documentation for 2,000+ data assets caused 6-week onboarding delays and recurring compliance issues.\nSolution Architecture & Approach\nThe team implemented  Apache Atlas  for a data catalog, featuring automated metadata harvesting from Snowflake, Databricks, and Airflow.\nTechnology Stack Breakdown\nCatalog:  Apache Atlas |  Languages:  Python |  Data Warehouse:  Snowflake, Databricks |  Orchestration:  Apache Airflow |  Frontend:  React\nExpected Outcomes & Key Metrics\nAchieved 100% metadata coverage for critical data assets.\nOnboarding time reduced from 6 weeks to 3 days.\nZero compliance findings related to lineage."
+  },
+  {
+    "id": "P050",
+    "name": "Customer Lifetime Value Prediction",
+    "problem": "Uniform marketing budget allocation wasted $3.2M annually on low-value segments with high acquisition costs.",
+    "solution": "The solution featured  Probabilistic LTV Modeling  using BG/NBD and Gamma-Gamma models. Customers were segmented into tiers for automated marketing budget allocation.",
+    "outcomes": "Marketing ROI improved by 34%.\nAchieved a 12% MAPE on LTV predictions at 12 months.\n$1.8M reallocated to high-value customer segments.",
+    "technologies": [
+      "Python",
+      "Libraries:  Lifetimes",
+      "Scikit-learn",
+      "Data Warehouse:  Snowflake",
+      "dbt",
+      "APIs:  Braze API"
+    ],
+    "domain": "E-Commerce / Subscription",
+    "team_size": 2,
+    "duration": 12,
+    "slides": [
+      1
+    ],
+    "raw_text": "P050: Customer Lifetime Value Prediction\nTechnical Metadata Table\nAttribute,Value\nDomain,E-Commerce / Subscription\nProject Type,ML/AI\nTeam Size,2 people\nDuration,6 weeks\nProblem Statement & Context\nUniform marketing budget allocation wasted $3.2M annually on low-value segments with high acquisition costs.\nSolution Architecture & Approach\nThe solution featured  Probabilistic LTV Modeling  using BG/NBD and Gamma-Gamma models. Customers were segmented into tiers for automated marketing budget allocation.\nTechnology Stack Breakdown\nLanguages:  Python |  Libraries:  Lifetimes, Scikit-learn |  Data Warehouse:  Snowflake, dbt |  APIs:  Braze API\nExpected Outcomes & Key Metrics\nMarketing ROI improved by 34%.\nAchieved a 12% MAPE on LTV predictions at 12 months.\n$1.8M reallocated to high-value customer segments."
+  },
+  {
+    "id": "P051",
+    "name": "AI-Powered Meeting Summarization Tool",
+    "problem": "Writing meeting notes consumed 4+ hours per week per employee, and 40% of action items were lost within 24 hours.",
+    "solution": "The team utilized  OpenAI Whisper ASR  for transcription and GPT-4 for structured decision and action extraction. The tool integrated with Zoom, MS Teams, and enterprise calendars.",
+    "outcomes": "Meeting note creation time reduced from 45 min to 2 min.\nAction item follow-through rate improved from 60% to 91%.",
+    "technologies": [
+      "OpenAI Whisper",
+      "GPT-4",
+      "Python",
+      "FastAPI",
+      "APIs:  Zoom SDK",
+      "MS Teams API"
+    ],
+    "domain": "Enterprise / Productivity",
+    "team_size": 2,
+    "duration": 0,
+    "slides": [
+      1
+    ],
+    "raw_text": "P051: AI-Powered Meeting Summarization Tool\nTechnical Metadata Table\nAttribute,Value\nDomain,Enterprise / Productivity\nProject Type,NLP / GenAI\nTeam Size,2 people\nDuration,5 weeks\nProblem Statement & Context\nWriting meeting notes consumed 4+ hours per week per employee, and 40% of action items were lost within 24 hours.\nSolution Architecture & Approach\nThe team utilized  OpenAI Whisper ASR  for transcription and GPT-4 for structured decision and action extraction. The tool integrated with Zoom, MS Teams, and enterprise calendars.\nTechnology Stack Breakdown\nModels:  OpenAI Whisper, GPT-4 |  Languages:  Python |  Frameworks:  FastAPI |  APIs:  Zoom SDK, MS Teams API\nExpected Outcomes & Key Metrics\nMeeting note creation time reduced from 45 min to 2 min.\nAction item follow-through rate improved from 60% to 91%."
+  },
+  {
+    "id": "P052",
+    "name": "Carbon Emissions Monitoring Platform",
+    "problem": "Fragmented Scope 1, 2, and 3 emissions data across 30 facilities prevented the company from meeting ESG reporting requirements.",
+    "solution": "The team built a  Data Integration Pipeline  for IoT sensors and utility APIs. The system automated GHG Protocol calculations and generated CDP/GRI reporting templates.",
+    "outcomes": "Achieved full ESG reporting compliance.\nCarbon intensity reduced by 12%.\nAchieved a CDP B rating.",
+    "technologies": [
+      "Data Warehouse:  Snowflake",
+      "dbt",
+      "Orchestration:  Apache Airflow",
+      "Python",
+      "Visualization:  Power BI",
+      "IoT Hub"
+    ],
+    "domain": "Energy / Sustainability",
+    "team_size": 4,
+    "duration": 4,
+    "slides": [
+      1
+    ],
+    "raw_text": "P052: Carbon Emissions Monitoring Platform\nTechnical Metadata Table\nAttribute,Value\nDomain,Energy / Sustainability\nProject Type,Data Engineering\nTeam Size,4 people\nDuration,4 months\nProblem Statement & Context\nFragmented Scope 1, 2, and 3 emissions data across 30 facilities prevented the company from meeting ESG reporting requirements.\nSolution Architecture & Approach\nThe team built a  Data Integration Pipeline  for IoT sensors and utility APIs. The system automated GHG Protocol calculations and generated CDP/GRI reporting templates.\nTechnology Stack Breakdown\nData Warehouse:  Snowflake, dbt |  Orchestration:  Apache Airflow |  Languages:  Python |  Visualization:  Power BI |  Infrastructure:  IoT Hub\nExpected Outcomes & Key Metrics\nAchieved full ESG reporting compliance.\nCarbon intensity reduced by 12%.\nAchieved a CDP B rating."
+  },
+  {
+    "id": "P053",
+    "name": "NER-Based Clinical Trial Matching",
+    "problem": "Manual matching took 3\u20134 weeks per patient, resulting in a low 12% trial enrollment rate for eligible candidates.",
+    "solution": "The solution featured a  Clinical NLP Pipeline  using NER to extract criteria from ClinicalTrials.gov and patient records. Automated matching included explainability reports for clinicians.",
+    "outcomes": "Matching time reduced from 4 weeks to 2 days.\nTrial enrollment improved from 12% to 38%.\nDeployed across 5 hospital networks.",
+    "technologies": [
+      "BERT",
+      "NLP:  spaCy",
+      "MedSpaCy",
+      "Python",
+      "FastAPI",
+      "PostgreSQL"
+    ],
+    "domain": "Healthcare / Pharma",
+    "team_size": 3,
+    "duration": 3,
+    "slides": [
+      1
+    ],
+    "raw_text": "P053: NER-Based Clinical Trial Matching\nTechnical Metadata Table\nAttribute,Value\nDomain,Healthcare / Pharma\nProject Type,NLP / GenAI\nTeam Size,3 people\nDuration,3 months\nProblem Statement & Context\nManual matching took 3\u20134 weeks per patient, resulting in a low 12% trial enrollment rate for eligible candidates.\nSolution Architecture & Approach\nThe solution featured a  Clinical NLP Pipeline  using NER to extract criteria from ClinicalTrials.gov and patient records. Automated matching included explainability reports for clinicians.\nTechnology Stack Breakdown\nModels:  BERT |  NLP:  spaCy, MedSpaCy |  Languages:  Python |  Frameworks:  FastAPI |  Database:  PostgreSQL\nExpected Outcomes & Key Metrics\nMatching time reduced from 4 weeks to 2 days.\nTrial enrollment improved from 12% to 38%.\nDeployed across 5 hospital networks."
+  },
+  {
+    "id": "P054",
+    "name": "Multimodal Retail Analytics",
+    "problem": "The lack of in-store behavior analytics prevented the retailer from optimizing staffing, layout, or product placement.",
+    "solution": "The team built a  Computer Vision Heatmapping  system for footfall and dwell time analysis. The architecture was designed as privacy-preserving with no facial recognition.",
+    "outcomes": "19% uplift in high-margin product sales due to layout optimization.\nStaffing efficiency improved by 15%.",
+    "technologies": [
+      "YOLOv8",
+      "Libraries:  OpenCV",
+      "Python",
+      "Streaming:  Apache Kafka",
+      "Data:  InfluxDB",
+      "Grafana"
+    ],
+    "domain": "Retail",
+    "team_size": 5,
+    "duration": 4,
+    "slides": [
+      1
+    ],
+    "raw_text": "P054: Multimodal Retail Analytics\nTechnical Metadata Table\nAttribute,Value\nDomain,Retail\nProject Type,ML/AI\nTeam Size,5 people\nDuration,4 months\nProblem Statement & Context\nThe lack of in-store behavior analytics prevented the retailer from optimizing staffing, layout, or product placement.\nSolution Architecture & Approach\nThe team built a  Computer Vision Heatmapping  system for footfall and dwell time analysis. The architecture was designed as privacy-preserving with no facial recognition.\nTechnology Stack Breakdown\nModels:  YOLOv8 |  Libraries:  OpenCV |  Languages:  Python |  Streaming:  Apache Kafka |  Data:  InfluxDB, Grafana\nExpected Outcomes & Key Metrics\n19% uplift in high-margin product sales due to layout optimization.\nStaffing efficiency improved by 15%."
+  },
+  {
+    "id": "P055",
+    "name": "ML Pipeline Orchestration Platform",
+    "problem": "Data science teams managed 50+ production models without centralized monitoring, causing silent degradation and alert fatigue.",
+    "solution": "The team built an  MLOps Platform on Kubernetes  featuring MLflow for tracking and Evidently AI for drift detection. It included a model registry with approval workflows.",
+    "outcomes": "100% of production models now monitored.\nProactively caught 5 drift events.\n30% reduction in model maintenance overhead.",
+    "technologies": [
+      "MLOps:  MLflow",
+      "Evidently AI",
+      "Kubernetes",
+      "Python",
+      "Monitoring:  Prometheus",
+      "Grafana"
+    ],
+    "domain": "Technology / MLOps",
+    "team_size": 4,
+    "duration": 3,
+    "slides": [
+      1
+    ],
+    "raw_text": "P055: ML Pipeline Orchestration Platform\nTechnical Metadata Table\nAttribute,Value\nDomain,Technology / MLOps\nProject Type,Data Engineering\nTeam Size,4 people\nDuration,3 months\nProblem Statement & Context\nData science teams managed 50+ production models without centralized monitoring, causing silent degradation and alert fatigue.\nSolution Architecture & Approach\nThe team built an  MLOps Platform on Kubernetes  featuring MLflow for tracking and Evidently AI for drift detection. It included a model registry with approval workflows.\nTechnology Stack Breakdown\nMLOps:  MLflow, Evidently AI |  Infrastructure:  Kubernetes |  Languages:  Python |  Monitoring:  Prometheus, Grafana\nExpected Outcomes & Key Metrics\n100% of production models now monitored.\nProactively caught 5 drift events.\n30% reduction in model maintenance overhead."
+  },
+  {
+    "id": "P056",
+    "name": "Legal Case Outcome Prediction",
+    "problem": "Case assessments took 15+ hours and were highly subjective, with a 35% variance in outcomes between partners.",
+    "solution": "The team applied an  NLP Pipeline  to 50K historical documents. A fine-tuned Legal-BERT model predicted outcomes with SHAP explanations for strategy calibration.",
+    "outcomes": "Case assessment time reduced from 15 hours to 2 hours.\nPrediction AUC of 0.82.\n73% settlement recommendation accuracy.",
+    "technologies": [
+      "Legal-BERT",
+      "HuggingFace",
+      "Explainability:  SHAP",
+      "Python",
+      "FastAPI",
+      "PostgreSQL"
+    ],
+    "domain": "Legal / Government",
+    "team_size": 3,
+    "duration": 0,
+    "slides": [
+      1
+    ],
+    "raw_text": "P056: Legal Case Outcome Prediction\nTechnical Metadata Table\nAttribute,Value\nDomain,Legal / Government\nProject Type,NLP / GenAI\nTeam Size,3 people\nDuration,10 weeks\nProblem Statement & Context\nCase assessments took 15+ hours and were highly subjective, with a 35% variance in outcomes between partners.\nSolution Architecture & Approach\nThe team applied an  NLP Pipeline  to 50K historical documents. A fine-tuned Legal-BERT model predicted outcomes with SHAP explanations for strategy calibration.\nTechnology Stack Breakdown\nModels:  Legal-BERT, HuggingFace |  Explainability:  SHAP |  Languages:  Python |  Frameworks:  FastAPI |  Database:  PostgreSQL\nExpected Outcomes & Key Metrics\nCase assessment time reduced from 15 hours to 2 hours.\nPrediction AUC of 0.82.\n73% settlement recommendation accuracy."
+  },
+  {
+    "id": "P057",
+    "name": "Automated A/B Testing Platform",
+    "problem": "Manual A/B test calculations and lack of guardrail metrics led to $500K in revenue regressions.",
+    "solution": "The team built a  Self-Serve Experimentation Platform  with Bayesian sequential testing and automated guardrail monitoring integrated with product analytics.",
+    "outcomes": "Test velocity increased from 4 to 25 concurrent experiments.\nRegressions eliminated via guardrail system.\n$2.1M in experiment-driven improvements.",
+    "technologies": [
+      "Python",
+      "FastAPI",
+      "React",
+      "Data Warehouse:  Snowflake",
+      "PostgreSQL",
+      "Orchestration:  Airflow"
+    ],
+    "domain": "Technology / Product",
+    "team_size": 3,
+    "duration": 3,
+    "slides": [
+      1
+    ],
+    "raw_text": "P057: Automated A/B Testing Platform\nTechnical Metadata Table\nAttribute,Value\nDomain,Technology / Product\nProject Type,Data Engineering\nTeam Size,3 people\nDuration,3 months\nProblem Statement & Context\nManual A/B test calculations and lack of guardrail metrics led to $500K in revenue regressions.\nSolution Architecture & Approach\nThe team built a  Self-Serve Experimentation Platform  with Bayesian sequential testing and automated guardrail monitoring integrated with product analytics.\nTechnology Stack Breakdown\nLanguages:  Python |  Frameworks:  FastAPI |  Frontend:  React |  Data Warehouse:  Snowflake |  Database:  PostgreSQL |  Orchestration:  Airflow\nExpected Outcomes & Key Metrics\nTest velocity increased from 4 to 25 concurrent experiments.\nRegressions eliminated via guardrail system.\n$2.1M in experiment-driven improvements."
+  },
+  {
+    "id": "P058",
+    "name": "Intelligent Procurement Analytics",
+    "problem": "The procurement team negotiated without spend analytics, paying 12\u201318% above benchmark prices on $200M in annual spend.",
+    "solution": "The team architected a  Spend Analytics Pipeline  consolidating 8 ERP systems. It featured price benchmarking and supplier risk scoring via news sentiment.",
+    "outcomes": "Identified $24M in savings opportunities.\nAchieved an 8.4% average price reduction in renegotiations.\nAchieved risk visibility for the top 200 vendors.",
+    "technologies": [
+      "Data Warehouse:  Snowflake",
+      "dbt",
+      "Orchestration:  Airflow",
+      "Python",
+      "Visualization:  Power BI",
+      "APIs:  News API"
+    ],
+    "domain": "Manufacturing / Procurement",
+    "team_size": 3,
+    "duration": 3,
+    "slides": [
+      1
+    ],
+    "raw_text": "P058: Intelligent Procurement Analytics\nTechnical Metadata Table\nAttribute,Value\nDomain,Manufacturing / Procurement\nProject Type,Data Engineering\nTeam Size,3 people\nDuration,3 months\nProblem Statement & Context\nThe procurement team negotiated without spend analytics, paying 12\u201318% above benchmark prices on $200M in annual spend.\nSolution Architecture & Approach\nThe team architected a  Spend Analytics Pipeline  consolidating 8 ERP systems. It featured price benchmarking and supplier risk scoring via news sentiment.\nTechnology Stack Breakdown\nData Warehouse:  Snowflake, dbt |  Orchestration:  Airflow |  Languages:  Python |  Visualization:  Power BI |  APIs:  News API\nExpected Outcomes & Key Metrics\nIdentified $24M in savings opportunities.\nAchieved an 8.4% average price reduction in renegotiations.\nAchieved risk visibility for the top 200 vendors."
+  },
+  {
+    "id": "P059",
+    "name": "Autonomous Crop Disease Detection",
+    "problem": "Farmers in developing regions lost 30\u201340% of yields to preventable diseases due to a lack of access to agronomists.",
+    "solution": "The team developed a  Mobile-First Offline CNN  (MobileNetV3) to detect 26 diseases from photos. The app supported edge deployment for areas without connectivity.",
+    "outcomes": "Deployed to 120K+ farmers across 3 countries.\n91% disease detection accuracy.\nAverage yield loss reduced from 35% to 12%.",
+    "technologies": [
+      "MobileNetV3",
+      "Libraries:  TensorFlow Lite",
+      "Python",
+      "React Native",
+      "Firebase",
+      "AWS"
+    ],
+    "domain": "Agriculture / GovTech",
+    "team_size": 4,
+    "duration": 5,
+    "slides": [
+      1
+    ],
+    "raw_text": "P059: Autonomous Crop Disease Detection\nTechnical Metadata Table\nAttribute,Value\nDomain,Agriculture / GovTech\nProject Type,ML/AI\nTeam Size,4 people\nDuration,5 months\nProblem Statement & Context\nFarmers in developing regions lost 30\u201340% of yields to preventable diseases due to a lack of access to agronomists.\nSolution Architecture & Approach\nThe team developed a  Mobile-First Offline CNN  (MobileNetV3) to detect 26 diseases from photos. The app supported edge deployment for areas without connectivity.\nTechnology Stack Breakdown\nModels:  MobileNetV3 |  Libraries:  TensorFlow Lite |  Languages:  Python |  Frontend:  React Native |  Infrastructure:  Firebase, AWS\nExpected Outcomes & Key Metrics\nDeployed to 120K+ farmers across 3 countries.\n91% disease detection accuracy.\nAverage yield loss reduced from 35% to 12%."
+  },
+  {
+    "id": "P060",
+    "name": "Revenue Operations Data Platform",
+    "problem": "Disconnected dashboards led to a 3-day data lag and 15% discrepancies in reported Monthly Recurring Revenue (MRR).",
+    "solution": "The team built a  Unified RevOps Data Model  in Snowflake, integrating Salesforce, Stripe, HubSpot, and Mixpanel into a single source of truth for ARR and churn.",
+    "outcomes": "Zero reconciliation issues for MRR.\nBoard reporting preparation time reduced from 3 days to 2 hours.",
+    "technologies": [
+      "Data Warehouse:  Snowflake",
+      "dbt",
+      "ETL:  Fivetran",
+      "Visualization:  Looker",
+      "APIs:  Salesforce",
+      "Stripe API"
+    ],
+    "domain": "B2B SaaS / RevOps",
+    "team_size": 3,
+    "duration": 0,
+    "slides": [
+      1
+    ],
+    "raw_text": "P060: Revenue Operations Data Platform\nTechnical Metadata Table\nAttribute,Value\nDomain,B2B SaaS / RevOps\nProject Type,Data Engineering\nTeam Size,3 people\nDuration,10 weeks\nProblem Statement & Context\nDisconnected dashboards led to a 3-day data lag and 15% discrepancies in reported Monthly Recurring Revenue (MRR).\nSolution Architecture & Approach\nThe team built a  Unified RevOps Data Model  in Snowflake, integrating Salesforce, Stripe, HubSpot, and Mixpanel into a single source of truth for ARR and churn.\nTechnology Stack Breakdown\nData Warehouse:  Snowflake, dbt |  ETL:  Fivetran |  Visualization:  Looker |  APIs:  Salesforce, Stripe API\nExpected Outcomes & Key Metrics\nZero reconciliation issues for MRR.\nBoard reporting preparation time reduced from 3 days to 2 hours."
+  },
+  {
+    "id": "P061",
+    "name": "Text-to-SQL Analytics Assistant",
+    "problem": "Business analysts were blocked by a 5-day wait for SQL queries, slowing time-to-insight across 12 business units.",
+    "solution": "The team developed an  LLM-based Text-to-SQL System  using schema-aware prompting. It included a validation layer and a self-correcting mechanism for failed queries.",
+    "outcomes": "80% of analytical queries now self-served.\nData team queue reduced by 70%.\nIncreased analyst productivity by 4 hours/week.",
+    "technologies": [
+      "OpenAI GPT-4",
+      "Orchestration:  LangChain",
+      "Python",
+      "Data Warehouse:  Snowflake",
+      "FastAPI",
+      "React"
+    ],
+    "domain": "Enterprise / Analytics",
+    "team_size": 2,
+    "duration": 0,
+    "slides": [
+      1
+    ],
+    "raw_text": "P061: Text-to-SQL Analytics Assistant\nTechnical Metadata Table\nAttribute,Value\nDomain,Enterprise / Analytics\nProject Type,NLP / GenAI\nTeam Size,2 people\nDuration,6 weeks\nProblem Statement & Context\nBusiness analysts were blocked by a 5-day wait for SQL queries, slowing time-to-insight across 12 business units.\nSolution Architecture & Approach\nThe team developed an  LLM-based Text-to-SQL System  using schema-aware prompting. It included a validation layer and a self-correcting mechanism for failed queries.\nTechnology Stack Breakdown\nModels:  OpenAI GPT-4 |  Orchestration:  LangChain |  Languages:  Python |  Data Warehouse:  Snowflake |  Frameworks:  FastAPI |  Frontend:  React\nExpected Outcomes & Key Metrics\n80% of analytical queries now self-served.\nData team queue reduced by 70%.\nIncreased analyst productivity by 4 hours/week."
+  },
+  {
+    "id": "P062",
+    "name": "Fleet Telematics & Driver Scoring Platform",
+    "problem": "Identical pricing for all drivers despite 5x risk variance led to adverse selection and a 22% loss ratio for the insurer.",
+    "solution": "The team built a  Telematics Data Pipeline  ingesting GPS and accelerometer data. Risk scoring was developed using explainable features, enabling usage-based insurance pricing.",
+    "outcomes": "Achieved a driver risk prediction AUC of 0.84.\nLoss ratio improved from 22% to 14%.\nEnabled 15% premium discounts for low-risk drivers.",
+    "technologies": [
+      "XGBoost",
+      "Python",
+      "Streaming:  Apache Kafka",
+      "Data:  InfluxDB",
+      "PostgreSQL",
+      "FastAPI"
+    ],
+    "domain": "Logistics / Insurance",
+    "team_size": 4,
+    "duration": 4,
+    "slides": [
+      1
+    ],
+    "raw_text": "P062: Fleet Telematics & Driver Scoring Platform\nTechnical Metadata Table\nAttribute,Value\nDomain,Logistics / Insurance\nProject Type,ML/AI\nTeam Size,4 people\nDuration,4 months\nProblem Statement & Context\nIdentical pricing for all drivers despite 5x risk variance led to adverse selection and a 22% loss ratio for the insurer.\nSolution Architecture & Approach\nThe team built a  Telematics Data Pipeline  ingesting GPS and accelerometer data. Risk scoring was developed using explainable features, enabling usage-based insurance pricing.\nTechnology Stack Breakdown\nModels:  XGBoost |  Languages:  Python |  Streaming:  Apache Kafka |  Data:  InfluxDB, PostgreSQL |  Frameworks:  FastAPI\nExpected Outcomes & Key Metrics\nAchieved a driver risk prediction AUC of 0.84.\nLoss ratio improved from 22% to 14%.\nEnabled 15% premium discounts for low-risk drivers."
+  },
+  {
+    "id": "P063",
+    "name": "AI-Assisted Drug Interaction Checker",
+    "problem": "Pharmacists missed 2.3% of drug interactions due to the manual burden of checking 200+ combinations per shift.",
+    "solution": "The team built a  Knowledge Graph of 15K Interactions  using Neo4j. An LLM provided clinical context and explanations, and the system was integrated into the hospital's pharmacy software.",
+    "outcomes": "Missed interaction rate reduced to 0.1%.\nAlert fatigue reduced by 60%.\nDeployed across  12 hospital pharmacies .",
+    "technologies": [
+      "Graph:  Neo4j",
+      "Python",
+      "FastAPI",
+      "React",
+      "PostgreSQL",
+      "APIs:  OpenAI API"
+    ],
+    "domain": "Pharma / Healthcare",
+    "team_size": 3,
+    "duration": 3,
+    "slides": [
+      1
+    ],
+    "raw_text": "P063: AI-Assisted Drug Interaction Checker\nTechnical Metadata Table\nAttribute,Value\nDomain,Pharma / Healthcare\nProject Type,NLP / GenAI\nTeam Size,3 people\nDuration,3 months\nProblem Statement & Context\nPharmacists missed 2.3% of drug interactions due to the manual burden of checking 200+ combinations per shift.\nSolution Architecture & Approach\nThe team built a  Knowledge Graph of 15K Interactions  using Neo4j. An LLM provided clinical context and explanations, and the system was integrated into the hospital's pharmacy software.\nTechnology Stack Breakdown\nGraph:  Neo4j |  Languages:  Python |  Frameworks:  FastAPI |  Frontend:  React |  Database:  PostgreSQL |  APIs:  OpenAI API\nExpected Outcomes & Key Metrics\nMissed interaction rate reduced to 0.1%.\nAlert fatigue reduced by 60%.\nDeployed across  12 hospital pharmacies ."
+  },
+  {
+    "id": "P064",
+    "name": "Personalized News Feed Ranking",
+    "problem": "A 12% DAU retention rate was driven by a non-personalized feed surfacing irrelevant content to users.",
+    "solution": "The team implemented a  Two-Tower Neural Network  for matching, with Thompson Sampling for exploration. A real-time feature store on Redis enabled sub-50ms recommendations.",
+    "outcomes": "DAU retention improved from 12% to 21%.\nSession length increased by 34%.\nClick-through rate improved from 3.1% to 7.8%.",
+    "technologies": [
+      "TensorFlow",
+      "Python",
+      "Streaming:  Apache Kafka",
+      "Kubernetes",
+      "Data:  Redis",
+      "BigQuery"
+    ],
+    "domain": "Media / Publishing",
+    "team_size": 5,
+    "duration": 4,
+    "slides": [
+      1
+    ],
+    "raw_text": "P064: Personalized News Feed Ranking\nTechnical Metadata Table\nAttribute,Value\nDomain,Media / Publishing\nProject Type,ML/AI\nTeam Size,5 people\nDuration,4 months\nProblem Statement & Context\nA 12% DAU retention rate was driven by a non-personalized feed surfacing irrelevant content to users.\nSolution Architecture & Approach\nThe team implemented a  Two-Tower Neural Network  for matching, with Thompson Sampling for exploration. A real-time feature store on Redis enabled sub-50ms recommendations.\nTechnology Stack Breakdown\nModels:  TensorFlow |  Languages:  Python |  Streaming:  Apache Kafka |  Infrastructure:  Kubernetes |  Data:  Redis, BigQuery\nExpected Outcomes & Key Metrics\nDAU retention improved from 12% to 21%.\nSession length increased by 34%.\nClick-through rate improved from 3.1% to 7.8%."
+  },
+  {
+    "id": "P065",
+    "name": "Automated Tax Compliance Engine",
+    "problem": "Manual tax calculations across 40 jurisdictions required 2,000+ hours per year and created $800K in penalty exposure.",
+    "solution": "The team built a  Rules Engine with NLP Parsing  for tax codes. Automated VAT/GST calculations were integrated with the billing system, including audit trail generation.",
+    "outcomes": "Tax calculation time reduced from 2,000 hours to 40 hours/year.\nZero compliance penalties for 18 months post-launch.",
+    "technologies": [
+      "NLP:  spaCy",
+      "Python",
+      "FastAPI",
+      "React",
+      "PostgreSQL",
+      "APIs:  Stripe Tax API"
+    ],
+    "domain": "FinTech / RegTech",
+    "team_size": 3,
+    "duration": 3,
+    "slides": [
+      1
+    ],
+    "raw_text": "P065: Automated Tax Compliance Engine\nTechnical Metadata Table\nAttribute,Value\nDomain,FinTech / RegTech\nProject Type,NLP / GenAI\nTeam Size,3 people\nDuration,3 months\nProblem Statement & Context\nManual tax calculations across 40 jurisdictions required 2,000+ hours per year and created $800K in penalty exposure.\nSolution Architecture & Approach\nThe team built a  Rules Engine with NLP Parsing  for tax codes. Automated VAT/GST calculations were integrated with the billing system, including audit trail generation.\nTechnology Stack Breakdown\nNLP:  spaCy |  Languages:  Python |  Frameworks:  FastAPI |  Frontend:  React |  Database:  PostgreSQL |  APIs:  Stripe Tax API\nExpected Outcomes & Key Metrics\nTax calculation time reduced from 2,000 hours to 40 hours/year.\nZero compliance penalties for 18 months post-launch."
+  },
+  {
+    "id": "P066",
+    "name": "Seismic Event Classification System",
+    "problem": "Manual classification of 5,000+ seismic events daily caused a 6-hour lag, delaying critical drilling decisions.",
+    "solution": "The team developed a  1D CNN Waveform Classifier  for automated event detection (earthquake vs. noise). The solution utilized AutoML for hyperparameter tuning and supported real-time streaming inference.",
+    "outcomes": "Classification accuracy of 96.4%.\nProcessing time reduced from 6 hours to real-time.\nEnabled $8M in drilling decisions to be made 2 days faster.",
+    "technologies": [
+      "1D CNN",
+      "TensorFlow",
+      "Python",
+      "Streaming:  Apache Kafka",
+      "Data:  InfluxDB",
+      "Grafana"
+    ],
+    "domain": "Energy / O&G",
+    "team_size": 3,
+    "duration": 0,
+    "slides": [
+      1
+    ],
+    "raw_text": "P066: Seismic Event Classification System\nTechnical Metadata Table\nAttribute,Value\nDomain,Energy / O&G\nProject Type,ML/AI\nTeam Size,3 people\nDuration,10 weeks\nProblem Statement & Context\nManual classification of 5,000+ seismic events daily caused a 6-hour lag, delaying critical drilling decisions.\nSolution Architecture & Approach\nThe team developed a  1D CNN Waveform Classifier  for automated event detection (earthquake vs. noise). The solution utilized AutoML for hyperparameter tuning and supported real-time streaming inference.\nTechnology Stack Breakdown\nModels:  1D CNN, TensorFlow |  Languages:  Python |  Streaming:  Apache Kafka |  Data:  InfluxDB, Grafana\nExpected Outcomes & Key Metrics\nClassification accuracy of 96.4%.\nProcessing time reduced from 6 hours to real-time.\nEnabled $8M in drilling decisions to be made 2 days faster."
+  },
+  {
+    "id": "P067",
+    "name": "Customer Segmentation & Personalization Engine",
+    "problem": "Static legacy segments resulted in a low 1.2% email CTR compared to the industry benchmark of 4.5%.",
+    "solution": "The team used  Unsupervised Clustering  (UMAP + HDBSCAN) to identify 22 behavioral micro-segments. The solution automated journey orchestration and weekly segment refreshes.",
+    "outcomes": "Email CTR improved from 1.2% to 4.1%.\nCampaign revenue uplift of 28%.\nSegment refreshes automated weekly.",
+    "technologies": [
+      "ML:  UMAP",
+      "HDBSCAN",
+      "Scikit-learn",
+      "Python",
+      "Data Warehouse:  Snowflake",
+      "Orchestration:  Braze"
+    ],
+    "domain": "Retail / Banking",
+    "team_size": 3,
+    "duration": 2,
+    "slides": [
+      1
+    ],
+    "raw_text": "P067: Customer Segmentation & Personalization Engine\nTechnical Metadata Table\nAttribute,Value\nDomain,Retail / Banking\nProject Type,ML/AI\nTeam Size,3 people\nDuration,2 months\nProblem Statement & Context\nStatic legacy segments resulted in a low 1.2% email CTR compared to the industry benchmark of 4.5%.\nSolution Architecture & Approach\nThe team used  Unsupervised Clustering  (UMAP + HDBSCAN) to identify 22 behavioral micro-segments. The solution automated journey orchestration and weekly segment refreshes.\nTechnology Stack Breakdown\nML:  UMAP, HDBSCAN, Scikit-learn |  Languages:  Python |  Data Warehouse:  Snowflake |  Orchestration:  Braze\nExpected Outcomes & Key Metrics\nEmail CTR improved from 1.2% to 4.1%.\nCampaign revenue uplift of 28%.\nSegment refreshes automated weekly."
+  },
+  {
+    "id": "P068",
+    "name": "Serverless Data Lakehouse on AWS",
+    "problem": "Always-on EMR clusters cost $800K/month for analytical workloads that only ran for 6 hours per day.",
+    "solution": "The team migrated to a  Serverless Data Lakehouse  on AWS using Iceberg tables and Athena. Spark jobs were moved to EMR Serverless, and Step Functions provided orchestration.",
+    "outcomes": "Infrastructure costs reduced from $800K to $190K/month (76% reduction).\nQuery performance improved 2.3x.\nEliminated idle compute waste.",
+    "technologies": [
+      "Storage/Tables:  AWS S3",
+      "Apache Iceberg",
+      "Query/Compute:  Amazon Athena",
+      "EMR Serverless",
+      "Orchestration:  AWS Step Functions",
+      "Terraform"
+    ],
+    "domain": "Media / Streaming",
+    "team_size": 4,
+    "duration": 3,
+    "slides": [
+      1
+    ],
+    "raw_text": "P068: Serverless Data Lakehouse on AWS\nTechnical Metadata Table\nAttribute,Value\nDomain,Media / Streaming\nProject Type,Data Engineering\nTeam Size,4 people\nDuration,3 months\nProblem Statement & Context\nAlways-on EMR clusters cost $800K/month for analytical workloads that only ran for 6 hours per day.\nSolution Architecture & Approach\nThe team migrated to a  Serverless Data Lakehouse  on AWS using Iceberg tables and Athena. Spark jobs were moved to EMR Serverless, and Step Functions provided orchestration.\nTechnology Stack Breakdown\nStorage/Tables:  AWS S3, Apache Iceberg |  Query/Compute:  Amazon Athena, EMR Serverless |  Orchestration:  AWS Step Functions |  Infrastructure:  Terraform\nExpected Outcomes & Key Metrics\nInfrastructure costs reduced from $800K to $190K/month (76% reduction).\nQuery performance improved 2.3x.\nEliminated idle compute waste."
+  },
+  {
+    "id": "P069",
+    "name": "Synthetic Data Generation for Model Training",
+    "problem": "PII regulations blocked data sharing across team boundaries, stalling model development for 3 high-priority projects.",
+    "solution": "The team implemented a  CTGAN-based Tabular Generator  with differential privacy. The system included automated statistical fidelity tests and fitness-for-purpose evaluation.",
+    "outcomes": "Unblocked 3 ML projects within 2 weeks.\nAchieved >95% statistical fidelity compared to real data.",
+    "technologies": [
+      "CTGAN",
+      "Libraries:  SDV Library",
+      "TensorFlow Privacy",
+      "Great Expectations",
+      "Python",
+      "FastAPI"
+    ],
+    "domain": "FinTech / Healthcare",
+    "team_size": 3,
+    "duration": 0,
+    "slides": [
+      1
+    ],
+    "raw_text": "P069: Synthetic Data Generation for Model Training\nTechnical Metadata Table\nAttribute,Value\nDomain,FinTech / Healthcare\nProject Type,ML/AI\nTeam Size,3 people\nDuration,10 weeks\nProblem Statement & Context\nPII regulations blocked data sharing across team boundaries, stalling model development for 3 high-priority projects.\nSolution Architecture & Approach\nThe team implemented a  CTGAN-based Tabular Generator  with differential privacy. The system included automated statistical fidelity tests and fitness-for-purpose evaluation.\nTechnology Stack Breakdown\nModels:  CTGAN |  Libraries:  SDV Library, TensorFlow Privacy, Great Expectations |  Languages:  Python |  Frameworks:  FastAPI\nExpected Outcomes & Key Metrics\nUnblocked 3 ML projects within 2 weeks.\nAchieved >95% statistical fidelity compared to real data."
+  },
+  {
+    "id": "P070",
+    "name": "Intelligent Incident Management System",
+    "problem": "Manual triaging of 2,000 monthly incidents led to a 35-minute average MTTA and frequent misrouting to wrong teams.",
+    "solution": "The solution featured  NLP-based Routing and Suggestion  using DistilBERT for classification and FAISS for similar incident retrieval.",
+    "outcomes": "MTTA reduced from 35 to 8 minutes.\nMisrouting reduced by 89%.\n34% of incidents auto-resolved via suggested fixes.",
+    "technologies": [
+      "DistilBERT",
+      "Vector Store:  FAISS",
+      "Python",
+      "FastAPI",
+      "Data:  Elasticsearch",
+      "APIs:  ServiceNow API"
+    ],
+    "domain": "Technology / ITSM",
+    "team_size": 3,
+    "duration": 2,
+    "slides": [
+      1
+    ],
+    "raw_text": "P070: Intelligent Incident Management System\nTechnical Metadata Table\nAttribute,Value\nDomain,Technology / ITSM\nProject Type,NLP / GenAI\nTeam Size,3 people\nDuration,2 months\nProblem Statement & Context\nManual triaging of 2,000 monthly incidents led to a 35-minute average MTTA and frequent misrouting to wrong teams.\nSolution Architecture & Approach\nThe solution featured  NLP-based Routing and Suggestion  using DistilBERT for classification and FAISS for similar incident retrieval.\nTechnology Stack Breakdown\nModels:  DistilBERT |  Vector Store:  FAISS |  Languages:  Python |  Frameworks:  FastAPI |  Data:  Elasticsearch |  APIs:  ServiceNow API\nExpected Outcomes & Key Metrics\nMTTA reduced from 35 to 8 minutes.\nMisrouting reduced by 89%.\n34% of incidents auto-resolved via suggested fixes."
+  },
+  {
+    "id": "P071",
+    "name": "Precision Agriculture Water Management",
+    "problem": "Fixed irrigation schedules wasted 35% of water ($400K/year) and negatively impacted crop yield quality.",
+    "solution": "The team built a  Sensor-Driven Irrigation Scheduler  using an IoT moisture network and an LSTM model. The architecture integrated weather forecasts for predictive planning.",
+    "outcomes": "Water usage reduced by 31%.\nCrop yield quality improved by 14%.\nROI payback period achieved in 8 months.",
+    "technologies": [
+      "LSTM",
+      "Python",
+      "IoT:  MQTT",
+      "AWS IoT",
+      "Data:  InfluxDB",
+      "React Native"
+    ],
+    "domain": "Agriculture / IoT",
+    "team_size": 3,
+    "duration": 3,
+    "slides": [
+      1
+    ],
+    "raw_text": "P071: Precision Agriculture Water Management\nTechnical Metadata Table\nAttribute,Value\nDomain,Agriculture / IoT\nProject Type,ML/AI\nTeam Size,3 people\nDuration,3 months\nProblem Statement & Context\nFixed irrigation schedules wasted 35% of water ($400K/year) and negatively impacted crop yield quality.\nSolution Architecture & Approach\nThe team built a  Sensor-Driven Irrigation Scheduler  using an IoT moisture network and an LSTM model. The architecture integrated weather forecasts for predictive planning.\nTechnology Stack Breakdown\nModels:  LSTM |  Languages:  Python |  IoT:  MQTT, AWS IoT |  Data:  InfluxDB |  Frontend:  React Native\nExpected Outcomes & Key Metrics\nWater usage reduced by 31%.\nCrop yield quality improved by 14%.\nROI payback period achieved in 8 months."
+  },
+  {
+    "id": "P072",
+    "name": "Real-Time Risk Monitoring for Trading Desk",
+    "problem": "End-of-day VaR calculations left the desk blind to intraday limit breaches, creating massive exposure for the firm.",
+    "solution": "The team built a  Streaming Risk Calculation Engine  on Apache Flink processing 50K trades/second. It provided real-time Greeks and P&L attribution via trader dashboards.",
+    "outcomes": "Real-time VaR calculation with 200ms latency.\nCaught 3 intraday limit breaches in the first month.\nRegulatory compliance achieved.",
+    "technologies": [
+      "Streaming:  Apache Flink",
+      "Apache Kafka",
+      "Python",
+      "Data:  Redis",
+      "PostgreSQL",
+      "Visualization:  Grafana"
+    ],
+    "domain": "Capital Markets",
+    "team_size": 6,
+    "duration": 6,
+    "slides": [
+      1
+    ],
+    "raw_text": "P072: Real-Time Risk Monitoring for Trading Desk\nTechnical Metadata Table\nAttribute,Value\nDomain,Capital Markets\nProject Type,Data Engineering\nTeam Size,6 people\nDuration,6 months\nProblem Statement & Context\nEnd-of-day VaR calculations left the desk blind to intraday limit breaches, creating massive exposure for the firm.\nSolution Architecture & Approach\nThe team built a  Streaming Risk Calculation Engine  on Apache Flink processing 50K trades/second. It provided real-time Greeks and P&L attribution via trader dashboards.\nTechnology Stack Breakdown\nStreaming:  Apache Flink, Apache Kafka |  Languages:  Python |  Data:  Redis, PostgreSQL |  Visualization:  Grafana\nExpected Outcomes & Key Metrics\nReal-time VaR calculation with 200ms latency.\nCaught 3 intraday limit breaches in the first month.\nRegulatory compliance achieved."
+  },
+  {
+    "id": "P073",
+    "name": "Conversational Commerce Platform",
+    "problem": "A WhatsApp-heavy customer base could not complete purchases in-channel, causing a 35% drop-off.",
+    "solution": "The team implemented an  LLM-powered In-channel Purchasing  system. The solution integrated the WhatsApp Business API with cart management and Stripe for payments.",
+    "outcomes": "In-WhatsApp purchase conversion of 14%.\n$2.1M monthly GMV through the WhatsApp channel.\nCart abandonment reduced by 45%.",
+    "technologies": [
+      "Orchestration:  LangChain",
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "APIs:  WhatsApp Business API",
+      "Stripe API"
+    ],
+    "domain": "E-Commerce / Retail",
+    "team_size": 3,
+    "duration": 0,
+    "slides": [
+      1
+    ],
+    "raw_text": "P073: Conversational Commerce Platform\nTechnical Metadata Table\nAttribute,Value\nDomain,E-Commerce / Retail\nProject Type,NLP / GenAI\nTeam Size,3 people\nDuration,10 weeks\nProblem Statement & Context\nA WhatsApp-heavy customer base could not complete purchases in-channel, causing a 35% drop-off.\nSolution Architecture & Approach\nThe team implemented an  LLM-powered In-channel Purchasing  system. The solution integrated the WhatsApp Business API with cart management and Stripe for payments.\nTechnology Stack Breakdown\nOrchestration:  LangChain |  Languages:  Python |  Frameworks:  FastAPI |  Database:  PostgreSQL |  APIs:  WhatsApp Business API, Stripe API\nExpected Outcomes & Key Metrics\nIn-WhatsApp purchase conversion of 14%.\n$2.1M monthly GMV through the WhatsApp channel.\nCart abandonment reduced by 45%."
+  },
+  {
+    "id": "P074",
+    "name": "AI Governance & Model Risk Framework",
+    "problem": "The bank lacked a standardized risk assessment for its 30+ models, creating regulatory exposure ahead of a major audit.",
+    "solution": "The team built a  Model Governance Platform  with automated bias testing (Fairlearn) and explainability reporting (SHAP/LIME).",
+    "outcomes": "30 models fully documented and risk-rated.\nPassed SR 11-7 regulatory audit with no findings.\nModel deployment SLA standardized to 2 weeks.",
+    "technologies": [
+      "MLOps:  MLflow",
+      "Governance:  Fairlearn",
+      "SHAP",
+      "LIME",
+      "Python",
+      "React",
+      "PostgreSQL"
+    ],
+    "domain": "Financial Services / Risk",
+    "team_size": 4,
+    "duration": 4,
+    "slides": [
+      1
+    ],
+    "raw_text": "P074: AI Governance & Model Risk Framework\nTechnical Metadata Table\nAttribute,Value\nDomain,Financial Services / Risk\nProject Type,Data Engineering\nTeam Size,4 people\nDuration,4 months\nProblem Statement & Context\nThe bank lacked a standardized risk assessment for its 30+ models, creating regulatory exposure ahead of a major audit.\nSolution Architecture & Approach\nThe team built a  Model Governance Platform  with automated bias testing (Fairlearn) and explainability reporting (SHAP/LIME).\nTechnology Stack Breakdown\nMLOps:  MLflow |  Governance:  Fairlearn, SHAP, LIME |  Languages:  Python |  Frontend:  React |  Database:  PostgreSQL\nExpected Outcomes & Key Metrics\n30 models fully documented and risk-rated.\nPassed SR 11-7 regulatory audit with no findings.\nModel deployment SLA standardized to 2 weeks."
+  },
+  {
+    "id": "P075",
+    "name": "Multilingual Customer Support Automation",
+    "problem": "Human support across 18 languages was expensive and slow, with a 12-hour SLA.",
+    "solution": "The team implemented a  Multilingual RAG System  using mT5 embeddings. The solution featured tone calibration per culture and an 18-language support capability.",
+    "outcomes": "Support for 18 languages with <5 minute SLA.\n72% automation rate.\nAnnual agent cost reduced by $1.8M.",
+    "technologies": [
+      "mT5",
+      "HuggingFace",
+      "Orchestration:  LangChain",
+      "Python",
+      "FastAPI",
+      "APIs:  Zendesk API"
+    ],
+    "domain": "Travel / Hospitality",
+    "team_size": 4,
+    "duration": 3,
+    "slides": [
+      1
+    ],
+    "raw_text": "P075: Multilingual Customer Support Automation\nTechnical Metadata Table\nAttribute,Value\nDomain,Travel / Hospitality\nProject Type,NLP / GenAI\nTeam Size,4 people\nDuration,3 months\nProblem Statement & Context\nHuman support across 18 languages was expensive and slow, with a 12-hour SLA.\nSolution Architecture & Approach\nThe team implemented a  Multilingual RAG System  using mT5 embeddings. The solution featured tone calibration per culture and an 18-language support capability.\nTechnology Stack Breakdown\nModels:  mT5, HuggingFace |  Orchestration:  LangChain |  Languages:  Python |  Frameworks:  FastAPI |  APIs:  Zendesk API\nExpected Outcomes & Key Metrics\nSupport for 18 languages with <5 minute SLA.\n72% automation rate.\nAnnual agent cost reduced by $1.8M."
+  },
+  {
+    "id": "P076",
+    "name": "Anomaly Detection for Smart Grid",
+    "problem": "Manual inspections caught only 15% of energy theft, resulting in $2M in annual losses for the utility.",
+    "solution": "The team implemented  Isolation Forest and LSTM Autoencoders  for consumption pattern detection. Anomaly alerts were prioritized via risk scoring and integrated with field dispatch.",
+    "outcomes": "Energy theft detection improved from 15% to 71%.\n$1.4M annual loss recovery.\n90% reduction in false positive field dispatches.",
+    "technologies": [
+      "Isolation Forest",
+      "LSTM",
+      "Libraries:  Scikit-learn",
+      "Python",
+      "Streaming:  Apache Kafka",
+      "PostgreSQL",
+      "Visualization:  Power BI"
+    ],
+    "domain": "Energy / Utilities",
+    "team_size": 3,
+    "duration": 3,
+    "slides": [
+      1
+    ],
+    "raw_text": "P076: Anomaly Detection for Smart Grid\nTechnical Metadata Table\nAttribute,Value\nDomain,Energy / Utilities\nProject Type,ML/AI\nTeam Size,3 people\nDuration,3 months\nProblem Statement & Context\nManual inspections caught only 15% of energy theft, resulting in $2M in annual losses for the utility.\nSolution Architecture & Approach\nThe team implemented  Isolation Forest and LSTM Autoencoders  for consumption pattern detection. Anomaly alerts were prioritized via risk scoring and integrated with field dispatch.\nTechnology Stack Breakdown\nModels:  Isolation Forest, LSTM |  Libraries:  Scikit-learn |  Languages:  Python |  Streaming:  Apache Kafka |  Database:  PostgreSQL |  Visualization:  Power BI\nExpected Outcomes & Key Metrics\nEnergy theft detection improved from 15% to 71%.\n$1.4M annual loss recovery.\n90% reduction in false positive field dispatches."
+  },
+  {
+    "id": "P077",
+    "name": "B2B Lead Scoring & Intent Prediction",
+    "problem": "Sales teams treated all inbound leads equally, even though 80% of deals came from only 20% of leads.",
+    "solution": "The team built a  Gradient Boosting Intent Model  analyzing firmographic and behavioral data. Real-time scores were pushed via webhook into Salesforce for SDR prioritization.",
+    "outcomes": "Lead-to-opportunity conversion improved 2.4x for top-scored leads.\nSDR capacity freed by 30%.\n$3.8M incremental pipeline generated in Q1.",
+    "technologies": [
+      "XGBoost",
+      "Python",
+      "Data Warehouse:  Snowflake",
+      "FastAPI",
+      "APIs:  Salesforce API",
+      "Bombora API"
+    ],
+    "domain": "B2B SaaS / Marketing",
+    "team_size": 2,
+    "duration": 0,
+    "slides": [
+      1
+    ],
+    "raw_text": "P077: B2B Lead Scoring & Intent Prediction\nTechnical Metadata Table\nAttribute,Value\nDomain,B2B SaaS / Marketing\nProject Type,ML/AI\nTeam Size,2 people\nDuration,6 weeks\nProblem Statement & Context\nSales teams treated all inbound leads equally, even though 80% of deals came from only 20% of leads.\nSolution Architecture & Approach\nThe team built a  Gradient Boosting Intent Model  analyzing firmographic and behavioral data. Real-time scores were pushed via webhook into Salesforce for SDR prioritization.\nTechnology Stack Breakdown\nModels:  XGBoost |  Languages:  Python |  Data Warehouse:  Snowflake |  Frameworks:  FastAPI |  APIs:  Salesforce API, Bombora API\nExpected Outcomes & Key Metrics\nLead-to-opportunity conversion improved 2.4x for top-scored leads.\nSDR capacity freed by 30%.\n$3.8M incremental pipeline generated in Q1."
+  },
+  {
+    "id": "P078",
+    "name": "Document Redaction & PII Masking Pipeline",
+    "problem": "Manual redaction at $12/doc had a 4.2% missed PII rate, creating significant legal liability for the discovery team.",
+    "solution": "The team built an  Ensemble PII Detection Pipeline  using spaCy and Microsoft Presidio. It featured confidence-based auto-redaction and generated audit-ready logs.",
+    "outcomes": "Redaction cost reduced from $12 to $0.45/doc.\nMissed PII rate reduced to 0.08%.\n180K documents processed in the first 3 months.",
+    "technologies": [
+      "NLP:  spaCy",
+      "Microsoft Presidio",
+      "Python",
+      "FastAPI",
+      "React",
+      "Azure Blob"
+    ],
+    "domain": "Legal / Compliance",
+    "team_size": 2,
+    "duration": 3,
+    "slides": [
+      1
+    ],
+    "raw_text": "P078: Document Redaction & PII Masking Pipeline\nTechnical Metadata Table\nAttribute,Value\nDomain,Legal / Compliance\nProject Type,NLP / GenAI\nTeam Size,2 people\nDuration,8 weeks\nProblem Statement & Context\nManual redaction at $12/doc had a 4.2% missed PII rate, creating significant legal liability for the discovery team.\nSolution Architecture & Approach\nThe team built an  Ensemble PII Detection Pipeline  using spaCy and Microsoft Presidio. It featured confidence-based auto-redaction and generated audit-ready logs.\nTechnology Stack Breakdown\nNLP:  spaCy, Microsoft Presidio |  Languages:  Python |  Frameworks:  FastAPI |  Frontend:  React |  Infrastructure:  Azure Blob\nExpected Outcomes & Key Metrics\nRedaction cost reduced from $12 to $0.45/doc.\nMissed PII rate reduced to 0.08%.\n180K documents processed in the first 3 months."
+  },
+  {
+    "id": "P079",
+    "name": "HR Attrition Risk Analytics",
+    "problem": "High senior engineer attrition (22% annually) cost $1.2M per replacement hire with no early warning capability.",
+    "solution": "The team developed a  Survival Analysis Model  (Kaplan-Meier + Cox) on HR data. Individual risk scores included SHAP-based intervention recommendations.",
+    "outcomes": "At-risk engineers identified 3\u20134 months in advance.\nAttrition reduced from 22% to 14%.\n$4.8M annual savings.",
+    "technologies": [
+      "Survival Analysis (Cox)",
+      "Python",
+      "Libraries:  Lifelines",
+      "SHAP",
+      "Data Warehouse:  Snowflake",
+      "dbt",
+      "Visualization:  Tableau"
+    ],
+    "domain": "HR / Enterprise",
+    "team_size": 2,
+    "duration": 4,
+    "slides": [
+      1
+    ],
+    "raw_text": "P079: HR Attrition Risk Analytics\nTechnical Metadata Table\nAttribute,Value\nDomain,HR / Enterprise\nProject Type,ML/AI\nTeam Size,2 people\nDuration,5 weeks\nProblem Statement & Context\nHigh senior engineer attrition (22% annually) cost $1.2M per replacement hire with no early warning capability.\nSolution Architecture & Approach\nThe team developed a  Survival Analysis Model  (Kaplan-Meier + Cox) on HR data. Individual risk scores included SHAP-based intervention recommendations.\nTechnology Stack Breakdown\nModels:  Survival Analysis (Cox) |  Languages:  Python |  Libraries:  Lifelines, SHAP |  Data Warehouse:  Snowflake, dbt |  Visualization:  Tableau\nExpected Outcomes & Key Metrics\nAt-risk engineers identified 3\u20134 months in advance.\nAttrition reduced from 22% to 14%.\n$4.8M annual savings."
+  },
+  {
+    "id": "P080",
+    "name": "AI-Powered News Credibility Checker",
+    "problem": "A news aggregator platform failed to filter misinformation, with 8% of content being flagged by users as false.",
+    "solution": "The solution featured a  Claim Verification Pipeline  that extracted claims and cross-referenced them against trusted sources to generate credibility scores.",
+    "outcomes": "Misinformation rate reduced from 8% to 1.2%.\n94% precision on credibility scoring.\nZero PR incidents in the 9 months post-launch.",
+    "technologies": [
+      "Ensemble Classifier",
+      "Python",
+      "FastAPI",
+      "React",
+      "PostgreSQL",
+      "APIs:  OpenAI API",
+      "Google Search API"
+    ],
+    "domain": "Media / Trust & Safety",
+    "team_size": 3,
+    "duration": 3,
+    "slides": [
+      1
+    ],
+    "raw_text": "P080: AI-Powered News Credibility Checker\nTechnical Metadata Table\nAttribute,Value\nDomain,Media / Trust & Safety\nProject Type,NLP / GenAI\nTeam Size,3 people\nDuration,3 months\nProblem Statement & Context\nA news aggregator platform failed to filter misinformation, with 8% of content being flagged by users as false.\nSolution Architecture & Approach\nThe solution featured a  Claim Verification Pipeline  that extracted claims and cross-referenced them against trusted sources to generate credibility scores.\nTechnology Stack Breakdown\nModels:  Ensemble Classifier |  Languages:  Python |  Frameworks:  FastAPI |  Frontend:  React |  Database:  PostgreSQL |  APIs:  OpenAI API, Google Search API\nExpected Outcomes & Key Metrics\nMisinformation rate reduced from 8% to 1.2%.\n94% precision on credibility scoring.\nZero PR incidents in the 9 months post-launch."
+  },
+  {
+    "id": "P081",
+    "name": "Predictive Asset Inspection Scheduler",
+    "problem": "Fixed 2-year inspection cycles for 8,000 assets caused the city to miss critical deterioration events occurring between reviews.",
+    "solution": "The team implemented  Condition-Based Scheduling  using deterioration models and satellite change detection for early warnings.",
+    "outcomes": "Critical deterioration detected 14 months earlier on average.\nMaintenance budget efficiency improved by 28%.\nZero infrastructure incidents in the pilot area.",
+    "technologies": [
+      "ML:  Scikit-learn",
+      "Geospatial:  Google Earth Engine",
+      "PostGIS",
+      "Python",
+      "FastAPI",
+      "React"
+    ],
+    "domain": "Infrastructure / Government",
+    "team_size": 4,
+    "duration": 4,
+    "slides": [
+      1
+    ],
+    "raw_text": "P081: Predictive Asset Inspection Scheduler\nTechnical Metadata Table\nAttribute,Value\nDomain,Infrastructure / Government\nProject Type,ML/AI\nTeam Size,4 people\nDuration,4 months\nProblem Statement & Context\nFixed 2-year inspection cycles for 8,000 assets caused the city to miss critical deterioration events occurring between reviews.\nSolution Architecture & Approach\nThe team implemented  Condition-Based Scheduling  using deterioration models and satellite change detection for early warnings.\nTechnology Stack Breakdown\nML:  Scikit-learn |  Geospatial:  Google Earth Engine, PostGIS |  Languages:  Python |  Frameworks:  FastAPI |  Frontend:  React\nExpected Outcomes & Key Metrics\nCritical deterioration detected 14 months earlier on average.\nMaintenance budget efficiency improved by 28%.\nZero infrastructure incidents in the pilot area."
+  },
+  {
+    "id": "P082",
+    "name": "Real-Time Translation for Global Support",
+    "problem": "Human translation for global support cost $1.2M annually and created a 2-hour delay in response times.",
+    "solution": "The team developed a  Neural Machine Translation Pipeline  using fine-tuned Helsinki-NLP models. The architecture provided real-time translation with confidence scoring within the ticketing system.",
+    "outcomes": "Translation cost reduced from $1.2M to $80K/year.\nLatency reduced from 2 hours to 800ms.\nBLEU score improved from 27 to 34.",
+    "technologies": [
+      "Helsinki-NLP",
+      "HuggingFace",
+      "Python",
+      "FastAPI",
+      "Data:  Redis",
+      "Docker",
+      "APIs:  Zendesk API"
+    ],
+    "domain": "Enterprise / Globalization",
+    "team_size": 2,
+    "duration": 0,
+    "slides": [
+      1
+    ],
+    "raw_text": "P082: Real-Time Translation for Global Support\nTechnical Metadata Table\nAttribute,Value\nDomain,Enterprise / Globalization\nProject Type,NLP / GenAI\nTeam Size,2 people\nDuration,8 weeks\nProblem Statement & Context\nHuman translation for global support cost $1.2M annually and created a 2-hour delay in response times.\nSolution Architecture & Approach\nThe team developed a  Neural Machine Translation Pipeline  using fine-tuned Helsinki-NLP models. The architecture provided real-time translation with confidence scoring within the ticketing system.\nTechnology Stack Breakdown\nModels:  Helsinki-NLP, HuggingFace |  Languages:  Python |  Frameworks:  FastAPI |  Data:  Redis |  Infrastructure:  Docker |  APIs:  Zendesk API\nExpected Outcomes & Key Metrics\nTranslation cost reduced from $1.2M to $80K/year.\nLatency reduced from 2 hours to 800ms.\nBLEU score improved from 27 to 34."
+  },
+  {
+    "id": "P083",
+    "name": "Micro-Lending Credit Scoring for Emerging Markets",
+    "problem": "Traditional bureau scores excluded 70% of the unbanked target population from receiving micro-loans.",
+    "solution": "The team built an  Alternative Credit Scoring Engine  analyzing mobile money and airtime patterns. The model included fairness constraints to avoid demographic proxy features.",
+    "outcomes": "Credit access extended to 150K previously excluded borrowers.\nDefault rate maintained at 2.1%.\nModel Gini coefficient of 0.62.",
+    "technologies": [
+      "LightGBM",
+      "MLOps:  Fairlearn",
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "APIs:  Mobile Money API"
+    ],
+    "domain": "FinTech / Development Finance",
+    "team_size": 4,
+    "duration": 4,
+    "slides": [
+      1
+    ],
+    "raw_text": "P083: Micro-Lending Credit Scoring for Emerging Markets\nTechnical Metadata Table\nAttribute,Value\nDomain,FinTech / Development Finance\nProject Type,ML/AI\nTeam Size,4 people\nDuration,4 months\nProblem Statement & Context\nTraditional bureau scores excluded 70% of the unbanked target population from receiving micro-loans.\nSolution Architecture & Approach\nThe team built an  Alternative Credit Scoring Engine  analyzing mobile money and airtime patterns. The model included fairness constraints to avoid demographic proxy features.\nTechnology Stack Breakdown\nModels:  LightGBM |  MLOps:  Fairlearn |  Languages:  Python |  Frameworks:  FastAPI |  Database:  PostgreSQL |  APIs:  Mobile Money API\nExpected Outcomes & Key Metrics\nCredit access extended to 150K previously excluded borrowers.\nDefault rate maintained at 2.1%.\nModel Gini coefficient of 0.62."
+  },
+  {
+    "id": "P084",
+    "name": "Graph-Based Recommendation for OTT",
+    "problem": "An 8% monthly churn was driven by poor recommendations that surfaced already-watched content in 28% of user sessions.",
+    "solution": "The team used a  Graph Neural Network (GNN)  recommendation engine. Diversity constraints were added to the ranking logic to prevent filter bubble effects.",
+    "outcomes": "Monthly churn reduced from 8% to 5.3%.\nContent diversity score improved by 41%.\nWatch time increased by 23%.",
+    "technologies": [
+      "PyTorch Geometric",
+      "Python",
+      "Streaming:  Apache Kafka",
+      "Kubernetes",
+      "Data:  Redis",
+      "BigQuery"
+    ],
+    "domain": "Media / Streaming",
+    "team_size": 5,
+    "duration": 4,
+    "slides": [
+      1
+    ],
+    "raw_text": "P084: Graph-Based Recommendation for OTT\nTechnical Metadata Table\nAttribute,Value\nDomain,Media / Streaming\nProject Type,ML/AI\nTeam Size,5 people\nDuration,4 months\nProblem Statement & Context\nAn 8% monthly churn was driven by poor recommendations that surfaced already-watched content in 28% of user sessions.\nSolution Architecture & Approach\nThe team used a  Graph Neural Network (GNN)  recommendation engine. Diversity constraints were added to the ranking logic to prevent filter bubble effects.\nTechnology Stack Breakdown\nModels:  PyTorch Geometric |  Languages:  Python |  Streaming:  Apache Kafka |  Infrastructure:  Kubernetes |  Data:  Redis, BigQuery\nExpected Outcomes & Key Metrics\nMonthly churn reduced from 8% to 5.3%.\nContent diversity score improved by 41%.\nWatch time increased by 23%."
+  },
+  {
+    "id": "P085",
+    "name": "Field Service Optimization Platform",
+    "problem": "Manual field service scheduling led to 35% travel time waste and $4.2M in annual inefficiency.",
+    "solution": "The solution featured  MILP-based Scheduling Optimization  with dynamic rescheduling. The architecture integrated technician skills, parts availability, and real-time job status.",
+    "outcomes": "Travel time reduced by 27%.\nJobs completed per technician per day increased from 4.2 to 6.1.\n$2.8M annual savings.",
+    "technologies": [
+      "Optimization:  PuLP (MILP)",
+      "Google OR-Tools",
+      "Python",
+      "FastAPI",
+      "React Native",
+      "PostgreSQL"
+    ],
+    "domain": "Utilities / Field Operations",
+    "team_size": 5,
+    "duration": 5,
+    "slides": [
+      1
+    ],
+    "raw_text": "P085: Field Service Optimization Platform\nTechnical Metadata Table\nAttribute,Value\nDomain,Utilities / Field Operations\nProject Type,ML/AI\nTeam Size,5 people\nDuration,5 months\nProblem Statement & Context\nManual field service scheduling led to 35% travel time waste and $4.2M in annual inefficiency.\nSolution Architecture & Approach\nThe solution featured  MILP-based Scheduling Optimization  with dynamic rescheduling. The architecture integrated technician skills, parts availability, and real-time job status.\nTechnology Stack Breakdown\nOptimization:  PuLP (MILP), Google OR-Tools |  Languages:  Python |  Frameworks:  FastAPI |  Frontend:  React Native |  Database:  PostgreSQL\nExpected Outcomes & Key Metrics\nTravel time reduced by 27%.\nJobs completed per technician per day increased from 4.2 to 6.1.\n$2.8M annual savings."
+  },
+  {
+    "id": "P086",
+    "name": "NLP Pipeline for Earnings Call Analysis",
+    "problem": "Manual analysis of 200+ earnings calls per quarter required 3 days per company for sentiment and topic extraction.",
+    "solution": "The team built an  Automated Financial Analysis Pipeline  using Whisper ASR for transcription and FinBERT for sentiment. The system detected tone changes compared to prior quarters.",
+    "outcomes": "Analysis time reduced from 3 days to 45 minutes.\nTone change signals correlated with stock moves at a 0.62 coefficient.",
+    "technologies": [
+      "Whisper",
+      "FinBERT",
+      "BERTopic",
+      "Python",
+      "FastAPI",
+      "PostgreSQL"
+    ],
+    "domain": "Finance / Investment",
+    "team_size": 2,
+    "duration": 0,
+    "slides": [
+      1
+    ],
+    "raw_text": "P086: NLP Pipeline for Earnings Call Analysis\nTechnical Metadata Table\nAttribute,Value\nDomain,Finance / Investment\nProject Type,NLP / GenAI\nTeam Size,2 people\nDuration,6 weeks\nProblem Statement & Context\nManual analysis of 200+ earnings calls per quarter required 3 days per company for sentiment and topic extraction.\nSolution Architecture & Approach\nThe team built an  Automated Financial Analysis Pipeline  using Whisper ASR for transcription and FinBERT for sentiment. The system detected tone changes compared to prior quarters.\nTechnology Stack Breakdown\nModels:  Whisper, FinBERT, BERTopic |  Languages:  Python |  Frameworks:  FastAPI |  Database:  PostgreSQL\nExpected Outcomes & Key Metrics\nAnalysis time reduced from 3 days to 45 minutes.\nTone change signals correlated with stock moves at a 0.62 coefficient."
+  },
+  {
+    "id": "P087",
+    "name": "Smart Home Energy Optimization",
+    "problem": "Users saw 0% energy savings despite having smart sensors, as they lacked automated orchestration and usage insights.",
+    "solution": "The team implemented an  Appliance-Level Disaggregation  model from smart meter data. An RL agent was used for HVAC scheduling optimization.",
+    "outcomes": "Average household energy savings of 18%.\nApp engagement increased 3x.\n92% of users reported increased consumption awareness.",
+    "technologies": [
+      "ML:  NILMTK",
+      "Libraries:  Stable Baselines3",
+      "Python",
+      "IoT:  MQTT",
+      "Data:  InfluxDB",
+      "React Native"
+    ],
+    "domain": "IoT / Energy",
+    "team_size": 3,
+    "duration": 3,
+    "slides": [
+      1
+    ],
+    "raw_text": "P087: Smart Home Energy Optimization\nTechnical Metadata Table\nAttribute,Value\nDomain,IoT / Energy\nProject Type,ML/AI\nTeam Size,3 people\nDuration,3 months\nProblem Statement & Context\nUsers saw 0% energy savings despite having smart sensors, as they lacked automated orchestration and usage insights.\nSolution Architecture & Approach\nThe team implemented an  Appliance-Level Disaggregation  model from smart meter data. An RL agent was used for HVAC scheduling optimization.\nTechnology Stack Breakdown\nML:  NILMTK |  Libraries:  Stable Baselines3 |  Languages:  Python |  IoT:  MQTT |  Data:  InfluxDB |  Frontend:  React Native\nExpected Outcomes & Key Metrics\nAverage household energy savings of 18%.\nApp engagement increased 3x.\n92% of users reported increased consumption awareness."
+  },
+  {
+    "id": "P088",
+    "name": "AI-Driven Market Research Synthesis",
+    "problem": "Synthesizing 500+ pages of research per engagement took 6 weeks and produced subjective, inconsistent outputs.",
+    "solution": "The solution utilized a  Citation-Grounded RAG Pipeline  over research documents and web sources. It generated structured summaries covering sizing and competitive landscapes.",
+    "outcomes": "Synthesis time reduced from 6 weeks to 3 days.\nClient satisfaction improved.\nWon 2 additional engagements citing speed advantage.",
+    "technologies": [
+      "OpenAI GPT-4",
+      "Orchestration:  LangChain",
+      "Vector Store:  FAISS",
+      "Python",
+      "Streamlit",
+      "Tools:  PDF Parser"
+    ],
+    "domain": "Consulting / Market Research",
+    "team_size": 2,
+    "duration": 0,
+    "slides": [
+      1
+    ],
+    "raw_text": "P088: AI-Driven Market Research Synthesis\nTechnical Metadata Table\nAttribute,Value\nDomain,Consulting / Market Research\nProject Type,NLP / GenAI\nTeam Size,2 people\nDuration,5 weeks\nProblem Statement & Context\nSynthesizing 500+ pages of research per engagement took 6 weeks and produced subjective, inconsistent outputs.\nSolution Architecture & Approach\nThe solution utilized a  Citation-Grounded RAG Pipeline  over research documents and web sources. It generated structured summaries covering sizing and competitive landscapes.\nTechnology Stack Breakdown\nModels:  OpenAI GPT-4 |  Orchestration:  LangChain |  Vector Store:  FAISS |  Languages:  Python |  Frameworks:  Streamlit |  Tools:  PDF Parser\nExpected Outcomes & Key Metrics\nSynthesis time reduced from 6 weeks to 3 days.\nClient satisfaction improved.\nWon 2 additional engagements citing speed advantage."
+  },
+  {
+    "id": "P089",
+    "name": "Microgrid Load Balancing with RL",
+    "problem": "Solar microgrid operators faced 22% energy waste due to suboptimal battery scheduling against time-of-use pricing.",
+    "solution": "The team implemented a  Deep RL (PPO) Agent  trained on historical load and pricing data. The architecture included safety constraints for battery health preservation.",
+    "outcomes": "Energy waste reduced by 19%.\nElectricity costs reduced by 24% via arbitrage.\nBattery lifecycle extended by an estimated 18%.",
+    "technologies": [
+      "ML:  Stable Baselines3 (PPO)",
+      "TensorFlow",
+      "Python",
+      "IoT:  MQTT",
+      "Data:  InfluxDB",
+      "Grafana"
+    ],
+    "domain": "Energy / CleanTech",
+    "team_size": 3,
+    "duration": 4,
+    "slides": [
+      1
+    ],
+    "raw_text": "P089: Microgrid Load Balancing with RL\nTechnical Metadata Table\nAttribute,Value\nDomain,Energy / CleanTech\nProject Type,ML/AI\nTeam Size,3 people\nDuration,4 months\nProblem Statement & Context\nSolar microgrid operators faced 22% energy waste due to suboptimal battery scheduling against time-of-use pricing.\nSolution Architecture & Approach\nThe team implemented a  Deep RL (PPO) Agent  trained on historical load and pricing data. The architecture included safety constraints for battery health preservation.\nTechnology Stack Breakdown\nML:  Stable Baselines3 (PPO), TensorFlow |  Languages:  Python |  IoT:  MQTT |  Data:  InfluxDB, Grafana\nExpected Outcomes & Key Metrics\nEnergy waste reduced by 19%.\nElectricity costs reduced by 24% via arbitrage.\nBattery lifecycle extended by an estimated 18%."
+  },
+  {
+    "id": "P090",
+    "name": "Multi-Source Data Integration Platform",
+    "problem": "Data siloed across 15 disparate EMR systems prevented the hospital network from performing population health analytics.",
+    "solution": "The team built an  FHIR R4-Compliant Normalization Layer . It included a master patient index with probabilistic matching and an HL7-to-FHIR converter.",
+    "outcomes": "Unified records for 2.3M patients.\nLaunched population health programs for 3 care gaps.\nHEDIS measure compliance improved by 15%.",
+    "technologies": [
+      "Standards:  FHIR R4",
+      "Streaming:  Apache Kafka",
+      "Data Engineering:  dbt",
+      "Python",
+      "Azure",
+      "PostgreSQL"
+    ],
+    "domain": "Healthcare / Data Platform",
+    "team_size": 6,
+    "duration": 7,
+    "slides": [
+      1
+    ],
+    "raw_text": "P090: Multi-Source Data Integration Platform\nTechnical Metadata Table\nAttribute,Value\nDomain,Healthcare / Data Platform\nProject Type,Data Engineering\nTeam Size,6 people\nDuration,7 months\nProblem Statement & Context\nData siloed across 15 disparate EMR systems prevented the hospital network from performing population health analytics.\nSolution Architecture & Approach\nThe team built an  FHIR R4-Compliant Normalization Layer . It included a master patient index with probabilistic matching and an HL7-to-FHIR converter.\nTechnology Stack Breakdown\nStandards:  FHIR R4 |  Streaming:  Apache Kafka |  Data Engineering:  dbt |  Languages:  Python |  Infrastructure:  Azure |  Database:  PostgreSQL\nExpected Outcomes & Key Metrics\nUnified records for 2.3M patients.\nLaunched population health programs for 3 care gaps.\nHEDIS measure compliance improved by 15%."
+  },
+  {
+    "id": "P091",
+    "name": "Toxic Content Detection for Social Platform",
+    "problem": "A 4% content toxicity rate caused user churn and overwhelmed the moderation team with 50K+ daily reports.",
+    "solution": "The solution featured a  Multilabel Toxicity Classifier  combining the Perspective API with custom sarcasm detection. It featured graduated response automation.",
+    "outcomes": "Toxicity rate reduced from 4% to 0.7%.\nModeration team queue reduced by 80%.\nUser retention improved by 9%.",
+    "technologies": [
+      "HuggingFace",
+      "Python",
+      "FastAPI",
+      "Data:  PostgreSQL",
+      "Redis",
+      "APIs:  Perspective API"
+    ],
+    "domain": "Trust & Safety / Social",
+    "team_size": 3,
+    "duration": 3,
+    "slides": [
+      1
+    ],
+    "raw_text": "P091: Toxic Content Detection for Social Platform\nTechnical Metadata Table\nAttribute,Value\nDomain,Trust & Safety / Social\nProject Type,NLP / GenAI\nTeam Size,3 people\nDuration,3 months\nProblem Statement & Context\nA 4% content toxicity rate caused user churn and overwhelmed the moderation team with 50K+ daily reports.\nSolution Architecture & Approach\nThe solution featured a  Multilabel Toxicity Classifier  combining the Perspective API with custom sarcasm detection. It featured graduated response automation.\nTechnology Stack Breakdown\nModels:  HuggingFace |  Languages:  Python |  Frameworks:  FastAPI |  Data:  PostgreSQL, Redis |  APIs:  Perspective API\nExpected Outcomes & Key Metrics\nToxicity rate reduced from 4% to 0.7%.\nModeration team queue reduced by 80%.\nUser retention improved by 9%."
+  },
+  {
+    "id": "P092",
+    "name": "Supply Chain Risk Intelligence Platform",
+    "problem": "The procurement team was blind to geopolitical and ESG risks, leading to two major disruptions with a $45M financial impact.",
+    "solution": "The team built an  Automated Risk Intelligence  platform using NLP to classify news and filings. It featured a risk scoring system across 7 dimensions with a 30-day early warning horizon.",
+    "outcomes": "Identified 2 supply risks 6 weeks before materialization.\nExtended risk coverage to 450 Tier-1 and Tier-2 suppliers.",
+    "technologies": [
+      "HuggingFace",
+      "Python",
+      "Data Warehouse:  Snowflake",
+      "dbt",
+      "Orchestration:  Airflow",
+      "Visualization:  Power BI",
+      "APIs:  News API"
+    ],
+    "domain": "Manufacturing / Risk",
+    "team_size": 4,
+    "duration": 3,
+    "slides": [
+      1
+    ],
+    "raw_text": "P092: Supply Chain Risk Intelligence Platform\nTechnical Metadata Table\nAttribute,Value\nDomain,Manufacturing / Risk\nProject Type,NLP / GenAI\nTeam Size,4 people\nDuration,3 months\nProblem Statement & Context\nThe procurement team was blind to geopolitical and ESG risks, leading to two major disruptions with a $45M financial impact.\nSolution Architecture & Approach\nThe team built an  Automated Risk Intelligence  platform using NLP to classify news and filings. It featured a risk scoring system across 7 dimensions with a 30-day early warning horizon.\nTechnology Stack Breakdown\nModels:  HuggingFace |  Languages:  Python |  Data Warehouse:  Snowflake, dbt |  Orchestration:  Airflow |  Visualization:  Power BI |  APIs:  News API\nExpected Outcomes & Key Metrics\nIdentified 2 supply risks 6 weeks before materialization.\nExtended risk coverage to 450 Tier-1 and Tier-2 suppliers."
+  },
+  {
+    "id": "P093",
+    "name": "Automated Sports Highlight Generation",
+    "problem": "Manual editing of 3-hour match recordings took 4 hours per match, limiting output volume to 8 matches per weekend.",
+    "solution": "The team built a  Multimodal Moment Detection  pipeline using CV for goals and audio for crowd reactions. GPT-4 generated commentary, and FFmpeg automated video stitching.",
+    "outcomes": "Highlight generation time reduced from 4 hours to 18 minutes.\nSocial engagement on automated highlights maintained at 91% of manual quality.",
+    "technologies": [
+      "YOLOv8",
+      "OpenAI GPT-4",
+      "Libraries:  OpenCV",
+      "Whisper",
+      "Python",
+      "Tools:  FFmpeg"
+    ],
+    "domain": "Media / Sports",
+    "team_size": 4,
+    "duration": 4,
+    "slides": [
+      1
+    ],
+    "raw_text": "P093: Automated Sports Highlight Generation\nTechnical Metadata Table\nAttribute,Value\nDomain,Media / Sports\nProject Type,ML/AI\nTeam Size,4 people\nDuration,4 months\nProblem Statement & Context\nManual editing of 3-hour match recordings took 4 hours per match, limiting output volume to 8 matches per weekend.\nSolution Architecture & Approach\nThe team built a  Multimodal Moment Detection  pipeline using CV for goals and audio for crowd reactions. GPT-4 generated commentary, and FFmpeg automated video stitching.\nTechnology Stack Breakdown\nModels:  YOLOv8, OpenAI GPT-4 |  Libraries:  OpenCV, Whisper |  Languages:  Python |  Tools:  FFmpeg\nExpected Outcomes & Key Metrics\nHighlight generation time reduced from 4 hours to 18 minutes.\nSocial engagement on automated highlights maintained at 91% of manual quality."
+  },
+  {
+    "id": "P094",
+    "name": "Predictive Spare Parts Inventory",
+    "problem": "An 18% stockout rate on critical spare parts caused $2.8M in annual extended downtime.",
+    "solution": "The team used  Intermittent Demand Forecasting  (Croston\u2019s method) to optimize min-max policies. The solution integrated with SAP for automated purchase orders.",
+    "outcomes": "Stockout rate reduced from 18% to 3%.\nInventory carrying costs reduced by 22%.\n$2.1M in downtime costs avoided in Year 1.",
+    "technologies": [
+      "ML:  Statsmodels",
+      "Scipy",
+      "Python",
+      "PostgreSQL",
+      "Visualization:  Power BI",
+      "APIs:  SAP MM API"
+    ],
+    "domain": "Manufacturing / MRO",
+    "team_size": 2,
+    "duration": 0,
+    "slides": [
+      1
+    ],
+    "raw_text": "P094: Predictive Spare Parts Inventory\nTechnical Metadata Table\nAttribute,Value\nDomain,Manufacturing / MRO\nProject Type,ML/AI\nTeam Size,2 people\nDuration,6 weeks\nProblem Statement & Context\nAn 18% stockout rate on critical spare parts caused $2.8M in annual extended downtime.\nSolution Architecture & Approach\nThe team used  Intermittent Demand Forecasting  (Croston\u2019s method) to optimize min-max policies. The solution integrated with SAP for automated purchase orders.\nTechnology Stack Breakdown\nML:  Statsmodels, Scipy |  Languages:  Python |  Database:  PostgreSQL |  Visualization:  Power BI |  APIs:  SAP MM API\nExpected Outcomes & Key Metrics\nStockout rate reduced from 18% to 3%.\nInventory carrying costs reduced by 22%.\n$2.1M in downtime costs avoided in Year 1."
+  },
+  {
+    "id": "P095",
+    "name": "Geospatial Market Expansion Analytics",
+    "problem": "Intuition-based site selection led to a 30% failure rate for new stores meeting Year 1 revenue targets.",
+    "solution": "The team built a  Geospatial Selection Model  using footfall, competitor density, and cannibalization radius to generate interactive suitability maps.",
+    "outcomes": "Revenue target hit rate improved from 70% to 92%.\nAdopted for 12 new store decisions; avoided 2 estimated failures.",
+    "technologies": [
+      "XGBoost",
+      "Python",
+      "Geospatial:  GeoPandas",
+      "PostGIS",
+      "Folium",
+      "APIs:  Safegraph API"
+    ],
+    "domain": "Retail / Strategy",
+    "team_size": 3,
+    "duration": 3,
+    "slides": [
+      1
+    ],
+    "raw_text": "P095: Geospatial Market Expansion Analytics\nTechnical Metadata Table\nAttribute,Value\nDomain,Retail / Strategy\nProject Type,ML/AI\nTeam Size,3 people\nDuration,3 months\nProblem Statement & Context\nIntuition-based site selection led to a 30% failure rate for new stores meeting Year 1 revenue targets.\nSolution Architecture & Approach\nThe team built a  Geospatial Selection Model  using footfall, competitor density, and cannibalization radius to generate interactive suitability maps.\nTechnology Stack Breakdown\nModels:  XGBoost |  Languages:  Python |  Geospatial:  GeoPandas, PostGIS, Folium |  APIs:  Safegraph API\nExpected Outcomes & Key Metrics\nRevenue target hit rate improved from 70% to 92%.\nAdopted for 12 new store decisions; avoided 2 estimated failures."
+  },
+  {
+    "id": "P096",
+    "name": "Real-Time Bid Optimization for Ad Platform",
+    "problem": "Fixed-CPM bidding wasted $6M annually by spending 40% of the budget on low-ROI inventory.",
+    "solution": "The team implemented a  Contextual Bandit Algorithm  for real-time bid pricing. It featured a CVR prediction model and a 50ms inference cycle on the feature store.",
+    "outcomes": "Ad spend efficiency improved by 38%.\nCPA reduced from $42 to $26.\n$3.2M annual savings on the same budget.",
+    "technologies": [
+      "Algorithms:  Vowpal Wabbit",
+      "Python",
+      "Streaming:  Apache Kafka",
+      "Spark",
+      "Data:  Redis",
+      "FastAPI"
+    ],
+    "domain": "AdTech / Marketing",
+    "team_size": 5,
+    "duration": 4,
+    "slides": [
+      1
+    ],
+    "raw_text": "P096: Real-Time Bid Optimization for Ad Platform\nTechnical Metadata Table\nAttribute,Value\nDomain,AdTech / Marketing\nProject Type,ML/AI\nTeam Size,5 people\nDuration,4 months\nProblem Statement & Context\nFixed-CPM bidding wasted $6M annually by spending 40% of the budget on low-ROI inventory.\nSolution Architecture & Approach\nThe team implemented a  Contextual Bandit Algorithm  for real-time bid pricing. It featured a CVR prediction model and a 50ms inference cycle on the feature store.\nTechnology Stack Breakdown\nAlgorithms:  Vowpal Wabbit |  Languages:  Python |  Streaming:  Apache Kafka, Spark |  Data:  Redis |  Frameworks:  FastAPI\nExpected Outcomes & Key Metrics\nAd spend efficiency improved by 38%.\nCPA reduced from $42 to $26.\n$3.2M annual savings on the same budget."
+  },
+  {
+    "id": "P097",
+    "name": "Automated ESG Scoring for Investment Portfolio",
+    "problem": "Manual scoring of 400+ companies for ESG metrics took 3 months per annual review cycle.",
+    "solution": "The team built an  Automated ESG Scoring Pipeline  extracting indicators from SEC filings and news. The system provided evidence-based justifications and controversy flags.",
+    "outcomes": "Annual scoring cycle reduced from 3 months to 2 weeks.\nCoverage expanded from 400 to 1,200 companies.\nUsed by a $2.4B fund investment committee.",
+    "technologies": [
+      "HuggingFace",
+      "Python",
+      "Data Warehouse:  Snowflake",
+      "FastAPI",
+      "APIs:  SEC EDGAR API",
+      "News API"
+    ],
+    "domain": "Finance / ESG",
+    "team_size": 3,
+    "duration": 3,
+    "slides": [
+      1
+    ],
+    "raw_text": "P097: Automated ESG Scoring for Investment Portfolio\nTechnical Metadata Table\nAttribute,Value\nDomain,Finance / ESG\nProject Type,NLP / GenAI\nTeam Size,3 people\nDuration,10 weeks\nProblem Statement & Context\nManual scoring of 400+ companies for ESG metrics took 3 months per annual review cycle.\nSolution Architecture & Approach\nThe team built an  Automated ESG Scoring Pipeline  extracting indicators from SEC filings and news. The system provided evidence-based justifications and controversy flags.\nTechnology Stack Breakdown\nModels:  HuggingFace |  Languages:  Python |  Data Warehouse:  Snowflake |  Frameworks:  FastAPI |  APIs:  SEC EDGAR API, News API\nExpected Outcomes & Key Metrics\nAnnual scoring cycle reduced from 3 months to 2 weeks.\nCoverage expanded from 400 to 1,200 companies.\nUsed by a $2.4B fund investment committee."
+  },
+  {
+    "id": "P098",
+    "name": "3D Point Cloud Processing for Autonomous Vehicles",
+    "problem": "LiDAR processing at 2 FPS was insufficient for safe object detection, which requires a minimum of 10 FPS.",
+    "solution": "The team optimized a  PointNet++ Model  with custom CUDA kernels and voxelization to reduce memory footprint by 60%, achieving real-time object detection speeds.",
+    "outcomes": "Processing speed improved from 2 FPS to 12 FPS.\nAchieved an object detection mAP of 0.81.\nSafety milestones for on-road testing unlocked.",
+    "technologies": [
+      "PointNet++",
+      "Acceleration:  CUDA",
+      "PyTorch",
+      "Python",
+      "Platform:  ROS2",
+      "Docker"
+    ],
+    "domain": "Automotive / Robotics",
+    "team_size": 5,
+    "duration": 5,
+    "slides": [
+      1
+    ],
+    "raw_text": "P098: 3D Point Cloud Processing for Autonomous Vehicles\nTechnical Metadata Table\nAttribute,Value\nDomain,Automotive / Robotics\nProject Type,ML/AI\nTeam Size,5 people\nDuration,5 months\nProblem Statement & Context\nLiDAR processing at 2 FPS was insufficient for safe object detection, which requires a minimum of 10 FPS.\nSolution Architecture & Approach\nThe team optimized a  PointNet++ Model  with custom CUDA kernels and voxelization to reduce memory footprint by 60%, achieving real-time object detection speeds.\nTechnology Stack Breakdown\nModels:  PointNet++ |  Acceleration:  CUDA |  Frameworks:  PyTorch |  Languages:  Python |  Platform:  ROS2 |  Infrastructure:  Docker\nExpected Outcomes & Key Metrics\nProcessing speed improved from 2 FPS to 12 FPS.\nAchieved an object detection mAP of 0.81.\nSafety milestones for on-road testing unlocked."
+  },
+  {
+    "id": "P099",
+    "name": "Personalized Financial Planning Chatbot",
+    "problem": "A wealth management firm could not profitably serve the mass-affluent segment ($180M market) with human advisors.",
+    "solution": "The team built a  Conversational Financial Advisor  for goal setting and risk profiling. It featured SEC-compliant advice guardrails and escalation paths to human advisors.",
+    "outcomes": "Successfully launched mass-affluent service segment.\n8,500 users onboarded in 3 months with $42M AUM.\nPassed compliance audit.",
+    "technologies": [
+      "OpenAI GPT-4",
+      "Orchestration:  LangChain",
+      "Python",
+      "FastAPI",
+      "React",
+      "PostgreSQL"
+    ],
+    "domain": "FinTech / Wealth Management",
+    "team_size": 4,
+    "duration": 5,
+    "slides": [
+      1
+    ],
+    "raw_text": "P099: Personalized Financial Planning Chatbot\nTechnical Metadata Table\nAttribute,Value\nDomain,FinTech / Wealth Management\nProject Type,NLP / GenAI\nTeam Size,4 people\nDuration,5 months\nProblem Statement & Context\nA wealth management firm could not profitably serve the mass-affluent segment ($180M market) with human advisors.\nSolution Architecture & Approach\nThe team built a  Conversational Financial Advisor  for goal setting and risk profiling. It featured SEC-compliant advice guardrails and escalation paths to human advisors.\nTechnology Stack Breakdown\nModels:  OpenAI GPT-4 |  Orchestration:  LangChain |  Languages:  Python |  Frameworks:  FastAPI |  Frontend:  React |  Database:  PostgreSQL\nExpected Outcomes & Key Metrics\nSuccessfully launched mass-affluent service segment.\n8,500 users onboarded in 3 months with $42M AUM.\nPassed compliance audit."
+  },
+  {
+    "id": "P100",
+    "name": "Unified MLOps & Feature Platform",
+    "problem": "Six separate ML teams faced 70% feature redundancy and a 3-week average time-to-production for new models.",
+    "solution": "The team implemented a  Centralized Feature Store  on Feast. The platform standardized model packaging with BentoML and implemented CI/CD for ML pipelines.",
+    "outcomes": "Feature reuse rate improved from 30% to 74%.\nDeployment time reduced from 3 weeks to 2 days.\nInfrastructure costs reduced by 40%.\n3. Repository Index & Cross-Reference Analysis\nProject Categorization by Domain\nAdTech / Marketing:",
+    "technologies": [
+      "Feature Store:  Feast",
+      "BentoML",
+      "Python",
+      "Data Warehouse:  Snowflake",
+      "Caching:  Redis",
+      "Kubernetes",
+      "Tools:  GitHub Actions"
+    ],
+    "domain": "Technology / Platform Engineering",
+    "team_size": 5,
+    "duration": 6,
+    "slides": [
+      1
+    ],
+    "raw_text": "P100: Unified MLOps & Feature Platform\nTechnical Metadata Table\nAttribute,Value\nDomain,Technology / Platform Engineering\nProject Type,Data Engineering\nTeam Size,5 people\nDuration,6 months\nProblem Statement & Context\nSix separate ML teams faced 70% feature redundancy and a 3-week average time-to-production for new models.\nSolution Architecture & Approach\nThe team implemented a  Centralized Feature Store  on Feast. The platform standardized model packaging with BentoML and implemented CI/CD for ML pipelines.\nTechnology Stack Breakdown\nFeature Store:  Feast |  Models:  BentoML |  Languages:  Python |  Data Warehouse:  Snowflake |  Caching:  Redis |  Infrastructure:  Kubernetes |  Tools:  GitHub Actions\nExpected Outcomes & Key Metrics\nFeature reuse rate improved from 30% to 74%.\nDeployment time reduced from 3 weeks to 2 days.\nInfrastructure costs reduced by 40%.\n3. Repository Index & Cross-Reference Analysis\nProject Categorization by Domain\nAdTech / Marketing:  P096 (Real-Time Bid Optimization for Ad Platform).\nAgriculture / GeoSpatial:  P039 (Satellite Imagery Analysis for Agriculture), P059 (Autonomous Crop Disease Detection), P071 (Precision Agriculture Water Management).\nAutomotive / Robotics:  P098 (3D Point Cloud Processing for Autonomous Vehicles).\nBanking / FinTech:  P012 (Real-Time Fraud Detection for Payments), P022 (Conversational AI for Banking Support), P031 (Streaming CDC Data Pipeline), P035 (Loan Default Risk Scoring Engine), P042 (Automated Algorithmic Trading Backtester), P065 (Automated Tax Compliance Engine), P083 (Micro-Lending Credit Scoring for Emerging Markets), P099 (Personalized Financial Planning Chatbot).\nConsulting / Market Research:  P088 (AI-Driven Market Research Synthesis).\nCybersecurity:  P029 (Cybersecurity Threat Intelligence Platform).\nE-Commerce / Retail:  P006 (E-Commerce Recommendation Engine), P015 (Customer 360 Data Platform), P023 (Product Catalog Embedding & Search), P025 (Data Lakehouse Migration), P027 (Inventory Demand Forecasting), P036 (Real-Time Pricing Engine), P037 (Multi-Modal Product Content Generation), P050 (Customer Lifetime Value Prediction), P054 (Multimodal Retail Analytics), P067 (Customer Segmentation & Personalization), P073 (Conversational Commerce Platform), P095 (Geospatial Market Expansion Analytics).\nEdTech:  P033 (Student Performance Prediction System), P043 (AI Tutor for Adaptive Learning).\nEnergy / Utilities:  P007 (Predictive Maintenance for Industrial IoT), P017 (Energy Demand Forecasting), P052 (Carbon Emissions Monitoring), P066 (Seismic Event Classification System), P076 (Anomaly Detection for Smart Grid), P085 (Field Service Optimization), P087 (Smart Home Energy Optimization), P089 (Microgrid Load Balancing with RL).\nFinancial Services:  P008 (Automated Data Quality Framework), P021 (Automated Financial Reporting Pipeline), P028 (Automated Compliance Document Extraction), P049 (Data Governance & Catalog Platform), P058 (Intelligent Procurement Analytics), P072 (Real-Time Risk Monitoring), P074 (AI Governance & Model Risk Framework), P078 (Document Redaction), P086 (NLP Pipeline for Earnings Call), P097 (Automated ESG Scoring).\nHealthcare / Pharma:  P004 (Healthcare Claims Fraud Detection), P005 (GenAI Document Intelligence for Pharma), P013 (Drug Discovery Target Identification), P020 (Medical Image Classification), P024 (Real-Time Patient Deterioration Alerts), P046 (Patient Readmission Risk Prediction), P053 (NER-Based Clinical Trial Matching), P063 (AI-Assisted Drug Interaction Checker), P090 (Multi-Source Data Integration).\nHR / Enterprise:  P011 (LLM-Powered HR Policy Chatbot), P016 (NLP-Based Resume Screening System), P079 (HR Attrition Risk Analytics).\nLegal / Compliance:  P002 (NLP-Powered Contract Review System), P028 (Automated Compliance Document Extraction), P056 (Legal Case Outcome Prediction), P078 (Document Redaction & PII Masking).\nLogistics / Supply Chain:  P003 (Real-Time Supply Chain Visibility), P018 (Logistics Route Optimization), P030 (Warehouse Slotting Optimization), P041 (Blockchain-Backed Traceability), P062 (Fleet Telematics & Driver Scoring), P092 (Supply Chain Risk Intelligence).\nManufacturing:  P003 (Real-Time Supply Chain Visibility), P007 (Predictive Maintenance), P032 (AI-Powered Quality Control), P058 (Intelligent Procurement Analytics), P092 (Supply Chain Risk Intelligence), P094 (Predictive Spare Parts Inventory).\nMedia / Sports:  P009 (Multi-Language Sentiment Analysis), P019 (Social Media Analytics Pipeline), P044 (Real-Time Sports Analytics), P064 (Personalized News Feed Ranking), P068 (Serverless Data Lakehouse), P080 (AI-Powered News Credibility Checker), P084 (Graph-Based Recommendation for OTT), P091 (Toxic Content Detection), P093 (Automated Sports Highlight Generation).\nPublic Safety / Government:  P047 (Geospatial Crime Prediction), P081 (Predictive Asset Inspection Scheduler).\nTechnology:  P010 (Cloud Cost Optimization), P014 (Automated Code Review Assistant), P026 (LLM-Assisted Sales Proposal Generator), P034 (Knowledge Graph for Search), P038 (Data Mesh Implementation), P045 (Enterprise Knowledge Base), P051 (AI-Powered Meeting Summarization), P055 (ML Pipeline Orchestration), P057 (Automated A/B Testing Platform), P060 (Revenue Operations Data Platform), P061 (Text-to-SQL Assistant), P070 (Intelligent Incident Management), P082 (Real-Time Translation), P100 (Unified MLOps & Feature Platform).\nTechnology Matrix\nGenerative AI & LLMs\nSuccess Patterns:\nDocument Intelligence & Extraction:  P002, P005, P028, P037, P048, P078, P088, P097.\nConversational Assistants:  P011, P022, P043, P045, P073, P075, P099.\nStrategic Analysis & Generation:  P014, P026, P051, P061, P086, P093.\nKeywords:  GPT-4, GPT-3.5-turbo, LangChain, RAG, LlamaIndex, BERT, Whisper, FAISS, Pinecone, Weaviate.\nMachine Learning & Predictive Modeling\nSuccess Patterns:\nOperational Optimization:  P001, P007, P018, P027, P030, P036, P081, P085, P094, P096.\nRisk & Fraud detection:  P004, P012, P024, P029, P035, P046, P062, P076, P077, P079, P083.\nPersonalization & Computer Vision:  P006, P020, P023, P032, P039, P044, P054, P059, P064, P066, P067, P084, P095, P098.\nKeywords:  XGBoost, LightGBM, LSTM, TensorFlow, PyTorch, YOLOv8, Scikit-learn, Reinforcement Learning (PPO), SHAP.\nData Engineering & Cloud Platforms\nSuccess Patterns:\nCloud Data Architecture:  P003, P010, P015, P021, P025, P038, P052, P060, P068, P090, P100.\nStreaming & CDC:  P019, P031, P072.\nGovernance & Quality:  P008, P041, P049, P074.\nKeywords:  Snowflake, Databricks, Apache Kafka, Apache Spark, Apache Flink, dbt, Airflow, Azure, AWS, GCP, Delta Lake, Apache Iceberg, Feast.\n"
+  }
+]
